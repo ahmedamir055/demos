@@ -81,6 +81,9 @@ footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--muted);f
    <div class="row"><label>درجة الماكينة <b><span id="mv">1.0</span> مم</b></label><input type="range" id="m" min="0" max="12" step="0.5" value="1"></div>
    <div class="row"><label>اللحية</label><div class="chips" id="beard"></div></div>
    <div class="row"><label>إضافات</label><div class="chips" id="ext"></div></div>
+   <div class="row"><label>اليوم</label><div class="chips" id="gday"></div></div>
+   <div class="row"><label>الوقت المناسب</label><div class="chips" id="gtm"></div></div>
+   <div class="row"><label>الاسم</label><input id="gnm" type="text" placeholder="اسمك" style="background:#17110f;border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:11px 13px;color:#f6efe8;font-family:inherit;font-size:14px;width:100%"></div>
   </div>
   <div>
    <div class="card-out"><div class="t">بطاقتك</div><ul id="out"></ul></div>
@@ -130,15 +133,21 @@ footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--muted);f
    render();
   })});
  }
+ var gdays=['اليوم','غدًا','بعد غد'], gtms=['11:00 ص','1:00 م','4:00 م','6:30 م','9:00 م'];
+ var gday=gdays[0], gtm=gtms[2];
  var m=document.getElementById('m');
  function render(){
   document.getElementById('mv').textContent=(+m.value).toFixed(1);
   fill(document.getElementById('cut'),cuts,false,cut,function(v){cut=v});
   fill(document.getElementById('beard'),beards,false,beard,function(v){beard=v});
   fill(document.getElementById('ext'),exts,true,ext,function(){});
-  var rows=[['القصة',cut],['درجة الماكينة',(+m.value).toFixed(1)+' مم'],['اللحية',beard],['إضافات',ext.length?ext.join(' + '):'بدون']];
+  fill(document.getElementById('gday'),gdays,false,gday,function(v){gday=v});
+  fill(document.getElementById('gtm'),gtms,false,gtm,function(v){gtm=v});
+  var gnm=document.getElementById('gnm').value.trim();
+  var rows=[['القصة',cut],['درجة الماكينة',(+m.value).toFixed(1)+' مم'],['اللحية',beard],['إضافات',ext.length?ext.join(' + '):'بدون'],['الموعد المطلوب',gday+' — '+gtm]];
+  if(gnm) rows.push(['الاسم',gnm]);
   document.getElementById('out').innerHTML=rows.map(function(r){return '<li><span>'+r[0]+'</span><b>'+r[1]+'</b></li>'}).join('');
-  var msg='مرحباً صالون جراند حولي، أريد موعد حلاقة: '+cut+' — ماكينة '+(+m.value).toFixed(1)+' مم — لحية: '+beard+(ext.length?' — إضافات: '+ext.join(' + '):'');
+  var msg='مرحباً صالون جراند حولي، أريد موعد حلاقة: '+cut+' — ماكينة '+(+m.value).toFixed(1)+' مم — لحية: '+beard+(ext.length?' — إضافات: '+ext.join(' + '):'')+' — الموعد المطلوب: '+gday+' الساعة '+gtm+(gnm?' — الاسم: '+gnm:'');
   document.getElementById('send').href='https://wa.me/96597630155?text='+encodeURIComponent(msg);
  }
  m.addEventListener('input',render); render();
