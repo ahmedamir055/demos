@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أعمالنا — أبو أحمد للمقاولات العامة</title><meta name="description" content="لقطات من أعمال البناء والترميم والتشطيبات والأسقف والأصباغ.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+ --ink:#0d1014; --panel:#141a21; --panel2:#1a222b; --line:rgba(255,255,255,.09);
+ --sand:#e9e3d7; --muted:#9aa4b0; --copper:#c9903f; --copper2:#e2b271; --white:#fff;
+}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--sand);font-family:'Tajawal',system-ui,Arial,sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.brand,.kicker{font-family:'Almarai',system-ui,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 26px}
+.label{position:fixed;inset-inline-start:14px;bottom:14px;z-index:120;background:rgba(201,144,63,.94);color:#12161b;font-size:11.5px;font-weight:700;padding:7px 13px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+header{position:sticky;top:0;z-index:100;background:rgba(13,16,20,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;height:74px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px;letter-spacing:-.2px}
+.mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(145deg,var(--copper),#8d5f22);display:grid;place-items:center;color:#12161b;font-weight:800;font-size:17px}
+.brand small{display:block;font-family:'Tajawal';font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:0}
+nav.links{display:flex;gap:26px;font-size:15px;color:#cfd6de}
+nav.links a{position:relative;padding:6px 0}
+nav.links a:hover{color:var(--copper2)}
+nav.links a.on{color:var(--white)}
+nav.links a.on:after{content:"";position:absolute;inset-inline:0;bottom:-2px;height:2px;background:var(--copper);border-radius:2px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:12px;font-weight:700;font-size:15px;border:1px solid transparent;transition:.2s}
+.btn-wa{background:#1f9d55;color:#fff}
+.btn-wa:hover{background:#25b463}
+.btn-ghost{border-color:rgba(255,255,255,.22);color:var(--sand)}
+.btn-ghost:hover{border-color:var(--copper);color:var(--copper2)}
+.btn-copper{background:var(--copper);color:#12161b}
+.btn-copper:hover{background:var(--copper2)}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center;padding:74px 26px 66px}
+.kicker{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--copper2);border:1px solid rgba(201,144,63,.4);background:rgba(201,144,63,.08);padding:6px 13px;border-radius:99px;margin-bottom:20px}
+h1{font-size:clamp(30px,4.4vw,54px);line-height:1.22;font-weight:800;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--copper2)}
+.lead{color:#c3ccd6;font-size:17.5px;margin-top:18px;max-width:56ch}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+.trust b{display:block;color:var(--sand);font-size:15px;font-weight:700}
+.hero-photo{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.hero-photo img{width:100%;height:460px;object-fit:cover}
+.hero-photo .tag{position:absolute;inset-inline-start:16px;bottom:16px;background:rgba(13,16,20,.82);border:1px solid var(--line);backdrop-filter:blur(8px);padding:10px 14px;border-radius:12px;font-size:12.5px;color:#dbe2ea}
+section{padding:78px 0}
+.sec-head{max-width:64ch;margin-bottom:38px}
+.sec-head h2{font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.4px}
+.sec-head p{color:var(--muted);margin-top:12px;font-size:16px}
+.kline{width:54px;height:3px;background:var(--copper);border-radius:2px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:linear-gradient(180deg,var(--panel),#11161c);border:1px solid var(--line);border-radius:16px;padding:26px 24px;transition:.22s}
+.card:hover{transform:translateY(-4px);border-color:rgba(201,144,63,.45);box-shadow:0 22px 44px rgba(0,0,0,.35)}
+.card .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(201,144,63,.13);border:1px solid rgba(201,144,63,.28);color:var(--copper2);margin-bottom:16px}
+.card h3{font-size:17.5px;font-weight:700;margin-bottom:9px}
+.card p{color:var(--muted);font-size:14.5px}
+.tool-strip{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.tool-card{position:relative;overflow:hidden;background:linear-gradient(135deg,#18202a,#10151b);border:1px solid var(--line);border-radius:18px;padding:32px}
+.tool-card h3{font-size:21px;font-weight:800;margin-bottom:10px}
+.tool-card p{color:var(--muted);font-size:14.5px;max-width:42ch}
+.tool-card .go{margin-top:20px;display:inline-flex;gap:8px;color:var(--copper2);font-weight:700;font-size:14.5px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{width:100%;height:400px;object-fit:cover;border-radius:18px;border:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 20px}
+.step b{display:block;font-family:'Almarai';font-size:13px;color:var(--copper2);margin-bottom:8px}
+.step h4{font-size:16px;margin-bottom:6px}
+.step p{color:var(--muted);font-size:13.5px}
+.cta-band{background:linear-gradient(120deg,rgba(201,144,63,.16),rgba(201,144,63,.03));border:1px solid rgba(201,144,63,.3);border-radius:20px;padding:40px;display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap}
+.cta-band h2{font-size:clamp(21px,2.6vw,29px);font-weight:800}
+.cta-band p{color:#c8d1db;margin-top:8px;font-size:15px}
+footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted);font-size:14px}
+.fgrid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer a:hover{color:var(--copper2)}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.svc article{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px;position:relative}
+.svc article .n{font-family:'Almarai';font-size:13px;color:var(--copper2);letter-spacing:.1em;margin-bottom:10px}
+.svc article h3{font-size:19px;margin-bottom:12px}
+.svc article p{color:var(--muted);font-size:14.5px}
+.svc article ul{margin:14px 0 0;padding-inline-start:18px;color:#c1cad4;font-size:14px}
+.svc article li{margin-bottom:7px}
+.svc article.wide{grid-column:1/-1;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding:0;overflow:hidden}
+.svc article.wide .txt{padding:30px}
+.svc article.wide img{width:100%;height:100%;min-height:300px;object-fit:cover}
+.tabs{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:5px;gap:5px;margin-bottom:26px}
+.tabs button{background:transparent;border:0;color:var(--muted);font-family:'Almarai';font-size:14.5px;font-weight:700;padding:10px 20px;border-radius:9px;cursor:pointer}
+.tabs button.on{background:var(--copper);color:#12161b}
+.panel{background:linear-gradient(180deg,#151c24,#10151b);border:1px solid var(--line);border-radius:18px;padding:30px}
+.panel h3{font-size:19px;margin-bottom:6px}
+.panel .hint{color:var(--muted);font-size:13.5px;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:rgba(255,255,255,.04);border:1px solid var(--line);color:#cbd4de;font-family:'Tajawal';font-size:14px;padding:10px 16px;border-radius:99px;cursor:pointer;transition:.15s}
+.chip:hover{border-color:rgba(201,144,63,.5);color:var(--copper2)}
+.chip.on{background:rgba(201,144,63,.18);border-color:var(--copper);color:var(--copper2);font-weight:700}
+.field{margin:22px 0}
+.field label{display:flex;justify-content:space-between;font-size:14px;color:#c6cfd9;margin-bottom:10px}
+.field label b{color:var(--copper2);font-family:'Almarai'}
+input[type=range]{width:100%;-webkit-appearance:none;height:6px;border-radius:99px;background:#26313d;outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--copper);border:3px solid #10151b;cursor:pointer;box-shadow:0 0 0 1px rgba(201,144,63,.6)}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+.res div{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:12px;padding:16px}
+.res span{display:block;color:var(--muted);font-size:12.5px;margin-bottom:6px}
+.res b{font-family:'Almarai';font-size:22px;color:var(--white);font-weight:800}
+.res b i{font-style:normal;font-size:12.5px;color:var(--muted);font-weight:400;margin-inline-start:4px}
+ol.phases{list-style:none;counter-reset:ph;margin-top:8px}
+ol.phases li{counter-increment:ph;display:flex;gap:16px;padding:16px 0;border-bottom:1px dashed rgba(255,255,255,.1)}
+ol.phases li:last-child{border-bottom:0}
+ol.phases li:before{content:counter(ph);flex:0 0 30px;height:30px;border-radius:9px;background:rgba(201,144,63,.16);border:1px solid rgba(201,144,63,.35);color:var(--copper2);font-family:'Almarai';font-size:13px;display:grid;place-items:center;font-weight:700}
+ol.phases h4{font-size:15.5px;margin-bottom:3px}
+ol.phases p{color:var(--muted);font-size:13.5px}
+ol.phases .d{margin-inline-start:auto;color:var(--copper2);font-family:'Almarai';font-size:13.5px;white-space:nowrap;align-self:center}
+.total{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.total b{font-family:'Almarai';font-size:18px;color:var(--copper2)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gal figure{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0f141a}
+.gal img{width:100%;height:270px;object-fit:cover;transition:.35s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;inset-inline:0;bottom:0;padding:14px;background:linear-gradient(0deg,rgba(10,13,17,.92),transparent);font-size:13px;color:#dbe3eb}
+.gal figure.hide{display:none}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ccard{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px;text-align:center}
+.ccard .ic{width:52px;height:52px;border-radius:14px;margin:0 auto 16px;display:grid;place-items:center;background:rgba(201,144,63,.13);border:1px solid rgba(201,144,63,.3);color:var(--copper2)}
+.ccard h3{font-size:17px;margin-bottom:6px}
+.ccard p{color:var(--muted);font-size:13.5px;margin-bottom:16px}
+form.demo{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px}
+form.demo .full{grid-column:1/-1}
+form.demo input,form.demo select,form.demo textarea{width:100%;background:#0f141a;border:1px solid var(--line);color:var(--sand);border-radius:11px;padding:13px 15px;font-family:'Tajawal';font-size:14.5px}
+form.demo input:focus,form.demo textarea:focus,form.demo select:focus{outline:none;border-color:var(--copper)}
+form.demo label{display:block;font-size:13px;color:#c6cfd9;margin-bottom:7px}
+.note{font-size:12.5px;color:var(--muted);background:rgba(255,255,255,.04);border:1px dashed rgba(255,255,255,.16);border-radius:10px;padding:10px 14px;display:inline-block;margin-bottom:18px}
+.toast{position:fixed;inset-inline:0;bottom:70px;margin:auto;width:max-content;max-width:90vw;background:#1c2530;border:1px solid var(--line);color:var(--sand);padding:12px 20px;border-radius:12px;font-size:14px;opacity:0;transform:translateY(10px);transition:.25s;z-index:200}
+.toast.on{opacity:1;transform:none}
+@media(max-width:980px){
+ .hero .grid,.split,.tool-strip,.svc,.svc article.wide{grid-template-columns:1fr}
+ .cards,.steps,.contact-grid,.gal{grid-template-columns:1fr 1fr}
+ .hero-photo img{height:340px}
+ .nav{height:auto;flex-wrap:wrap;padding:12px 0 8px;gap:10px}
+ nav.links{display:flex;order:3;width:100%;gap:18px;overflow-x:auto;font-size:14px;padding-bottom:6px;white-space:nowrap}
+}
+@media(max-width:640px){
+ .cards,.steps,.contact-grid,.gal,form.demo{grid-template-columns:1fr}
+ .nav{height:66px}
+ h1{font-size:30px}
+ .hero .grid{padding:44px 26px}
+ section{padding:54px 0}
+ .cta-band{padding:26px}
+}
+</style></head><body>
+<div class="label">نموذج تصميم · محتوى تجريبي — ليست الصفحة الرسمية للعمل</div>
+<header><div class="wrap nav">
+  <a class="brand" href="index.html"><span class="mark">أ</span><span>أبو أحمد<small>للمقاولات العامة — الكويت</small></span></a>
+  <nav class="links"><a href="index.html">الرئيسية</a><a href="services.html">خدماتنا</a><a href="tools.html">الأدوات</a><a href="gallery.html" class="on">أعمالنا</a><a href="contact.html">تواصل</a></nav>
+  <a class="btn btn-wa" href="https://wa.me/96566608018?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%A8%D9%88%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D9%8A%D9%85"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-13.3 8L3 21l1.1-4.6A9 9 0 1121 12z"/><path d="M9 9c0 3 3 6 6 6"/></svg> واتساب</a>
+</div></header>
+<section class="hero"><div class="wrap" style="padding:56px 26px 34px;max-width:900px">
+ <span class="kicker">أعمالنا</span>
+ <h1>من مواقع العمل</h1>
+ <p class="lead">لقطات من أعمال البناء والترميم والتشطيبات والأسقف والأصباغ. هذه الصور للعرض في النموذج وتُستبدل بصور مشاريعكم الحقيقية.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="filters">
+  <button class="chip on" data-f="all">الكل</button>
+  <button class="chip" data-f="بناء">بناء</button>
+  <button class="chip" data-f="ترميم">ترميم</button>
+  <button class="chip" data-f="تشطيبات">تشطيبات</button>
+  <button class="chip" data-f="أسقف">أسقف</button>
+  <button class="chip" data-f="أصباغ">أصباغ</button>
+ </div>
+ <div class="gal" id="gal"><figure data-c="بناء"><img src="https://images.pexels.com/photos/5242049/pexels-photo-5242049.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="أعمال بناء وهيكل أسود"><figcaption>أعمال بناء وهيكل أسود</figcaption></figure><figure data-c="بناء"><img src="https://images.pexels.com/photos/10383595/pexels-photo-10383595.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="أعمال خرسانة وطوب"><figcaption>أعمال خرسانة وطوب</figcaption></figure><figure data-c="ترميم"><img src="https://images.pexels.com/photos/38076239/pexels-photo-38076239.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="ترميم وتجديد داخلي"><figcaption>ترميم وتجديد داخلي</figcaption></figure><figure data-c="ترميم"><img src="https://images.pexels.com/photos/5493654/pexels-photo-5493654.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="تجهيز حوائط بعد الترميم"><figcaption>تجهيز حوائط بعد الترميم</figcaption></figure><figure data-c="تشطيبات"><img src="https://images.pexels.com/photos/5493658/pexels-photo-5493658.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="مساح وتشطيب حوائط"><figcaption>مساح وتشطيب حوائط</figcaption></figure><figure data-c="أسقف"><img src="https://images.pexels.com/photos/39767689/pexels-photo-39767689.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="تركيب ألواح أسقف"><figcaption>تركيب ألواح أسقف</figcaption></figure><figure data-c="أسقف"><img src="https://images.pexels.com/photos/6474343/pexels-photo-6474343.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="معالجة أسقف جبس"><figcaption>معالجة أسقف جبس</figcaption></figure><figure data-c="أصباغ"><img src="https://images.pexels.com/photos/6473966/pexels-photo-6473966.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="دهان حوائط بالرول"><figcaption>دهان حوائط بالرول</figcaption></figure><figure data-c="أصباغ"><img src="https://images.pexels.com/photos/36153946/pexels-photo-36153946.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="دهان داخلي"><figcaption>دهان داخلي</figcaption></figure></div>
+ <p class="note" style="margin-top:22px">الصور هنا للعرض فقط — تُستبدل بصور مشاريعكم الحقيقية عند التنفيذ.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="cta-band">
+ <div><h2>نفس المستوى في مشروعك</h2><p>ابعت المساحة ونوع الشغل على واتساب ونحدد معاينة.</p></div>
+ <a class="btn btn-copper" href="https://wa.me/96566608018?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%A8%D9%88%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%83%D9%85%20%D9%88%D8%A3%D9%88%D8%AF%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9">تواصل على واتساب</a>
+</div></div></section>
+
+<script>
+[].slice.call(document.querySelectorAll('.filters .chip')).forEach(function(b){
+ b.addEventListener('click',function(){
+  document.querySelectorAll('.filters .chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+  var f=b.dataset.f;
+  [].slice.call(document.querySelectorAll('#gal figure')).forEach(function(fg){
+   fg.classList.toggle('hide', f!=='all' && fg.dataset.c!==f);
+  });
+ });
+});
+</script>
+<footer><div class="wrap fgrid">
+ <div>
+  <div class="brand" style="margin-bottom:10px"><span class="mark">أ</span><span>أبو أحمد<small>للمقاولات العامة — الكويت</small></span></div>
+  <p style="max-width:44ch">مقاولات عامة، بناء وترميم وتشطيبات داخلية وخارجية في جميع مناطق الكويت.</p>
+ </div>
+ <div>
+  <p style="color:#cfd6de;font-weight:700;margin-bottom:8px">تواصل</p>
+  <p><a href="https://wa.me/96566608018?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%A8%D9%88%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D9%8A%D9%85">واتساب: 66608018</a></p>
+  <p><a href="tel:+96566608018">اتصال مباشر: 66608018</a></p>
+  <p><a href="https://www.instagram.com/mqaol.kuwait" target="_blank" rel="noopener">إنستغرام: mqaol.kuwait</a></p>
+ </div>
+ <div>
+  <p style="color:#cfd6de;font-weight:700;margin-bottom:8px">الصفحات</p>
+  <p><a href="index.html">الرئيسية</a></p><p><a href="services.html">خدماتنا</a></p><p><a href="tools.html">الأدوات</a></p><p><a href="gallery.html">أعمالنا</a></p><p><a href="contact.html">تواصل</a></p>
+ </div>
+</div>
+<div class="wrap" style="margin-top:26px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px">
+ هذه الصفحة نموذج تصميم ومحتواها تجريبي — ليست الصفحة الرسمية للعمل.
+</div></footer></body></html>
