@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>معلم بلاط — كاشي وكربستون وتنسيق حدائق | الكويت</title>
+<meta name="description" content="معلم بلاط متداخل: كاشي، كربستون، تنسيق حدائق. حاسبة كراتين ومونة، ومعاينة أرضية ثلاثية الأبعاد، وطلب على واتساب.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap');
+:root{--ink:#0f1110;--ink2:#171a17;--sand:#f4efe6;--clay:#c2703f;--clay-l:#e2a077;--olive:#5d6b52;--line:rgba(244,239,230,.14);--muted:#9a978d}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--sand);font-family:'Tajawal',system-ui,Tahoma,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:800;line-height:1.3;letter-spacing:-.2px}
+h1{font-size:clamp(2rem,5vw,3.6rem)}
+h2{font-size:clamp(1.5rem,3vw,2.3rem)}
+.lead{color:#cfc9bd;font-weight:300;font-size:clamp(1rem,1.4vw,1.12rem)}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--clay-l);font-weight:700;margin-bottom:14px}
+/* nav */
+header{position:fixed;top:0;right:0;left:0;z-index:50;padding:14px 0;background:rgba(15,17,16,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.mark{width:36px;height:36px;border:1px solid var(--clay);display:grid;place-items:center;color:var(--clay-l);border-radius:2px;font-size:.95rem}
+.navlinks{display:flex;gap:22px;font-size:.94rem;color:#ddd8cb}
+@media(max-width:760px){.navlinks{display:none}}
+.wa{background:#1f9d55;color:#fff;padding:11px 20px;border-radius:2px;font-weight:700;font-size:.92rem;display:inline-flex;align-items:center;gap:8px}
+.wa:hover{background:#25b463}
+/* hero */
+.hero{padding:130px 0 70px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1 span{color:var(--clay-l)}
+.hero .lead{margin-top:18px;max-width:520px}
+.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{padding:14px 26px;border-radius:2px;font-weight:700;border:1px solid transparent;transition:.25s;display:inline-flex;align-items:center;gap:8px}
+.btn.solid{background:var(--clay);color:#16110c}
+.btn.solid:hover{background:var(--clay-l)}
+.btn.ghost{border-color:rgba(244,239,230,.28)}
+.btn.ghost:hover{border-color:var(--clay)}
+.badge-row{display:flex;gap:26px;margin-top:32px;flex-wrap:wrap;font-size:.9rem;color:#bdb8ab}
+.badge-row b{color:#fff;display:block;font-size:1.15rem}
+/* floor preview */
+.stage{position:relative;perspective:900px;perspective-origin:50% 30%;height:min(52vh,420px);cursor:grab;touch-action:pan-y;overflow:hidden}
+.floor3d{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(-18deg);transition:transform .1s linear}
+.tiles{position:absolute;left:50%;top:50%;width:640px;height:640px;margin:-320px 0 0 -320px;background-image:linear-gradient(90deg,rgba(0,0,0,.25) 1px,transparent 1px),linear-gradient(0deg,rgba(0,0,0,.25) 1px,transparent 1px);background-size:80px 80px;background-color:#d9cfbd;box-shadow:0 40px 90px rgba(0,0,0,.6);transition:background-color .35s,background-size .35s}
+.hint{position:absolute;bottom:6px;right:0;font-size:.74rem;color:var(--muted);letter-spacing:.08em}
+/* picker */
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.chip{padding:9px 16px;border:1px solid var(--line);border-radius:2px;font-size:.88rem;cursor:pointer;background:transparent;color:var(--sand);font-family:inherit;transition:.2s}
+.chip.on{background:var(--clay);border-color:var(--clay);color:#16110c;font-weight:700}
+.swatch{width:34px;height:34px;border-radius:2px;border:2px solid transparent;cursor:pointer}
+.swatch.on{border-color:#fff}
+/* sections */
+section{padding:86px 0}
+.alt{background:var(--ink2)}
+.light{background:var(--sand);color:#191b16}
+.light .lead{color:#514e45}
+.light .eyebrow{color:#9c5a2d}
+.sec-head{margin-bottom:40px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.work{border:1px solid var(--line);border-radius:3px;overflow:hidden;background:rgba(255,255,255,.03)}
+.ph{height:200px;display:grid;place-items:center;font-size:.78rem;letter-spacing:.14em;color:#8d8a80;background:repeating-linear-gradient(45deg,#22251f 0 12px,#1c1f1a 12px 24px)}
+.work .cap{padding:14px 16px;font-size:.9rem;color:#c6c1b4}
+/* calculator */
+.calc{display:grid;grid-template-columns:1.05fr .95fr;gap:0;border:1px solid #e0d7c6;border-radius:4px;overflow:hidden;background:#fff}
+@media(max-width:900px){.calc{grid-template-columns:1fr}}
+.calc-in{padding:30px}
+.calc label{display:block;font-size:.86rem;font-weight:700;color:#3c3a32;margin:16px 0 8px}
+.calc .opts{display:flex;gap:8px;flex-wrap:wrap}
+.calc .opt{padding:9px 15px;border:1px solid #d6cdbb;background:#faf7f0;border-radius:2px;cursor:pointer;font-family:inherit;font-size:.88rem}
+.calc .opt.on{background:#191b16;color:#f4efe6;border-color:#191b16}
+.calc input[type=range]{width:100%;accent-color:#c2703f}
+.val{font-weight:800;color:#9c5a2d}
+.calc-out{background:#191b16;color:#f4efe6;padding:30px}
+.line{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(244,239,230,.12);font-size:.94rem}
+.line b{color:var(--clay-l)}
+.note{font-size:.78rem;color:#9c9a8f;margin-top:14px;line-height:1.8}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+.info div{padding:14px 0;border-bottom:1px solid var(--line)}
+.info span{display:block;font-size:.76rem;color:var(--muted);letter-spacing:.1em;margin-bottom:4px}
+.form{display:grid;gap:12px}
+.form input,.form textarea,.form select{background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--sand);padding:13px 15px;border-radius:2px;font-family:inherit;font-size:.95rem;width:100%}
+.form textarea{min-height:110px}
+.sim{font-size:.78rem;color:var(--clay-l);border:1px dashed currentColor;padding:7px 10px;border-radius:3px;display:inline-block;margin:6px 0}
+footer{background:#0b0d0b;padding:52px 0 30px;border-top:1px solid var(--line);font-size:.86rem;color:#8f8b80}
+footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.qa{position:fixed;bottom:12px;right:12px;z-index:99;background:rgba(20,20,18,.94);color:#f3eee2;font-size:11px;font-weight:600;padding:8px 12px;border-radius:3px;border:1px solid rgba(255,255,255,.18);max-width:min(320px,72vw);text-align:center;line-height:1.6}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="#top"><span class="mark">ب</span><span>معلم بلاط<br><small style="font-weight:400;font-size:.66rem;color:#9a978d;letter-spacing:.14em">كاشي · كربستون · تنسيق حدائق</small></span></a>
+<nav class="navlinks"><a href="#floor">شوف البلاط</a><a href="#calc">الحاسبة</a><a href="#work">أعمالنا</a><a href="#contact">تواصل</a></nav>
+<a class="wa" href="https://wa.me/96551143564" target="_blank" rel="noopener">واتساب</a></div></header>
+
+<section class="hero" id="top"><div class="wrap hero-grid">
+<div>
+<span class="eyebrow">الكويت · بلاط وأرضيات</span>
+<h1>شوف البلاط<br>في غرفتك <span>قبل</span> ما تشتري.</h1>
+<p class="lead">كاشي متداخل، كربستون، وتنسيق حدائق. اختر المقاس واللون وشوف الأرضية في غرفة حقيقية، واحسب كراتينك في نفس الصفحة، وبعدها كلّمنا على واتساب.</p>
+<div class="actions"><a class="btn solid" href="#floor">جرّب الأرضية</a><a class="btn ghost" href="https://wa.me/96551143564" target="_blank" rel="noopener">كلّمنا واتساب</a></div>
+<div class="badge-row"><div><b>5.0</b>تقييم العملاء</div><div><b>18</b>تقييمًا</div><div><b>الكويت</b>خدمة داخل الدولة</div></div>
+</div>
+<div class="stage" id="stagewrap">
+<div class="floor3d" id="floor3d"><div class="tiles" id="tiles"></div></div>
+<div class="hint">اسحب لتغيير زاوية النظر</div>
+</div>
+</div></section>
+
+<section class="alt" id="floor"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">معاينة مباشرة</span><h2>اختار المقاس واللون.</h2>
+<p class="lead" style="margin-top:10px">المعاينة توضيحية للشكل واللون، والقياس النهائي يصير في المعاينة على الأرض.</p></div>
+<div class="picker" id="sizes"><button class="chip on" data-s="80">60×60 سم</button><button class="chip" data-s="60">30×60 سم</button><button class="chip" data-s="40">20×20 سم</button><button class="chip" data-s="100">80×80 سم</button></div>
+<div class="picker" id="colors"><button class="swatch on" data-c="#d9cfbd" style="background:#d9cfbd"></button><button class="swatch" data-c="#c9c2b2" style="background:#c9c2b2"></button><button class="swatch" data-c="#8f8b7e" style="background:#8f8b7e"></button><button class="swatch" data-c="#5f5c52" style="background:#5f5c52"></button><button class="swatch" data-c="#b98a63" style="background:#b98a63"></button></div>
+</div></section>
+
+<section class="light" id="calc"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">الحاسبة</span><h2>كم كرتونة تحتاج؟</h2>
+<p class="lead" style="margin-top:10px">احسب قبل ما تروح المعرض. الأرقام تقديرية وتشمل نسبة هالك بسيطة، والقياس النهائي عند المعاينة.</p></div>
+<div class="calc">
+<div class="calc-in">
+<label>المقاس</label><div class="opts" id="csize"><button class="opt on" data-m2="1.44">60×60 سم (1.44 م²)</button><button class="opt" data-m2="1.44">30×60 سم (1.44 م²)</button><button class="opt" data-m2="0.64">20×20 سم (0.64 م²)</button></div>
+<label>المساحة: <span class="val" id="areaval">40 م²</span></label>
+<input type="range" id="area" min="5" max="400" step="1" value="40">
+<label>نسبة الهالك</label><div class="opts" id="waste"><button class="opt" data-w="5">5%</button><button class="opt on" data-w="10">10%</button><button class="opt" data-w="15">15%</button></div>
+</div>
+<div class="calc-out"><h3 style="margin-bottom:12px;color:#fff">الكميات التقديرية</h3><div id="out"></div>
+<p class="note">تقدير استرشادي. لا يشمل الأسعار ولا الأيدي العاملة. نراجع الكميات معك في المعاينة.</p></div>
+</div></div></section>
+
+<section id="work"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">أعمال</span><h2>شغل منفذ.</h2>
+<p class="lead" style="margin-top:10px">الصور أدناه مواضع مخصصة لأعمالك الحقيقية — تُستبدل بصور شغلك عند التنفيذ.</p></div>
+<div class="grid3">
+<div class="work"><div class="ph">صورة عمل — أرضية داخلية</div><div class="cap">أرضية صالة — بورسلان 60×60</div></div>
+<div class="work"><div class="ph">صورة عمل — كربستون</div><div class="cap">كربستون مدخل — تركيب وتربيع</div></div>
+<div class="work"><div class="ph">صورة عمل — حديقة</div><div class="cap">تنسيق حديقة — مسار وممر</div></div>
+</div></div></section>
+
+<section class="alt" id="contact"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">تواصل</span><h2>أرسل المساحة، نرد عليك بالكمية.</h2></div>
+<div class="contact-grid">
+<div class="info">
+<div><span>واتساب</span><p><a class="wa" href="https://wa.me/96551143564" target="_blank" rel="noopener">افتح واتساب</a></p></div>
+<div><span>الهاتف</span><p style="font-size:1.1rem">+965 511 43564</p></div>
+<div><span>الخدمة</span><p>داخل الكويت</p></div>
+<div><span>أوقات الرد</span><p>تُضاف من صاحب العمل</p></div>
+</div>
+<div>
+<span class="sim">نموذج تجريبي — لا يُرسل ولا يُخزَّن أي شيء تكتبه هنا.</span>
+<form class="form" onsubmit="return false">
+<input type="text" placeholder="الاسم">
+<input type="tel" placeholder="رقم الهاتف">
+<input type="text" placeholder="المنطقة ونوع المكان (بيت، حديقة، مدخل)">
+<textarea placeholder="المساحة بالمتر ووصف بسيط للشغل المطلوب"></textarea>
+<button class="btn solid" type="submit" style="justify-content:center">أرسل الطلب</button>
+</form>
+</div>
+</div></div></section>
+
+<footer><div class="wrap row"><div>معلم بلاط متداخل — كاشي، كربستون، تنسيق حدائق · الكويت</div>
+<div>نموذج تصميم مقترح للعرض فقط. الصور والأرقام غير الواردة من صاحب العمل مواضع مخصصة أو تجريبية.</div></div></footer>
+<div class="qa">نموذج تصميم · محتوى تجريبي — ليست الصفحة الرسمية للعمل</div>
+<script>
+const tiles=document.getElementById('tiles'),stage=document.getElementById('stagewrap'),fl=document.getElementById('floor3d');
+let rx=58,rz=-18,drag=false,px=0,py=0;
+stage.addEventListener('pointerdown',e=>{drag=true;px=e.clientX;py=e.clientY;stage.setPointerCapture(e.pointerId)});
+stage.addEventListener('pointermove',e=>{if(!drag)return;rz+=(e.clientX-px)*.3;rx-=(e.clientY-py)*.2;rx=Math.max(30,Math.min(78,rx));px=e.clientX;py=e.clientY;fl.style.transform='rotateX('+rx+'deg) rotateZ('+rz+'deg)'});
+addEventListener('pointerup',()=>drag=false);
+document.querySelectorAll('#sizes .chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#sizes .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');tiles.style.backgroundSize=b.dataset.s+'px '+b.dataset.s+'px'}));
+document.querySelectorAll('#colors .swatch').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#colors .swatch').forEach(x=>x.classList.remove('on'));b.classList.add('on');tiles.style.backgroundColor=b.dataset.c}));
+let m2=1.44,waste=10,area=40;
+const areaEl=document.getElementById('area'),areaV=document.getElementById('areaval');
+document.querySelectorAll('#csize .opt').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#csize .opt').forEach(x=>x.classList.remove('on'));b.classList.add('on');m2=+b.dataset.m2;calc()}));
+document.querySelectorAll('#waste .opt').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#waste .opt').forEach(x=>x.classList.remove('on'));b.classList.add('on');waste=+b.dataset.w;calc()}));
+areaEl.addEventListener('input',()=>{area=+areaEl.value;areaV.textContent=area+' م²';calc()});
+function calc(){
+  const net=area*(1+waste/100);
+  const boxes=Math.ceil(net/m2);
+  const adhesive=Math.ceil(area*4.5);
+  const grout=Math.max(1,Math.ceil(area*0.45));
+  const rows=[['كراتين بلاط',boxes+' كرتونة'],['مونة لصق',adhesive+' كجم'],['روبة (جراوت)',grout+' كجم'],['مساحة مع الهالك',net.toFixed(1)+' م²']];
+  document.getElementById('out').innerHTML=rows.map(r=>'<div class="line"><span>'+r[0]+'</span><b>'+r[1]+'</b></div>').join('');
+}
+calc();
+</script></body></html>
