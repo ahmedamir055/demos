@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صالون جولدن هير حولي — احجز موعدك</title><meta name="description" content="صالون جولدن هير حولي: قص شعر وتحديد لحية في حولي، الكويت. احجز موعدك على واتساب في دقيقة."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0d12;--card:#111722;--line:rgba(255,255,255,.09);--ink:#eef2f7;--muted:#9aa6b4;--blue:#2f6fd0;--blue2:#6ea8ff;--amber:#f0b429}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,Arial,sans-serif;line-height:1.85}
+h1,h2,h3,h4,.brand,.kicker{font-family:'Almarai',system-ui,Arial,sans-serif}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.demo-label{position:fixed;inset-inline-start:14px;bottom:14px;z-index:99;background:rgba(47,111,208,.95);color:#fff;font-size:11.5px;font-weight:700;padding:7px 13px;border-radius:99px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 26px}
+header{position:sticky;top:0;z-index:50;background:rgba(10,13,18,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px}
+.brand .m{width:40px;height:40px;border-radius:11px;background:linear-gradient(150deg,var(--amber),#a87a0d);display:grid;place-items:center;color:#141008;font-weight:800}
+.brand small{display:block;font-family:'Tajawal';font-size:11.5px;color:var(--muted);font-weight:400}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:11px;font-weight:700;font-size:15px;border:1px solid transparent}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-line{border-color:rgba(255,255,255,.22);color:var(--ink)}
+.top{padding:64px 0 40px;text-align:center}
+.kicker{display:inline-block;font-size:12.5px;font-weight:700;color:var(--blue2);border:1px solid rgba(47,111,208,.45);background:rgba(47,111,208,.12);padding:6px 13px;border-radius:99px;margin-bottom:18px}
+h1{font-size:clamp(32px,5.2vw,60px);line-height:1.16;font-weight:800;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--blue2)}
+.lead{color:#c6d0dc;font-size:17.5px;margin:16px auto 0;max-width:56ch}
+.stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:26px;color:var(--muted);font-size:13.5px}
+.stats b{display:block;color:var(--ink);font-size:16px;font-family:'Almarai'}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
+.strip img{width:100%;height:230px;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+section{padding:70px 0}
+.kline{width:54px;height:3px;background:var(--blue);border-radius:2px;margin-bottom:16px}
+h2.big{font-size:clamp(23px,3vw,33px);font-weight:800}
+p.sub{color:var(--muted);margin-top:10px;font-size:16px}
+.booking{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;margin-top:30px}
+.panel{background:linear-gradient(180deg,#111722,#0c1119);border:1px solid var(--line);border-radius:18px;padding:28px}
+.panel h3{font-size:19px;margin-bottom:6px}
+.hint{color:var(--muted);font-size:13.5px;margin-bottom:20px}
+.row{margin:18px 0}
+.row label{display:flex;justify-content:space-between;font-size:14px;color:#c6d0dc;margin-bottom:9px}
+.row label b{color:var(--blue2);font-family:'Almarai'}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{background:rgba(255,255,255,.04);border:1px solid var(--line);color:#c6d0dc;font-family:'Tajawal';font-size:14px;padding:9px 15px;border-radius:99px;cursor:pointer}
+.chip.on{background:rgba(47,111,208,.22);border-color:var(--blue);color:var(--blue2);font-weight:700}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px}
+.slots button{background:rgba(255,255,255,.04);border:1px solid var(--line);color:#c6d0dc;font-family:'Tajawal';font-size:13.5px;padding:10px 0;border-radius:10px;cursor:pointer}
+.slots button.on{background:rgba(47,111,208,.24);border-color:var(--blue);color:#fff;font-weight:700}
+.ticket{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center}
+.ticket .d{font-family:'Almarai';font-size:34px;color:#fff;line-height:1.2}
+.ticket .s{color:var(--blue2);font-family:'Almarai';font-size:15px;margin-top:6px}
+.ticket .m{color:var(--muted);font-size:13.5px;margin-top:10px}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:26px}
+.svc div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.svc h3{font-size:16px}
+.svc span{color:var(--muted);font-size:13px}
+footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--muted);font-size:13.5px}
+@media(max-width:900px){.booking,.svc,.strip{grid-template-columns:1fr}.strip img{height:200px}}
+</style></head><body>
+<div class="demo-label">نموذج تصميم · محتوى تجريبي — ليست الصفحة الرسمية للعمل</div>
+
+<header><div class="wrap nav">
+ <a class="brand" href="#top"><span class="m">G</span><span>جولدن هير<small>حلاقة رجالية — حولي</small></span></a>
+ <a class="btn btn-blue" href="https://wa.me/96555707252?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF">واتساب</a>
+</div></header>
+
+<div class="wrap top" id="top">
+ <span class="kicker">صالون رجالي · حولي</span>
+ <h1>احجز <em>دورك</em> في دقيقة</h1>
+ <p class="lead">اختار اليوم والساعة والخدمة، وتطلع لك تذكرة موعد جاهزة ترسلها على واتساب. بدون مكالمات وبدون انتظار.</p>
+ <div class="stats">
+  <div><b>حولي</b>الكويت</div>
+  <div><b dir="ltr">+965 557 07252</b>واتساب واتصال</div>
+  <div><b>موعد مسبق</b>بدون طابور</div>
+ </div>
+ <div class="strip">
+  <img src="https://images.pexels.com/photos/2307047/pexels-photo-2307047.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="حلاقة شعر"><img src="https://images.pexels.com/photos/7697644/pexels-photo-7697644.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="تحديد لحية"><img src="https://images.pexels.com/photos/5812313/pexels-photo-5812313.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="ماكينة حلاقة">
+ </div>
+</div>
+
+<section id="book" style="padding-top:0"><div class="wrap">
+ <div class="kline"></div><h2 class="big">احجز موعدك</h2>
+ <p class="sub">الموعد يُأكَّد من الصالون على واتساب.</p>
+ <div class="booking">
+  <div class="panel">
+   <h3>اختر الخدمة والوقت</h3>
+   <p class="hint">الأسعار تُحدَّد مع الصالون — لا تُعرض هنا.</p>
+   <div class="row"><label>الخدمة</label><div class="chips" id="svc"></div></div>
+   <div class="row"><label>اليوم</label><div class="chips" id="day"></div></div>
+   <div class="row"><label>الساعة</label><div class="slots" id="slot"></div></div>
+  </div>
+  <div>
+   <div class="ticket"><div class="m">تذكرتك</div><div class="d" id="t1">—</div><div class="s" id="t2"></div><div class="m" id="t3"></div></div>
+   <a class="btn btn-blue" id="send" href="#" style="margin-top:16px;width:100%;justify-content:center">أرسل التذكرة على واتساب</a>
+   <div class="svc" style="margin-top:16px">
+    <div><h3>قص شعر</h3><span>مقص وماكينة</span></div>
+    <div><h3>لحية</h3><span>تحديد وتشذيب</span></div>
+    <div><h3>قص + لحية</h3><span>الباقة الكاملة</span></div>
+    <div><h3>تصفير</h3><span>درجات وتدرّج</span></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap" style="background:linear-gradient(120deg,rgba(47,111,208,.16),rgba(47,111,208,.03));border:1px solid rgba(47,111,208,.3);border-radius:20px;padding:36px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center">
+ <div><h2 class="big">صالون جولدن هير حولي</h2><p style="color:#c6d0dc;font-size:15px">حولي، الكويت · <span dir="ltr">+965 557 07252</span></p></div>
+ <a class="btn btn-blue" href="https://wa.me/96555707252?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF">كلّمنا على واتساب</a>
+</div></section>
+
+<footer><div class="wrap">صالون جولدن هير حولي — حلاقة رجالية، حولي، الكويت.
+<div style="margin-top:8px;font-size:12.5px">هذه الصفحة نموذج تصميم ومحتواها تجريبي — ليست الصفحة الرسمية للعمل.</div></div></footer>
+
+<script>
+(function(){
+ var svcs=['قص شعر','تحديد لحية','قص + لحية','تصفير وتدرّج','أطفال'], days=['اليوم','غدًا','بعد غد'];
+ var slots=['10:00 ص','11:30 ص','1:00 م','2:30 م','4:00 م','5:30 م','7:00 م','8:30 م'];
+ var svc=svcs[2], day=days[0], slot=slots[3];
+ function chips(el,arr,cur,cb){el.innerHTML=arr.map(function(x){return '<button class="chip'+(x===cur?' on':'')+'" data-v="'+x+'">'+x+'</button>'}).join('');
+  [].slice.call(el.querySelectorAll('.chip')).forEach(function(b){b.addEventListener('click',function(){cb(b.dataset.v);render()})});}
+ function render(){
+  chips(document.getElementById('svc'),svcs,svc,function(v){svc=v});
+  chips(document.getElementById('day'),days,day,function(v){day=v});
+  var s=document.getElementById('slot');
+  s.innerHTML=slots.map(function(x){return '<button class="'+(x===slot?'on':'')+'" data-v="'+x+'">'+x+'</button>'}).join('');
+  [].slice.call(s.querySelectorAll('button')).forEach(function(b){b.addEventListener('click',function(){slot=b.dataset.v;render()})});
+  document.getElementById('t1').textContent=slot;
+  document.getElementById('t2').textContent=svc;
+  document.getElementById('t3').textContent=day+' — صالون جولدن هير، حولي';
+  document.getElementById('send').href='https://wa.me/96555707252?text='+encodeURIComponent('مرحباً جولدن هير، أريد موعد: '+svc+' — '+day+' الساعة '+slot);
+ }
+ render();
+})();
+</script></body></html>
