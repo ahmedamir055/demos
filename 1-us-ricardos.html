@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ricardo's Auto Repair Shop — Laredo, TX</title><meta name="description" content="Ricardo's Auto Repair Shop in Laredo, TX. Tell us what your car is doing and request a drop-off. Design sample.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0e1013;--panel:#171a1f;--panel2:#1e2229;--line:#2a2f38;--ink:#f2f4f7;--mut:#9aa3b1;--acc:#ff6a1a;--acc2:#ffb020;--ok:#3ecf8e;--bad:#ff5b5b}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+h1,h2,h3,.brand{font-family:'Barlow Condensed',Inter,sans-serif;letter-spacing:.2px}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.demo{position:fixed;left:12px;bottom:12px;z-index:99;background:#fff;color:#111;font-size:11.5px;font-weight:700;padding:7px 12px;border-radius:99px;box-shadow:0 4px 18px #0008}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;background:#0e1013ee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.brand{font-size:24px;font-weight:800;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.brand i{width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;color:#111;font-style:normal;font-size:20px}
+.right{display:flex;gap:10px;align-items:center}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--mut);padding:7px 13px;font-weight:700;cursor:pointer;font-size:13px}
+.lang button.on{background:var(--acc);color:#111}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn-a{background:var(--acc);color:#111}.btn-l{border-color:var(--line);background:var(--panel2);color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:56px 0 40px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--acc2);margin-bottom:14px}
+h1{font-size:clamp(40px,6vw,74px);line-height:.98;font-weight:800;text-transform:uppercase}h1 em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mut);font-size:17.5px;margin-top:18px;max-width:46ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .ph{position:relative}.hero img{width:100%;height:430px;object-fit:cover;border-radius:18px;border:1px solid var(--line);filter:saturate(.95) contrast(1.05)}
+.badge{position:absolute;left:-14px;bottom:26px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 18px;box-shadow:0 12px 40px #000a}
+.badge b{font-family:'Barlow Condensed';font-size:26px;color:var(--acc2);display:block;line-height:1}
+.badge span{font-size:12.5px;color:var(--mut)}
+section{padding:54px 0}
+h2{font-size:clamp(30px,4vw,46px);text-transform:uppercase;font-weight:800;line-height:1.05}
+.sub{color:var(--mut);margin-top:8px;max-width:60ch}
+.tool{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;margin-top:28px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
+.step{display:flex;align-items:center;gap:10px;margin:22px 0 12px;font-family:'Barlow Condensed';font-size:21px;text-transform:uppercase}
+.step:first-child{margin-top:0}.step b{width:28px;height:28px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:15px}
+.fields{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+select,input[type=text],input[type=tel]{width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:12px;font-family:inherit;font-size:14.5px}
+select:focus,input:focus{outline:2px solid var(--acc);border-color:transparent}
+.sym{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.s{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 8px;text-align:center;cursor:pointer;color:var(--ink);font-family:inherit;font-size:13px;line-height:1.3}
+.s span{display:block;font-size:24px;margin-bottom:4px}.s.on{border-color:var(--acc);background:#2a1c12;box-shadow:inset 0 0 0 1px var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--panel2);border:1px solid var(--line);color:var(--ink);padding:9px 15px;border-radius:99px;cursor:pointer;font-family:inherit;font-size:14px}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#111;font-weight:700}
+.alert{display:none;margin-top:16px;border-radius:12px;padding:13px 15px;font-size:14px;border:1px solid}
+.alert.show{display:block}.alert.red{background:#2a1214;border-color:#6b2226;color:#ffb3b3}.alert.amb{background:#2a2112;border-color:#6b5222;color:#ffd99a}
+.ticket{position:sticky;top:90px;background:linear-gradient(#171a1f,#12151a);border:1px solid var(--line);border-radius:18px;padding:24px}
+.ticket h3{font-size:24px;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
+.ticket h3 small{font-family:Inter;font-size:11px;color:var(--acc2);border:1px solid var(--acc2);padding:2px 8px;border-radius:99px}
+.tl{list-style:none;margin:14px 0}.tl li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.tl li span{color:var(--mut)}.tl li b{text-align:right;font-weight:600}
+.act{display:grid;gap:10px;margin-top:16px}
+.note{color:var(--mut);font-size:12.5px;margin-top:10px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.svc div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}.svc h3{font-size:21px;text-transform:uppercase}.svc p{color:var(--mut);font-size:13.5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}.two img{height:280px;width:100%;object-fit:cover;border-radius:16px;border:1px solid var(--line)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.info div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.info span{display:block;color:var(--mut);font-size:12.5px}.info b{font-size:16px}
+footer{border-top:1px solid var(--line);padding:30px 0 80px;color:var(--mut);font-size:13px}
+@media(max-width:900px){.hero,.tool,.two,.info{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.sym{grid-template-columns:repeat(2,1fr)}.fields{grid-template-columns:1fr}.ticket{position:static}.hero img{height:300px}.badge{left:10px}}
+</style></head><body>
+<div class="demo" data-t="demo">Design sample · not the official site of Ricardo's Auto Repair Shop</div>
+<header><div class="wrap nav"><a class="brand" href="#top"><i>R</i>Ricardo's</a>
+<div class="right"><div class="lang"><button id="en" class="on">EN</button><button id="es">ES</button></div><a class="btn btn-a" href="tel:+19567244541" data-t="call">Call (956) 724-4541</a></div></div></header>
+
+<div class="wrap" id="top"><div class="hero"><div>
+<span class="tag" data-t="tag">Auto repair · Laredo, Texas</span>
+<h1><span data-t="h1a">Tell us what your car is</span> <em data-t="h1b">doing.</em></h1>
+<p class="lead" data-t="lead">Pick your vehicle and what you notice. You get a clear request to call, text or bring in, so the shop knows the problem before you arrive.</p>
+<div class="cta"><a class="btn btn-a" href="#tool" data-t="cta1">Describe the problem</a><a class="btn btn-l" href="https://www.google.com/maps/search/?api=1&query=3102+E+Elm+St+Laredo+TX+78043" target="_blank" rel="noopener" data-t="cta2">Get directions</a></div></div>
+<div class="ph"><img src="https://images.pexels.com/photos/8986130/pexels-photo-8986130.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Car on a lift in a repair garage"><div class="badge"><b>3102 E Elm St</b><span data-t="badge">Laredo, TX 78043</span></div></div></div></div>
+
+<section id="tool" style="padding-top:10px"><div class="wrap">
+<span class="tag" data-t="tooltag">Repair request</span><h2 data-t="toolh">What's going on with your vehicle?</h2>
+<p class="sub" data-t="toolsub">Takes under a minute. This does not diagnose anything. It tells the shop what to expect.</p>
+<div class="tool"><div class="card">
+<div class="step"><b>1</b><span data-t="s1">Your vehicle</span></div>
+<div class="fields"><select id="yr"></select><select id="mk"></select><input id="md" type="text" placeholder="Model (e.g. F-150)"></div>
+<div class="step"><b>2</b><span data-t="s2">What do you notice? (pick any)</span></div>
+<div class="sym" id="sym"></div>
+<div class="alert red" id="al1"></div><div class="alert amb" id="al2"></div>
+<div class="step"><b>3</b><span data-t="s3">Can you drive it?</span></div>
+<div class="chips" id="drv"></div>
+<div class="step"><b>4</b><span data-t="s4">When can you drop it off?</span></div>
+<div class="chips" id="day"></div><div class="chips" id="tm" style="margin-top:8px"></div>
+<div class="step"><b>5</b><span data-t="s5">Your name and phone</span></div>
+<div class="fields" style="grid-template-columns:1fr 1fr"><input id="nm" type="text" placeholder="Name"><input id="ph" type="tel" placeholder="Phone"></div>
+</div>
+<div class="ticket"><h3><span data-t="tk">Repair request</span><small data-t="sample">SAMPLE</small></h3><ul class="tl" id="tl"></ul>
+<div class="act"><a class="btn btn-a" id="smsb" href="#" data-t="text">Text this to the shop</a><button class="btn btn-l" id="copy" data-t="copy">Copy request</button><a class="btn btn-l" href="tel:+19567244541" data-t="call2">Or call (956) 724-4541</a></div>
+<p class="note" data-t="note">Text only works if the shop's number accepts texts. If not, call or copy the request. The shop confirms the time.</p></div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2 data-t="svch">Common repairs</h2><div class="svc" id="svc"></div>
+<div class="two"><img src="https://images.pexels.com/photos/8985518/pexels-photo-8985518.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Mechanic with an engine"><img src="https://images.pexels.com/photos/8986119/pexels-photo-8986119.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Mechanic under a car on a lift"></div>
+<div class="info"><div><span data-t="i1">Address</span><b>3102 E Elm St, Laredo, TX 78043</b></div><div><span data-t="i2">Phone</span><b>(956) 724-4541</b></div><div><span data-t="i3">Hours</span><b data-t="i3v">Call to confirm hours</b></div></div></div></section>
+<footer><div class="wrap"><span data-t="foot">Design sample with placeholder content. Not the official website of Ricardo's Auto Repair Shop. Photos from Pexels.</span></div></footer>
+
+<script>
+(function(){
+var TX={en:{demo:"Design sample · not the official site of Ricardo's Auto Repair Shop",call:"Call (956) 724-4541",tag:"Auto repair · Laredo, Texas",h1a:"Tell us what your car is",h1b:"doing.",lead:"Pick your vehicle and what you notice. You get a clear request to call, text or bring in, so the shop knows the problem before you arrive.",cta1:"Describe the problem",cta2:"Get directions",badge:"Laredo, TX 78043",tooltag:"Repair request",toolh:"What's going on with your vehicle?",toolsub:"Takes under a minute. This does not diagnose anything. It tells the shop what to expect.",s1:"Your vehicle",s2:"What do you notice? (pick any)",s3:"Can you drive it?",s4:"When can you drop it off?",s5:"Your name and phone",tk:"Repair request",sample:"SAMPLE",text:"Text this to the shop",copy:"Copy request",copied:"Copied",call2:"Or call (956) 724-4541",note:"Text only works if the shop's number accepts texts. If not, call or copy the request. The shop confirms the time.",svch:"Common repairs",i1:"Address",i2:"Phone",i3:"Hours",i3v:"Call to confirm hours",foot:"Design sample with placeholder content. Not the official website of Ricardo's Auto Repair Shop. Photos from Pexels.",
+ year:"Year",make:"Make",vehicle:"Vehicle",problems:"Problems",drive:"Drivable?",drop:"Drop-off",name:"Name",phone:"Phone",none:"Not selected yet",
+ syms:["Won't start","Brakes","Check engine light","A/C not cold","Strange noise","Overheating","Oil change","Tires / alignment"],
+ drv:["Yes, it drives fine","Drives, but not well","No, needs a tow"],days:["Today","Tomorrow"],
+ a1:"Safety: if the engine is overheating or the brakes feel unsafe, stop driving and call the shop.",a2:"A check engine light can mean many things. The shop will scan it. Tell them if it is flashing.",
+ svc:[["Brakes","Pads, rotors, brake noise and feel."],["Engine and starting","No-start, rough idle, check engine light."],["A/C and cooling","A/C not cold, overheating, leaks."],["Oil and maintenance","Oil changes and routine service."]],msg:"Hi Ricardo's, I'd like to bring in my vehicle."},
+es:{demo:"Muestra de diseño · no es el sitio oficial de Ricardo's Auto Repair Shop",call:"Llamar (956) 724-4541",tag:"Taller mecánico · Laredo, Texas",h1a:"Dinos qué le pasa a tu",h1b:"carro.",lead:"Elige tu vehículo y lo que notas. Recibes una solicitud clara para llamar, mandar texto o llevar al taller, así el taller sabe el problema antes de que llegues.",cta1:"Describir el problema",cta2:"Cómo llegar",badge:"Laredo, TX 78043",tooltag:"Solicitud de reparación",toolh:"¿Qué le pasa a tu vehículo?",toolsub:"Toma menos de un minuto. No diagnostica nada. Le dice al taller qué esperar.",s1:"Tu vehículo",s2:"¿Qué notas? (elige las que quieras)",s3:"¿Puedes manejarlo?",s4:"¿Cuándo lo puedes dejar?",s5:"Tu nombre y teléfono",tk:"Solicitud de reparación",sample:"MUESTRA",text:"Mandar texto al taller",copy:"Copiar solicitud",copied:"Copiado",call2:"O llama al (956) 724-4541",note:"El texto solo funciona si el número del taller recibe mensajes. Si no, llama o copia la solicitud. El taller confirma la hora.",svch:"Reparaciones comunes",i1:"Dirección",i2:"Teléfono",i3:"Horario",i3v:"Llama para confirmar el horario",foot:"Muestra de diseño con contenido de ejemplo. No es el sitio oficial de Ricardo's Auto Repair Shop. Fotos de Pexels.",
+ year:"Año",make:"Marca",vehicle:"Vehículo",problems:"Problemas",drive:"¿Maneja?",drop:"Entrega",name:"Nombre",phone:"Teléfono",none:"Sin elegir",
+ syms:["No prende","Frenos","Luz de check engine","A/C no enfría","Ruido raro","Se sobrecalienta","Cambio de aceite","Llantas / alineación"],
+ drv:["Sí, maneja bien","Maneja, pero mal","No, necesita grúa"],days:["Hoy","Mañana"],
+ a1:"Seguridad: si el motor se sobrecalienta o los frenos no se sienten seguros, deja de manejar y llama al taller.",a2:"La luz de check engine puede ser muchas cosas. El taller la va a revisar. Avísales si parpadea.",
+ svc:[["Frenos","Pastillas, discos, ruido y respuesta."],["Motor y arranque","No prende, ralentí disparejo, check engine."],["A/C y enfriamiento","A/C no enfría, sobrecalentamiento, fugas."],["Aceite y mantenimiento","Cambios de aceite y servicio de rutina."]],msg:"Hola Ricardo's, quiero llevar mi vehículo."}};
+var L='en',icons=['🔑','🛑','⚠️','❄️','🔊','🌡️','🛢️','🛞'],makes=['Chevrolet','Ford','Toyota','Nissan','Honda','Dodge / Ram','GMC','Jeep','Hyundai','Kia','Other'];
+var st={yr:'',mk:'',sym:[],drv:0,day:0,tm:'10:00 AM'};var tms=['8:00 AM','10:00 AM','12:00 PM','2:00 PM','4:00 PM'];
+function $(i){return document.getElementById(i)}
+function applyT(){document.documentElement.lang=L;[].forEach.call(document.querySelectorAll('[data-t]'),function(e){var v=TX[L][e.dataset.t];if(v)e.textContent=v});$('en').className=L=='en'?'on':'';$('es').className=L=='es'?'on':'';
+$('svc').innerHTML=TX[L].svc.map(function(s){return '<div><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div>'}).join('');
+var y=new Date().getFullYear()+1,o='<option value="">'+TX[L].year+'</option>';for(var i=y;i>=1995;i--)o+='<option>'+i+'</option>';$('yr').innerHTML=o;$('yr').value=st.yr;
+$('mk').innerHTML='<option value="">'+TX[L].make+'</option>'+makes.map(function(m){return '<option>'+m+'</option>'}).join('');$('mk').value=st.mk;render()}
+function render(){var t=TX[L];
+$('sym').innerHTML=t.syms.map(function(s,i){return '<button class="s'+(st.sym.indexOf(i)>-1?' on':'')+'" data-i="'+i+'"><span>'+icons[i]+'</span>'+s+'</button>'}).join('');
+[].forEach.call($('sym').children,function(b){b.onclick=function(){var i=+b.dataset.i,k=st.sym.indexOf(i);k>-1?st.sym.splice(k,1):st.sym.push(i);render()}});
+$('drv').innerHTML=t.drv.map(function(s,i){return '<button class="chip'+(st.drv==i?' on':'')+'" data-i="'+i+'">'+s+'</button>'}).join('');
+[].forEach.call($('drv').children,function(b){b.onclick=function(){st.drv=+b.dataset.i;render()}});
+var d=[];for(var i=0;i<5;i++){var x=new Date();x.setDate(x.getDate()+i);d.push(i<2?t.days[i]:x.toLocaleDateString(L=='es'?'es-US':'en-US',{weekday:'short',month:'short',day:'numeric'}))}
+$('day').innerHTML=d.map(function(s,i){return '<button class="chip'+(st.day==i?' on':'')+'" data-i="'+i+'">'+s+'</button>'}).join('');
+[].forEach.call($('day').children,function(b){b.onclick=function(){st.day=+b.dataset.i;render()}});
+$('tm').innerHTML=tms.map(function(s){return '<button class="chip'+(st.tm==s?' on':'')+'">'+s+'</button>'}).join('');
+[].forEach.call($('tm').children,function(b){b.onclick=function(){st.tm=b.textContent;render()}});
+$('al1').textContent=t.a1;$('al2').textContent=t.a2;
+$('al1').className='alert red'+((st.sym.indexOf(1)>-1||st.sym.indexOf(5)>-1||st.drv==2)?' show':'');$('al2').className='alert amb'+(st.sym.indexOf(2)>-1?' show':'');
+var veh=[st.yr,st.mk,$('md').value.trim()].filter(Boolean).join(' ')||t.none;
+var pr=st.sym.length?st.sym.map(function(i){return t.syms[i]}).join(', '):t.none;
+var rows=[[t.vehicle,veh],[t.problems,pr],[t.drive,t.drv[st.drv]],[t.drop,d[st.day]+', '+st.tm]];if($('nm').value.trim())rows.push([t.name,$('nm').value.trim()]);if($('ph').value.trim())rows.push([t.phone,$('ph').value.trim()]);
+$('tl').innerHTML=rows.map(function(r){return '<li><span>'+r[0]+'</span><b>'+r[1]+'</b></li>'}).join('');
+var msg=t.msg+' '+rows.map(function(r){return r[0]+': '+r[1]}).join('. ')+'.';
+$('smsb').href='sms:+19567244541?&body='+encodeURIComponent(msg);window._msg=msg}
+['yr','mk'].forEach(function(i){$(i).onchange=function(){st[i]=$(i).value;render()}});['md','nm','ph'].forEach(function(i){$(i).oninput=render});
+$('en').onclick=function(){L='en';applyT()};$('es').onclick=function(){L='es';applyT()};
+$('copy').onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(window._msg):Promise.reject()).then(function(){b.textContent=TX[L].copied;setTimeout(function(){b.textContent=TX[L].copy},1500)},function(){})};
+applyT();
+})();
+</script></body></html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Branford Tailor Shop — Newark, NJ</title><meta name="description" content="Branford Tailor Shop in Newark, NJ. Build one alterations ticket for everything you are dropping off. Design sample.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f6f2ea;--card:#fffdf9;--ink:#14213a;--mut:#69707f;--line:#e3dccd;--navy:#14213a;--brass:#b08a3e;--brass2:#d7b46a}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+h1,h2,h3,.brand{font-family:'Cormorant Garamond',Georgia,serif}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.demo{position:fixed;left:12px;bottom:12px;z-index:99;background:var(--navy);color:#fff;font-size:11.5px;font-weight:600;padding:7px 12px;border-radius:99px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+header{background:var(--bg);position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:72px}
+.brand{font-size:28px;font-weight:700;letter-spacing:.3px}.brand small{display:block;font-family:Inter;font-size:10.5px;letter-spacing:2.4px;text-transform:uppercase;color:var(--brass);font-weight:600;margin-top:-4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:4px;font-weight:600;font-size:14.5px;border:1px solid transparent;cursor:pointer;font-family:inherit;letter-spacing:.2px}
+.btn-n{background:var(--navy);color:#fff}.btn-b{background:var(--brass);color:#fff}.btn-o{border-color:var(--navy);background:none;color:var(--navy)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:56px 0 44px}
+.tag{font-size:12px;letter-spacing:2.4px;text-transform:uppercase;color:var(--brass);font-weight:600}
+h1{font-size:clamp(44px,6vw,78px);line-height:1;font-weight:600;margin-top:12px}h1 em{color:var(--brass);font-style:italic}
+.lead{color:var(--mut);font-size:17.5px;margin-top:18px;max-width:46ch}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative}.ph:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--brass2);border-radius:4px}
+.hero img{position:relative;width:100%;height:470px;object-fit:cover;border-radius:4px}
+section{padding:52px 0}h2{font-size:clamp(32px,4vw,48px);font-weight:600;line-height:1.05}.sub{color:var(--mut);margin-top:8px;max-width:60ch}
+.tool{display:grid;grid-template-columns:1.25fr .75fr;gap:24px;margin-top:28px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px}
+.lab{font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:var(--brass);font-weight:600;margin:0 0 10px}
+.garm{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.g{background:#fff;border:1px solid var(--line);border-radius:6px;padding:14px 6px;text-align:center;cursor:pointer;font-family:inherit;font-size:13.5px;color:var(--ink)}
+.g svg{width:30px;height:30px;stroke:var(--navy);fill:none;stroke-width:1.6;display:block;margin:0 auto 6px}
+.g.on{background:var(--navy);color:#fff;border-color:var(--navy)}.g.on svg{stroke:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:#fff;border:1px solid var(--line);padding:9px 15px;border-radius:99px;cursor:pointer;font-family:inherit;font-size:13.5px}.chip.on{background:var(--brass);border-color:var(--brass);color:#fff;font-weight:600}
+.addrow{display:flex;gap:10px;align-items:center;margin-top:16px}.addrow .btn{flex:0 0 auto}
+.sec{margin-top:24px;padding-top:22px;border-top:1px solid var(--line)}
+input[type=text],input[type=date]{width:100%;background:#fff;border:1px solid var(--line);border-radius:4px;padding:12px;font-family:inherit;font-size:14.5px}
+input:focus{outline:2px solid var(--brass)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ticket{position:sticky;top:92px;background:#fff;border:1px solid var(--navy);border-radius:6px;padding:0;overflow:hidden}
+.th{background:var(--navy);color:#fff;padding:18px 22px;display:flex;justify-content:space-between;align-items:center}.th h3{font-size:26px;font-weight:600}.th small{font-size:10.5px;letter-spacing:1.4px;border:1px solid var(--brass2);color:var(--brass2);padding:2px 9px;border-radius:99px;font-weight:600}
+.tb{padding:18px 22px 22px}.tno{font-size:12px;color:var(--mut);letter-spacing:1px}
+.tl{list-style:none;margin:8px 0}.tl li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px;display:flex;justify-content:space-between;gap:10px}.tl li span{color:var(--mut)}.tl li b{font-weight:600;text-align:right}
+.tl li .rm{background:none;border:0;color:var(--brass);cursor:pointer;font-size:12px;margin-left:8px;text-decoration:underline;font-family:inherit}
+.empty{color:var(--mut);font-size:14px;padding:12px 0}
+.alert{background:#fbf1dc;border:1px solid #e5cf9a;border-radius:4px;padding:11px 14px;font-size:13.5px;margin-top:12px;display:none}.alert.show{display:block}
+.act{display:grid;gap:10px;margin-top:16px}.note{font-size:12.5px;color:var(--mut);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}.steps div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px}.steps b{font-family:'Cormorant Garamond';font-size:36px;color:var(--brass);display:block;line-height:1}.steps h3{font-size:22px;margin-top:6px}.steps p{color:var(--mut);font-size:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}.two img{height:300px;width:100%;object-fit:cover;border-radius:6px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.info div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px}.info span{display:block;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--mut)}.info b{font-size:16px;font-weight:600}
+footer{padding:30px 0 80px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:900px){.hero,.tool,.two,.info,.steps,.grid2{grid-template-columns:1fr}.garm{grid-template-columns:repeat(2,1fr)}.hero img{height:320px}.ticket{position:static}.ph:before{display:none}}
+</style></head><body>
+<div class="demo">Design sample · not the official site of Branford Tailor Shop</div>
+<header><div class="wrap nav"><a class="brand" href="#top">Branford Tailor Shop<small>Alterations · Newark, NJ</small></a><a class="btn btn-n" href="tel:+19736247730">Call (973) 624-7730</a></div></header>
+<div class="wrap" id="top"><div class="hero"><div><span class="tag">Alterations and tailoring · Newark</span>
+<h1>One ticket for <em>everything</em> you're dropping off.</h1>
+<p class="lead">Choose each garment and what it needs. Add your deadline. You get a clean ticket to text or show at the counter, so nothing gets missed.</p>
+<div class="cta"><a class="btn btn-b" href="#ticket">Build my ticket</a><a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&query=34+Branford+Pl+Newark+NJ+07102" target="_blank" rel="noopener">Get directions</a></div></div>
+<div class="ph"><img src="https://images.pexels.com/photos/17883304/pexels-photo-17883304.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Tailor at a sewing machine"></div></div></div>
+
+<section id="ticket" style="padding-top:8px"><div class="wrap"><span class="tag">Alterations ticket</span><h2>What needs fixing?</h2>
+<p class="sub">Add as many items as you like. The shop confirms the work, the price and the ready date. Nothing here is a quote.</p>
+<div class="tool"><div class="card">
+<p class="lab">1 · Garment</p><div class="garm" id="garm"></div>
+<p class="lab" style="margin-top:22px">2 · What does it need?</p><div class="chips" id="alt"></div>
+<div class="addrow"><button class="btn btn-n" id="add">Add to ticket</button><span id="msg" style="font-size:13px;color:var(--mut)"></span></div>
+<div class="sec"><p class="lab">3 · When do you need it?</p><div class="grid2"><div><input id="need" type="date"></div><div class="chips" id="how"></div></div></div>
+<div class="sec"><p class="lab">4 · Your name</p><input id="nm" type="text" placeholder="Name for the ticket"></div>
+</div>
+<div class="ticket"><div class="th"><h3>Alterations ticket</h3><small>SAMPLE</small></div><div class="tb"><div class="tno" id="tno"></div><ul class="tl" id="tl"></ul><div class="alert" id="al">Needed in 3 days or less. Call the shop first to check it can be done in time.</div>
+<div class="act"><a class="btn btn-b" id="smsb" href="#">Text this ticket</a><button class="btn btn-o" id="copy">Copy ticket</button><a class="btn btn-n" href="tel:+19736247730">Or call (973) 624-7730</a></div>
+<p class="note">Text works only if the shop's number accepts texts. If not, call or show the copied ticket at the counter.</p></div></div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>How it works</h2><div class="steps"><div><b>1</b><h3>Build the ticket</h3><p>Garments and fixes in one list, with your deadline.</p></div><div><b>2</b><h3>Send or bring it</h3><p>Text it, copy it, or show it at the counter.</p></div><div><b>3</b><h3>Shop confirms</h3><p>The shop confirms the work, price and ready date.</p></div></div>
+<div class="two"><img src="https://images.pexels.com/photos/6765655/pexels-photo-6765655.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Tailor fitting a jacket on a mannequin"><img src="https://images.pexels.com/photos/5830692/pexels-photo-5830692.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Tailor sewing"></div>
+<div class="info"><div><span>Address</span><b>34 Branford Pl, Newark, NJ 07102</b></div><div><span>Phone</span><b>(973) 624-7730</b></div><div><span>Hours</span><b>Call to confirm hours</b></div></div></div></section>
+<footer><div class="wrap">Design sample with placeholder content. Not the official website of Branford Tailor Shop. Photos from Pexels.</div></footer>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+var I={shirt:'<svg viewBox="0 0 32 32"><path d="M11 5l-7 5 3 5 3-2v14h12V13l3 2 3-5-7-5c-1 2-3 3-5 3s-4-1-5-3z"/></svg>',pants:'<svg viewBox="0 0 32 32"><path d="M9 3h14l2 26h-6l-3-16-3 16H7z"/></svg>',jacket:'<svg viewBox="0 0 32 32"><path d="M12 4l-8 5v18h6V14l6 14 6-14v13h6V9l-8-5-4 5z"/></svg>',dress:'<svg viewBox="0 0 32 32"><path d="M12 3l4 4 4-4 1 8-3 3 6 15H8l6-15-3-3z"/></svg>',coat:'<svg viewBox="0 0 32 32"><path d="M12 3l-7 5v21h8V15l3 3 3-3v14h8V8l-7-5-4 5z"/></svg>',skirt:'<svg viewBox="0 0 32 32"><path d="M10 5h12l5 22H5z"/></svg>',jeans:'<svg viewBox="0 0 32 32"><path d="M9 3h14l1 8-2 18h-5l-1-14-1 14h-5L8 11z"/></svg>',other:'<svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 10v12M10 16h12"/></svg>'};
+var G=[['Shirt','shirt',['Shorten sleeves','Take in sides','Shorten length','Replace button','Fix collar or cuff']],['Pants','pants',['Hem','Take in waist','Let out waist','Taper legs','Replace zipper','Patch or repair']],['Jeans','jeans',['Hem (keep original hem)','Take in waist','Taper legs','Replace zipper','Patch or repair']],['Jacket / blazer','jacket',['Shorten sleeves','Take in sides','Shorten length','Fix lining','Replace button']],['Dress','dress',['Hem','Take in sides','Adjust straps','Replace zipper','Fix lining']],['Skirt','skirt',['Hem','Take in waist','Replace zipper']],['Coat','coat',['Shorten sleeves','Fix lining','Replace zipper','Replace button']],['Something else','other',['Tell us at the counter']]];
+var how=['Drop off','Pick up ready items'],gi=0,sel=[],items=[],hi=0,tno='BT-'+Math.floor(1000+Math.random()*9000);
+function draw(){$('garm').innerHTML=G.map(function(g,i){return '<button class="g'+(i==gi?' on':'')+'" data-i="'+i+'">'+I[g[1]]+g[0]+'</button>'}).join('');
+[].forEach.call($('garm').children,function(b){b.onclick=function(){gi=+b.dataset.i;sel=[];draw()}});
+$('alt').innerHTML=G[gi][2].map(function(a){return '<button class="chip'+(sel.indexOf(a)>-1?' on':'')+'">'+a+'</button>'}).join('');
+[].forEach.call($('alt').children,function(b){b.onclick=function(){var a=b.textContent,k=sel.indexOf(a);k>-1?sel.splice(k,1):sel.push(a);$('msg').textContent='';draw()}});
+$('how').innerHTML=how.map(function(h,i){return '<button class="chip'+(hi==i?' on':'')+'" data-i="'+i+'">'+h+'</button>'}).join('');
+[].forEach.call($('how').children,function(b){b.onclick=function(){hi=+b.dataset.i;draw()}});summary()}
+$('add').onclick=function(){if(!sel.length){$('msg').textContent='Pick at least one fix first.';return}items.push({g:G[gi][0],a:sel.slice()});sel=[];$('msg').textContent='Added. Pick another garment or finish below.';draw()};
+function summary(){var rows='';
+if(!items.length)rows='<li class="empty" style="display:block">No items yet. Add a garment and a fix.</li>';
+else rows=items.map(function(it,i){return '<li><span>'+(i+1)+'. '+it.g+'</span><b>'+it.a.join(', ')+'<button class="rm" data-i="'+i+'">remove</button></b></li>'}).join('');
+var nd=$('need').value,nm=$('nm').value.trim();
+rows+='<li><span>Needed by</span><b>'+(nd?new Date(nd+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}):'Not set')+'</b></li><li><span>Visit</span><b>'+how[hi]+'</b></li>'+(nm?'<li><span>Name</span><b>'+nm+'</b></li>':'');
+$('tl').innerHTML=rows;$('tno').textContent='TICKET '+tno+' · '+items.length+(items.length==1?' ITEM':' ITEMS');
+[].forEach.call($('tl').querySelectorAll('.rm'),function(b){b.onclick=function(){items.splice(+b.dataset.i,1);summary()}});
+var soon=nd&&((new Date(nd+'T12:00')-new Date())/864e5<3);$('al').className='alert'+(soon?' show':'');
+var msg='Hi Branford Tailor Shop, alterations ticket '+tno+'. '+(items.length?items.map(function(it,i){return (i+1)+') '+it.g+': '+it.a.join(', ')}).join('. '):'No items listed')+'. Needed by: '+(nd||'not set')+'. '+how[hi]+'.'+(nm?' Name: '+nm+'.':'');
+$('smsb').href='sms:+19736247730?&body='+encodeURIComponent(msg);window._msg=msg}
+$('need').onchange=summary;$('nm').oninput=summary;
+$('copy').onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(window._msg):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy ticket'},1500)},function(){})};
+draw();
+})();
+</script></body></html>

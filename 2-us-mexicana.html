@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Mexicana Bakery & Taqueria — Fresno, CA</title><meta name="description" content="La Mexicana Bakery & Taqueria in Fresno. Build a pickup order or request a custom cake. Design sample.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--cream:#fff6e8;--card:#fffdf8;--ink:#2b1a14;--mut:#7a6558;--line:#ead9c2;--red:#c8372d;--teal:#0f7b72;--gold:#f1a51f;--pink:#e85d8f}
+body{background:var(--cream);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6}
+h1,h2,h3,.brand{font-family:Fraunces,Georgia,serif}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.demo{position:fixed;left:12px;bottom:12px;z-index:99;background:#2b1a14;color:#fff;font-size:11.5px;font-weight:700;padding:7px 12px;border-radius:99px}
+.papel{height:22px;background:repeating-linear-gradient(90deg,var(--red) 0 46px,var(--gold) 46px 92px,var(--teal) 92px 138px,var(--pink) 138px 184px);-webkit-mask:radial-gradient(11px at 11px 0,#0000 98%,#000) 0 0/46px 100%;mask:radial-gradient(11px 11px at 23px 0,#0000 98%,#000) 0 0/46px 100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+header{background:var(--cream);position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:68px}
+.brand{font-weight:800;font-size:22px;color:var(--red)}.brand small{display:block;font-family:'DM Sans';font-size:11.5px;color:var(--mut);font-weight:500;letter-spacing:.6px;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:99px;font-weight:700;font-size:15px;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-r{background:var(--red);color:#fff}.btn-o{border-color:var(--ink);background:none;color:var(--ink)}.btn-t{background:var(--teal);color:#fff}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:48px 0 40px}
+.tag{display:inline-block;background:#fff;border:1px solid var(--line);padding:5px 14px;border-radius:99px;font-size:13px;font-weight:700;color:var(--teal);margin-bottom:16px}
+h1{font-size:clamp(38px,5.4vw,66px);line-height:1.04;font-weight:800}h1 em{font-style:italic;color:var(--red)}
+.lead{color:var(--mut);font-size:18px;margin-top:16px;max-width:44ch}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero img{width:100%;height:440px;object-fit:cover;border-radius:28px 28px 120px 28px;box-shadow:0 24px 60px #2b1a1428}
+section{padding:50px 0}h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.1}.sub{color:var(--mut);margin-top:8px}
+.tabs{display:flex;gap:8px;margin-top:24px}.tab{padding:12px 22px;border-radius:99px;border:2px solid var(--ink);background:none;font-weight:700;font-family:inherit;font-size:15px;cursor:pointer}.tab.on{background:var(--ink);color:#fff}
+.tool{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;margin-top:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.cat{font-family:Fraunces;font-size:20px;font-weight:800;margin:20px 0 10px}.cat:first-child{margin-top:0}
+.item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.item b{font-weight:700}.item small{display:block;color:var(--mut);font-size:12.5px}
+.qty{display:flex;align-items:center;gap:10px}.qty button{width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-size:18px;font-weight:700;cursor:pointer;line-height:1}.qty span{min-width:20px;text-align:center;font-weight:700}
+.row{margin:16px 0}.row>label{display:block;font-size:13.5px;color:var(--mut);margin-bottom:8px;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:#fff;border:2px solid var(--line);padding:9px 16px;border-radius:99px;cursor:pointer;font-family:inherit;font-size:14px;font-weight:500}.chip.on{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
+input[type=text],input[type=tel],input[type=date],textarea{width:100%;background:#fff;border:2px solid var(--line);border-radius:12px;padding:11px 13px;font-family:inherit;font-size:14.5px}textarea{height:70px;resize:vertical}
+.ticket{position:sticky;top:90px;background:#fff;border:2px dashed var(--red);border-radius:22px;padding:24px}
+.ticket h3{font-size:24px;display:flex;justify-content:space-between;align-items:center}.ticket h3 small{font-family:'DM Sans';font-size:11px;font-weight:700;color:var(--red);border:1px solid var(--red);padding:2px 9px;border-radius:99px}
+.tl{list-style:none;margin:12px 0}.tl li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px}.tl li span{color:var(--mut)}.tl li b{text-align:right}
+.act{display:grid;gap:10px;margin-top:14px}.note{font-size:12.5px;color:var(--mut);margin-top:10px}
+.alert{background:#fff0d6;border:1px solid #f0cf8f;border-radius:12px;padding:11px 14px;font-size:13.5px;margin-top:10px;display:none}.alert.show{display:block}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}.gal img{height:280px;width:100%;object-fit:cover;border-radius:22px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.info div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}.info span{display:block;font-size:12.5px;color:var(--mut)}.info b{font-size:16px}
+footer{padding:30px 0 80px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:900px){.hero,.tool,.gal,.info{grid-template-columns:1fr}.hero img{height:300px;border-radius:24px 24px 80px 24px}.ticket{position:static}}
+</style></head><body>
+<div class="demo">Design sample · not the official site of La Mexicana Bakery & Taqueria</div>
+<div class="papel"></div>
+<header><div class="wrap nav"><a class="brand" href="#top">La Mexicana<small>Bakery & Taqueria · Fresno</small></a><a class="btn btn-r" href="tel:+15594559391">Call (559) 455-9391</a></div></header>
+<div class="wrap" id="top"><div class="hero"><div><span class="tag">Fresh pan dulce · tacos · custom cakes</span>
+<h1>Order ahead. <em>Pick up</em> warm.</h1><p class="lead">Build a pickup order for pan dulce and tacos, or request a custom cake for your party. You get a ready-to-send order, so the counter already knows what you want.</p>
+<div class="cta"><a class="btn btn-r" href="#order">Start an order</a><a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&query=4729+E+Belmont+Ave+Fresno+CA+93702" target="_blank" rel="noopener">Get directions</a></div></div>
+<img src="https://images.pexels.com/photos/12097596/pexels-photo-12097596.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Conchas on a bakery tray"></div></div>
+
+<section id="order" style="padding-top:8px"><div class="wrap"><h2>What can we get ready for you?</h2><p class="sub">Sample menu. The shop confirms what's available and the price when it gets your order.</p>
+<div class="tabs"><button class="tab on" id="t1">Pickup order</button><button class="tab" id="t2">Custom cake</button></div>
+<div class="tool"><div class="card" id="left"></div>
+<div class="ticket"><h3><span id="tk">Pickup order</span><small>SAMPLE</small></h3><ul class="tl" id="tl"></ul><div class="alert" id="al"></div>
+<div class="act"><a class="btn btn-r" id="smsb" href="#">Text this order</a><button class="btn btn-o" id="copy">Copy order</button><a class="btn btn-t" href="tel:+15594559391">Or call (559) 455-9391</a></div>
+<p class="note">Text works only if the shop's number accepts texts. If not, call or copy the order. No prices here, the shop quotes them.</p></div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="gal"><img src="https://images.pexels.com/photos/35152905/pexels-photo-35152905.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Pan dulce in a basket"><img src="https://images.pexels.com/photos/8448169/pexels-photo-8448169.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Tacos on a plate"></div>
+<div class="info"><div><span>Address</span><b>4729 E Belmont Ave, Fresno, CA 93702</b></div><div><span>Phone</span><b>(559) 455-9391</b></div><div><span>Hours</span><b>Call to confirm hours</b></div></div></div></section>
+<footer><div class="wrap">Design sample with placeholder content. Not the official website of La Mexicana Bakery & Taqueria. Photos from Pexels.</div></footer>
+<div class="papel" style="transform:scaleY(-1);position:fixed;bottom:0;left:0;right:0;pointer-events:none;opacity:.0"></div>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+var NUM='+15594559391',mode=1;
+var menu=[['Pan dulce',[['Conchas','by the piece'],['Cuernitos','by the piece'],['Orejas','by the piece'],['Empanadas','by the piece'],['Polvorones','by the piece']]],['Tacos',[['Tacos','pick the meat below']]]];
+var meats=['Asada','Al pastor','Carnitas','Pollo','Other (tell us)'];
+var cart={},meat=meats[0],day=0,tm='Morning',nm='',cake={size:'Serves 10-15',flavor:'Tres leches',occ:'Birthday',date:'',text:'',pic:'Pick up'};
+var times=['Morning','Noon','Afternoon','Evening'];
+function days(){var d=[];for(var i=0;i<5;i++){var x=new Date();x.setDate(x.getDate()+i);d.push(i==0?'Today':i==1?'Tomorrow':x.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}))}return d}
+function chips(arr,cur,key){return arr.map(function(a,i){var v=(typeof a=='string')?a:a;return '<button class="chip'+(cur==v?' on':'')+'" data-k="'+key+'" data-v="'+v+'">'+v+'</button>'}).join('')}
+function left(){var h='';
+if(mode==1){menu.forEach(function(c){h+='<div class="cat">'+c[0]+'</div>';c[1].forEach(function(it){var q=cart[it[0]]||0;h+='<div class="item"><div><b>'+it[0]+'</b><small>'+it[1]+'</small></div><div class="qty"><button data-m="'+it[0]+'">−</button><span>'+q+'</span><button data-p="'+it[0]+'">+</button></div></div>'})});
+h+='<div class="row"><label>Taco meat</label><div class="chips">'+chips(meats,meat,'meat')+'</div></div><div class="row"><label>Pickup day</label><div class="chips">'+days().map(function(s,i){return '<button class="chip'+(day==i?' on':'')+'" data-k="day" data-v="'+i+'">'+s+'</button>'}).join('')+'</div></div><div class="row"><label>Pickup time</label><div class="chips">'+chips(times,tm,'tm')+'</div></div><div class="row"><label>Name for the order</label><input id="nm" type="text" placeholder="Your name" value="'+nm.replace(/"/g,'')+'"></div>'}
+else{h+='<div class="cat">Cake details</div><div class="row"><label>Size</label><div class="chips">'+chips(['Serves 10-15','Serves 20-30','Serves 40+'],cake.size,'size')+'</div></div><div class="row"><label>Flavor</label><div class="chips">'+chips(['Tres leches','Chocolate','Vanilla','Strawberry','Other (tell us)'],cake.flavor,'flavor')+'</div></div><div class="row"><label>Occasion</label><div class="chips">'+chips(['Birthday','Quinceañera','Wedding','Baby shower','Other'],cake.occ,'occ')+'</div></div><div class="row"><label>Date you need it</label><input id="cd" type="date" value="'+cake.date+'"></div><div class="row"><label>Writing on the cake (optional)</label><textarea id="ct" placeholder="Example: Feliz cumpleaños, Ana">'+cake.text+'</textarea></div><div class="row"><label>Pickup or delivery</label><div class="chips">'+chips(['Pick up','Ask about delivery'],cake.pic,'pic')+'</div></div><div class="row"><label>Name</label><input id="nm" type="text" placeholder="Your name" value="'+nm.replace(/"/g,'')+'"></div>'}
+$('left').innerHTML=h;bind();summary()}
+function bind(){[].forEach.call($('left').querySelectorAll('[data-m]'),function(b){b.onclick=function(){var k=b.dataset.m;cart[k]=Math.max(0,(cart[k]||0)-1);left()}});
+[].forEach.call($('left').querySelectorAll('[data-p]'),function(b){b.onclick=function(){var k=b.dataset.p;cart[k]=(cart[k]||0)+1;left()}});
+[].forEach.call($('left').querySelectorAll('.chip'),function(b){b.onclick=function(){var k=b.dataset.k,v=b.dataset.v;if(k=='meat')meat=v;else if(k=='day')day=+v;else if(k=='tm')tm=v;else cake[k]=v;left()}});
+if($('nm'))$('nm').oninput=function(){nm=this.value;summary()};if($('cd'))$('cd').onchange=function(){cake.date=this.value;summary()};if($('ct'))$('ct').oninput=function(){cake.text=this.value;summary()}}
+function summary(){var rows=[],msg;
+if(mode==1){$('tk').textContent='Pickup order';var its=Object.keys(cart).filter(function(k){return cart[k]>0});
+rows.push(['Items',its.length?its.map(function(k){return cart[k]+' × '+k}).join(', '):'Nothing added yet']);if(cart['Tacos'])rows.push(['Taco meat',meat]);rows.push(['Pickup',days()[day]+', '+tm]);
+$('al').className='alert';}
+else{$('tk').textContent='Custom cake request';rows.push(['Size',cake.size],['Flavor',cake.flavor],['Occasion',cake.occ],['Needed',cake.date?new Date(cake.date+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}):'Pick a date']);if(cake.text.trim())rows.push(['Writing',cake.text.trim()]);rows.push(['Pickup or delivery',cake.pic]);
+var soon=cake.date&&((new Date(cake.date+'T12:00')-new Date())/864e5<3);$('al').textContent='Needed within 3 days. Call the shop first to check it is possible.';$('al').className='alert'+(soon?' show':'')}
+if(nm.trim())rows.push(['Name',nm.trim()]);
+$('tl').innerHTML=rows.map(function(r){return '<li><span>'+r[0]+'</span><b>'+r[1]+'</b></li>'}).join('');
+msg=(mode==1?'Hi, I would like to place a pickup order. ':'Hi, I would like to request a custom cake. ')+rows.map(function(r){return r[0]+': '+r[1]}).join('. ')+'.';
+$('smsb').href='sms:'+NUM+'?&body='+encodeURIComponent(msg);window._msg=msg}
+$('t1').onclick=function(){mode=1;$('t1').className='tab on';$('t2').className='tab';left()};$('t2').onclick=function(){mode=2;$('t2').className='tab on';$('t1').className='tab';left()};
+$('copy').onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(window._msg):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy order'},1500)},function(){})};
+left();
+})();
+</script></body></html>
