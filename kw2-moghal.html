@@ -99,7 +99,9 @@ footer{border-top:1px solid var(--line);padding:38px 0 60px;color:var(--muted);f
    <div class="row"><label>عدد الأشخاص <b><span id="pv">4</span></b></label><input type="range" id="p" min="1" max="20" value="4"></div>
    <div class="row"><label>اليوم</label><div class="chips" id="day"></div></div>
    <div class="row"><label>الوقت</label><div class="chips" id="time"></div></div>
-   <div class="summary"><div class="big" id="st">—</div><p id="sd"></p><p style="color:#a7b5ac;font-size:13px">هذا ملخص تجريبي — تأكيد الحجز يتم من المطعم.</p></div>
+   <div class="row"><label>الاسم</label><input id="nm" type="text" placeholder="اسم صاحب الحجز" style="background:#0f2019;border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:11px 13px;color:#f2ece0;font-family:inherit;font-size:14px;width:100%"></div>
+   <div class="row"><label>الهاتف</label><input id="ph2" type="tel" dir="ltr" inputmode="tel" placeholder="9xxx xxxx" style="background:#0f2019;border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:11px 13px;color:#f2ece0;font-family:inherit;font-size:14px;width:100%;text-align:left"></div>
+   <div class="summary"><div class="big" id="st">—</div><p id="sd"></p><p id="ref" style="color:#e0a33e;font-size:13.5px;font-weight:700;margin-top:6px"></p><p style="color:#a7b5ac;font-size:13px">هذا ملخص تجريبي — تأكيد الحجز يتم من المطعم.</p></div>
    <a class="btn btn-gold" id="call" href="tel:+9651800188" style="margin-top:18px">اتصل لتأكيد الحجز</a>
   </div>
   <div class="info" id="find">
@@ -136,7 +138,15 @@ footer{border-top:1px solid var(--line);padding:38px 0 60px;color:var(--muted);f
   chips(document.getElementById('time'),times,time,function(v){time=v});
   document.getElementById('st').textContent='طاولة لـ '+n+(n>2?' أشخاص':' أشخاص')+' — '+day+' الساعة '+time;
   document.getElementById('sd').textContent='مغل محل · مجمع لولو الوطن، شارع بيروت، حولي';
+  var nm=document.getElementById('nm').value.trim(), ph=document.getElementById('ph2').value.trim();
+  var code='MG-'+('0'+(days.indexOf(day)+1))+'0'+(times.indexOf(time)+1)+'-'+n;
+  var r='اكتب اسمك ويظهر لك رقم الحجز التجريبي';
+  if(nm){r='رقم الحجز التجريبي: '+code+' — باسم '+nm;}
+  if(ph&&ph.replace(/\D/g,'').length>=7){r+= ' · '+ph;}
+  document.getElementById('ref').textContent=r;
  }
+ document.getElementById('nm').addEventListener('input',render);
+ document.getElementById('ph2').addEventListener('input',render);
  p.addEventListener('input',render); render();
 })();
 </script></body></html>
