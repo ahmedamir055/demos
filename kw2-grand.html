@@ -150,6 +150,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--muted);f
   var msg='مرحباً صالون جراند حولي، أريد موعد حلاقة: '+cut+' — ماكينة '+(+m.value).toFixed(1)+' مم — لحية: '+beard+(ext.length?' — إضافات: '+ext.join(' + '):'')+' — الموعد المطلوب: '+gday+' الساعة '+gtm+(gnm?' — الاسم: '+gnm:'');
   document.getElementById('send').href='https://wa.me/96597630155?text='+encodeURIComponent(msg);
  }
- m.addEventListener('input',render); render();
+ m.addEventListener('input',render); document.getElementById('gnm').addEventListener('input',render);
+ render();
 })();
 </script></body></html>
