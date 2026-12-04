@@ -113,7 +113,7 @@ var st={t:'clean',p:'delta'};
 function draw(){
 var t=T[st.t],c=C[st.p];
 var lo=Math.round(t.low*c),hi=Math.round(t.high*c);
-document.getElementById('est').textContent=(st.p==='cash'?'$'+t.low+'–$'+t.high:'$'+lo+'–$'+hi);
+document.getElementById('est').textContent=(st.p==='cash')?'$'+t.low+'–$'+t.high:((hi===0)?'Covered by your plan':'$'+lo+'–$'+hi);
 document.getElementById('vis').textContent=t.visits;
 document.getElementById('chair').textContent=t.chair;
 var cover=st.p==='cash'?'No plan: the full fee is yours.':'Your plan is expected to cover the rest, subject to your deductible.';
