@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مقاول ترميمات عامة — تجديد وترميم شقق وبيوت | الكويت</title>
+<meta name="description" content="ترميمات عامة: تجديد شقق وبيوت، إصلاح جدران وأسقف، دهان وأرضيات. احسب كميات الترميم لغرفة لغرفة قبل ما تبدأ.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Tajawal:wght@300;400;500;700&display=swap');
+:root{--paper:#faf7f2;--ink:#221c19;--wine:#7d2f2f;--wine2:#a8493f;--sand:#e8ddcc;--muted:#8b8079;--line:rgba(34,28,25,.12)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1150px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Almarai',sans-serif;font-weight:800;line-height:1.45}
+h1{font-size:clamp(2rem,5vw,3.4rem)}
+h2{font-size:clamp(1.5rem,3vw,2.2rem)}
+.lead{color:#5b514b;font-weight:300}
+.eyebrow{display:inline-block;font-size:.76rem;letter-spacing:.2em;color:var(--wine);font-weight:700;margin-bottom:12px}
+header{position:fixed;top:0;right:0;left:0;z-index:50;background:rgba(250,247,242,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:13px 0;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Almarai';font-weight:800;font-size:.97rem}
+.mark{width:34px;height:34px;border:1px solid var(--wine);display:grid;place-items:center;color:var(--wine);border-radius:2px}
+.links{display:flex;gap:20px;font-size:.92rem;color:#514842}
+@media(max-width:780px){.links{display:none}}
+.wa{background:#1f9d55;color:#fff;padding:10px 18px;border-radius:2px;font-weight:700;font-size:.9rem}
+.hero{padding:130px 0 64px}
+.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+@media(max-width:920px){.hg{grid-template-columns:1fr}}
+.hero h1 em{font-style:normal;color:var(--wine)}
+.acts{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{padding:13px 24px;border-radius:2px;font-weight:700;display:inline-flex;align-items:center;gap:8px;transition:.25s;border:1px solid transparent;cursor:pointer;font-family:inherit;font-size:.95rem}
+.btn.solid{background:var(--wine);color:#faf7f2}
+.btn.solid:hover{background:var(--wine2)}
+.btn.ghost{border-color:rgba(34,28,25,.26)}
+.btn.ghost:hover{border-color:var(--wine)}
+.facts{display:flex;gap:24px;margin-top:30px;flex-wrap:wrap;font-size:.88rem;color:#665c56}
+.facts b{display:block;font-family:'Almarai';font-size:1.1rem}
+.plan-card{background:#fff;border:1px solid var(--line);border-radius:3px;padding:22px;box-shadow:0 24px 50px rgba(34,28,25,.08)}
+.plan-card h3{font-size:1rem;margin-bottom:14px}
+.rooms{display:grid;gap:9px}
+.room{display:flex;align-items:center;gap:10px;font-size:.9rem}
+.room .bar{flex:1;height:6px;background:var(--sand);border-radius:3px;overflow:hidden}
+.room .bar i{display:block;height:100%;background:var(--wine)}
+.room span{width:74px;text-align:left;color:var(--muted);font-size:.8rem}
+section{padding:80px 0}
+.alt{background:#f3ece1}
+.dark{background:#221c19;color:#faf7f2}
+.dark .lead{color:#d3c8bd}
+.dark .eyebrow{color:#d98b7c}
+.head{margin-bottom:34px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.card{border:1px solid var(--line);border-radius:3px;overflow:hidden;background:#fff}
+.card .pho{height:225px;overflow:hidden}
+.card .pho img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.card:hover .pho img{transform:scale(1.05)}
+.card .cap{padding:14px 16px}
+.card .cap b{display:block;font-family:'Almarai'}
+.card .cap span{font-size:.85rem;color:var(--muted)}
+/* estimator */
+.est{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#fff}
+@media(max-width:920px){.est{grid-template-columns:1fr}}
+.est-in{padding:26px}
+.est-in label{display:block;font-size:.85rem;font-weight:700;margin:14px 0 6px}
+.est-in input[type=range]{width:100%;accent-color:var(--wine)}
+.v{color:var(--wine);font-weight:800}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{padding:8px 14px;border:1px solid rgba(34,28,25,.2);background:#fdfaf5;border-radius:2px;cursor:pointer;font-family:inherit;font-size:.87rem}
+.opt.on{background:var(--ink);color:#faf7f2;border-color:var(--ink)}
+.est-out{background:#221c19;color:#faf7f2;padding:24px}
+.rows .row{display:flex;justify-content:space-between;border-bottom:1px solid rgba(250,247,242,.12);padding:9px 0;font-size:.9rem}
+.rows .row b{color:#e0a294}
+.small{font-size:.77rem;color:#a89e96;margin-top:12px;line-height:1.8}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;border-top:1px solid rgba(250,247,242,.16);padding-top:30px}
+@media(max-width:900px){.steps{grid-template-columns:1fr}}
+.step .n{font-family:'Almarai';font-size:.78rem;letter-spacing:.2em;color:#d98b7c}
+.step h3{font-size:1.05rem;margin:6px 0 4px}
+.step p{font-size:.86rem;color:#bdb2a9}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+@media(max-width:900px){.cg{grid-template-columns:1fr}}
+.info div{padding:13px 0;border-bottom:1px solid var(--line)}
+.info span{display:block;font-size:.74rem;letter-spacing:.1em;color:var(--muted);margin-bottom:3px}
+.form{display:grid;gap:11px}
+.form input,.form textarea{background:#fff;border:1px solid rgba(34,28,25,.2);color:var(--ink);padding:12px 14px;border-radius:2px;font-family:inherit;font-size:.94rem;width:100%}
+.form textarea{min-height:100px}
+.sim{font-size:.77rem;color:var(--wine);border:1px dashed currentColor;padding:6px 10px;border-radius:3px;display:inline-block;margin-bottom:4px}
+footer{background:#1a1512;padding:46px 0 26px;font-size:.85rem;color:#9d9289}
+.qa{position:fixed;bottom:12px;right:12px;z-index:99;background:rgba(26,21,18,.95);color:#faf7f2;font-size:11px;font-weight:600;padding:8px 12px;border-radius:3px;border:1px solid rgba(255,255,255,.18);max-width:min(320px,72vw);text-align:center;line-height:1.6}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="#top"><span class="mark">ت</span><span>ترميمات ابو احمد<br><small style="font-weight:400;font-size:.64rem;color:#8b8079;letter-spacing:.12em">تجديد · إصلاح · تشطيب</small></span></a>
+<nav class="links"><a href="#est">حاسبة الترميم</a><a href="#work">الأعمال</a><a href="#how">طريقة العمل</a><a href="#contact">تواصل</a></nav>
+<a class="wa" href="https://wa.me/96598552409">واتساب</a></div></header>
+
+<section class="hero" id="top"><div class="wrap hg">
+<div>
+<span class="eyebrow">الكويت · ترميمات</span>
+<h1>البيت القديم<br>يرجع جديد <em>بدون تكسير زايد</em>.</h1>
+<p class="lead" style="margin-top:16px;max-width:520px">ترميم شقق وبيوت، إصلاح جدران وأسقف، دهان وأرضيات. احسب كميات الترميم لغرفة لغرفة قبل ما تبدأ، عشان ما تشتري زيادة ولا تنقص.</p>
+<div class="acts"><a class="btn solid" href="#est">احسب الكميات</a><a class="btn ghost" href="https://wa.me/96598552409">كلّمنا واتساب</a></div>
+<div class="facts"><div><b>5.0</b>تقييم العملاء</div><div><b>الكويت</b>خدمة داخل الدولة</div><div><b>ترميم</b>شامل وجزئي</div></div>
+</div>
+<div class="plan-card">
+<h3>نطاق الترميم النموذجي</h3>
+<div class="rooms">
+<div class="room"><span>دهان</span><div class="bar"><i style="width:88%"></i></div><span>الأساس</span></div>
+<div class="room"><span>جدران</span><div class="bar"><i style="width:70%"></i></div><span>معجون</span></div>
+<div class="room"><span>أسقف</span><div class="bar"><i style="width:45%"></i></div><span>جبس</span></div>
+<div class="room"><span>أرضيات</span><div class="bar"><i style="width:62%"></i></div><span>سيراميك</span></div>
+<div class="room"><span>كهرباء</span><div class="bar"><i style="width:38%"></i></div><span>نقاط</span></div>
+</div>
+</div>
+</div></section>
+
+<section class="alt" id="work"><div class="wrap">
+<div class="head"><span class="eyebrow">الأعمال</span><h2>ثلاثة أنواع شغل.</h2></div>
+<div class="grid3">
+<div class="card"><div class="pho"><img src="https://images.pexels.com/photos/15063590/pexels-photo-15063590.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="ترميم موقع" loading="lazy"></div><div class="cap"><b>ترميم شامل</b><span>تجديد شقة كاملة: جدران، أسقف، أرضيات، دهان.</span></div></div>
+<div class="card"><div class="pho"><img src="https://images.pexels.com/photos/10486084/pexels-photo-10486084.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="تجديد حمام" loading="lazy"></div><div class="cap"><b>حمامات ومطابخ</b><span>تجديد بلاط وقطع، ومعالجة رطوبة.</span></div></div>
+<div class="card"><div class="pho"><img src="https://images.pexels.com/photos/32357250/pexels-photo-32357250.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="نجارة وأبواب" loading="lazy"></div><div class="cap"><b>أبواب ونجارة</b><span>إصلاح وتبديل أبواب وخزائن قديمة.</span></div></div>
+</div></div></section>
+
+<section id="est"><div class="wrap">
+<div class="head"><span class="eyebrow">حاسبة الكميات</span><h2>كم تحتاج من كل مادة؟</h2>
+<p class="lead" style="margin-top:8px">حدد المساحة وارتفاع الجدار ونوع الشغل، وشوف الكميات التقديرية للدهان والمعجون والجبس.</p></div>
+<div class="est">
+<div class="est-in">
+<label>مساحة الأرضية: <span class="v" id="av">60 م²</span></label>
+<input type="range" id="area" min="10" max="400" step="5" value="60">
+<label>ارتفاع الجدار: <span class="v" id="hv">2.8 م</span></label>
+<input type="range" id="hgt" min="2" max="4" step="0.1" value="2.8">
+<label>مستوى الشغل</label>
+<div class="opts" id="lvl"><button class="opt" data-l="1">ترميم بسيط</button><button class="opt on" data-l="2">متوسط</button><button class="opt" data-l="3">شامل</button></div>
+<label>عدد الغرف</label>
+<div class="opts" id="rooms"><button class="opt" data-r="2">2</button><button class="opt on" data-r="4">4</button><button class="opt" data-r="6">6</button></div>
+</div>
+<div class="est-out">
+<h3 style="margin-bottom:10px;color:#fff;font-family:Almarai">الكميات التقديرية</h3>
+<div class="rows" id="rows"></div>
+<p class="small">حساب استرشادي بمعدلات تغطية معتادة، بدون أسعار. الكمية النهائية بعد المعاينة وقياس الجدران الفعلية.</p>
+</div>
+</div></div></section>
+
+<section class="dark" id="how"><div class="wrap">
+<div class="head"><span class="eyebrow">طريقة العمل</span><h2>قبل ما نكسّر.</h2></div>
+<div class="steps">
+<div class="step"><span class="n">01</span><h3>معاينة وتقييم</h3><p>نشوف التلف والرطوبة والكهرباء، ونحدد اللي يحتاج تغيير فعلي.</p></div>
+<div class="step"><span class="n">02</span><h3>نطاق وكميات</h3><p>قايمة مواد وكميات قبل البدء، عشان ما تشتري على مرات.</p></div>
+<div class="step"><span class="n">03</span><h3>تنفيذ وتسليم</h3><p>مراحل متتابعة وتنظيف، وملاحظات تصلح قبل التسليم.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="head"><span class="eyebrow">تواصل</span><h2>أرسل صورة المكان، نرد عليك.</h2></div>
+<div class="cg">
+<div class="info">
+<div><span>واتساب</span><p><a class="wa" href="https://wa.me/96598552409">افتح واتساب</a></p></div>
+<div><span>الهاتف</span><p style="font-size:1.05rem">+965 9855 2409</p></div>
+<div><span>الخدمة</span><p>داخل الكويت</p></div>
+<div><span>أوقات الرد</span><p>تُضاف من صاحب العمل</p></div>
+</div>
+<div>
+<span class="sim">نموذج تجريبي — لا يُرسل ولا يُخزَّن أي شيء تكتبه هنا.</span>
+<form class="form" onsubmit="return false">
+<input type="text" placeholder="الاسم">
+<input type="tel" placeholder="رقم الهاتف">
+<input type="text" placeholder="المنطقة ومساحة المكان">
+<textarea placeholder="وش يحتاج ترميم: دهان، حمام، أرضية، أسقف..."></textarea>
+<button class="btn solid" type="submit" style="justify-content:center">أرسل الطلب</button>
+</form>
+</div>
+</div></div></section>
+
+<footer><div class="wrap">ترميمات ابو احمد — تجديد وإصلاح وتشطيب · الكويت<br><span style="font-size:.8rem;color:#7f746b">نموذج تصميم مقترح للعرض فقط — ليس الموقع الرسمي للعمل.</span></div></footer>
+<div class="qa">نموذج تصميم · محتوى تجريبي — ليست الصفحة الرسمية للعمل</div>
+<script>
+let area=60,hgt=2.8,lvl=2,rooms=4;
+const $=id=>document.getElementById(id);
+function render(){
+  const wall=area*0.9*hgt*2;               // approximate wall area from floor area
+  const ceil=area;
+  const paint=Math.ceil((wall*lvl*0.5)/16); // gallon covers ~32 m2 per coat, 2 coats = 16 m2/gallon
+  const putty=Math.ceil(wall*lvl*0.5/20);   // ~2 kg/m2 over two coats, 20 kg bags
+  const primer=Math.ceil(wall/40);
+  const gypsum=Math.ceil((ceil*lvl*0.5)/2.88); // board is 1.2x2.4 = 2.88 m2
+  const skirting=Math.ceil((area*0.45)/2.4);
+  const rows=[['دهان (جالون تقديري)',paint],['معجون (كيس ٢٠ كجم)',putty],['برايمر (جالون)',primer],['ألواح جبس للأسقف',gypsum],['متر طول بلاطة حائط',skirting],['مساحة الجدران',wall.toFixed(0)+' م²']];
+  $('rows').innerHTML=rows.map(r=>`<div class="row"><span>${r[0]}</span><b>${r[1]}</b></div>`).join('');
+}
+$('area').oninput=e=>{area=+e.target.value;$('av').textContent=area+' م²';render()};
+$('hgt').oninput=e=>{hgt=+e.target.value;$('hv').textContent=hgt.toFixed(1)+' م';render()};
+document.querySelectorAll('#lvl .opt').forEach(b=>b.onclick=()=>{document.querySelectorAll('#lvl .opt').forEach(x=>x.classList.remove('on'));b.classList.add('on');lvl=+b.dataset.l;render()});
+document.querySelectorAll('#rooms .opt').forEach(b=>b.onclick=()=>{document.querySelectorAll('#rooms .opt').forEach(x=>x.classList.remove('on'));b.classList.add('on');rooms=+b.dataset.r;render()});
+render();
+</script></body></html>
