@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALKOt SALon — صالون حلاقة · شارع مكة</title><meta name="description" content="ALKOt SALon في شارع مكة. جهّز طلبك واحجز على واتساب. نموذج تصميم."><link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f3f6fb;--card:#fff;--line:#dbe3ef;--ink:#0e1726;--muted:#657080;--c1:#1d4ed8;--c2:#38bdf8}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,Arial,sans-serif;line-height:1.8}
+h1,h2,h3,.brand,.kicker{font-family:'Almarai',system-ui,Arial,sans-serif}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.demo-label{position:fixed;inset-inline-start:14px;bottom:14px;z-index:99;background:rgba(20,20,20,.9);color:#fff;font-size:11.5px;font-weight:700;padding:7px 13px;border-radius:99px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:18px}
+.brand .m{width:40px;height:40px;border-radius:11px;background:linear-gradient(150deg,var(--c2),var(--c1));display:grid;place-items:center;color:#fff;font-weight:800}
+.brand small{display:block;font-family:'Tajawal';font-size:11.5px;color:var(--muted);font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 20px;border-radius:11px;font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn-c{background:var(--c1);color:#fff}.btn-line{border-color:#cfd6df;background:#fff}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:52px 0 44px}
+.kicker{display:inline-block;font-size:12.5px;font-weight:700;color:var(--c1);border:1px solid var(--line);background:#fff;padding:6px 13px;border-radius:99px;margin-bottom:16px}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.25;font-weight:800}h1 em{font-style:normal;color:var(--c1)}
+.lead{color:var(--muted);font-size:17px;margin-top:14px;max-width:50ch}
+.hero img{width:100%;height:410px;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.12)}
+section{padding:56px 0}.kline{width:54px;height:3px;background:var(--c2);border-radius:2px;margin-bottom:14px}
+h2.big{font-size:clamp(23px,3vw,32px);font-weight:800}p.sub{color:var(--muted);margin-top:8px}
+.builder{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;margin-top:26px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.panel h3{font-size:18px;margin-bottom:4px}.hint{color:var(--muted);font-size:13.5px;margin-bottom:12px}
+.row{margin:16px 0}.row>label{display:block;font-size:13.5px;color:var(--muted);margin-bottom:9px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#f3f5f8;border:1px solid var(--line);color:#232b36;font-family:'Tajawal';font-size:14px;padding:9px 15px;border-radius:99px;cursor:pointer}
+.chip.on{background:var(--c1);border-color:var(--c1);color:#fff;font-weight:700}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{border:1px solid var(--line);background:#f3f5f8;border-radius:12px;padding:8px 2px;text-align:center;cursor:pointer;font-family:inherit;font-size:12px;color:#232b36}
+.day b{display:block;font-family:'Almarai';font-size:17px}.day.on{background:var(--c1);color:#fff;border-color:var(--c1)}
+input[type=text]{border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-family:inherit;font-size:14px;width:100%;background:#fff}
+.ticket{background:#fff;border:1px dashed var(--c1);border-radius:16px;padding:22px;position:relative}
+.ticket .t{font-family:'Almarai';font-size:17px;margin-bottom:10px;display:flex;justify-content:space-between}
+.ticket .t span{font-size:12px;color:var(--c1);font-weight:700}
+.ticket ul{list-style:none;font-size:14.5px}.ticket li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.ticket li:last-child{border:0}.ticket li b{color:var(--c1);font-family:'Almarai';text-align:left}
+.time{margin-top:14px;background:var(--bg);border-radius:12px;padding:12px 14px;font-size:14px}.time b{font-family:'Almarai';font-size:17px;color:var(--c1)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.svc div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}.svc h3{font-size:16px;margin-bottom:4px}.svc p{color:var(--muted);font-size:13.5px}
+.gal{display:grid;grid-template-columns:repeat(1,1fr);gap:14px;margin-top:24px}.gal img{height:260px;width:100%;object-fit:cover;border-radius:16px;border:1px solid var(--line)}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}.info div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.info span{display:block;color:var(--muted);font-size:12.5px}.info b{font-size:15.5px}
+footer{border-top:1px solid var(--line);padding:30px 0 70px;color:var(--muted);font-size:13.5px;background:#fff}
+@media(max-width:900px){.hero,.builder,.svc,.info,.gal{grid-template-columns:1fr}.hero img{height:300px}.days{grid-template-columns:repeat(4,1fr)}}
+</style></head><body>
+<div class="demo-label">نموذج تصميم · محتوى تجريبي — ليست الصفحة الرسمية للعمل</div>
+<header><div class="wrap nav"><a class="brand" href="#top"><span class="m">A</span><span>ALKOt SALon<small>صالون الكوت — شارع مكة</small></span></a>
+<a class="btn btn-c" id="topwa" href="https://wa.me/96565983273">واتساب</a></div></header>
+<div class="wrap" id="top"><div class="hero"><div>
+<span class="kicker">صالون حلاقة · شارع مكة</span><h1>خطوتك <em>الجاية</em> تبدأ بقصة مرتبة</h1><p class="lead">اختار الخدمة واليوم والوقت، وتطلع لك تذكرة موعد وتوصل الطلب للصالون على واتساب.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px"><a class="btn btn-c" href="#build">احجز موعدك</a><a class="btn btn-line" href="tel:+96565983273" dir="ltr">+965 6598 3273</a></div></div>
+<img src="https://images.pexels.com/photos/4625624/pexels-photo-4625624.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="ALKOt SALon"></div></div>
+<section id="build" style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">احجز موعدك</h2><p class="sub">اختار الخدمة واليوم والوقت، وتطلع لك تذكرة موعد جاهزة للإرسال.</p>
+<div class="builder"><div class="panel"><h3>اختياراتك</h3><p class="hint">الأسعار تُحدَّد مع الصالون ولا تُعرض هنا. المدد تقريبية.</p>
+
+<div class="row"><label>الخدمة (تقدر تختار أكثر من واحدة)</label><div class="chips" id="serv"></div></div>
+<div class="row"><label>اليوم</label><div class="days" id="days"></div></div>
+<div class="row"><label>الوقت المناسب</label><div class="chips" id="tm"></div></div>
+<div class="row"><label>الاسم</label><input id="nm" type="text" placeholder="اسمك"></div></div>
+<div><div class="ticket"><div class="t">تذكرة موعد<span>نموذج</span></div><ul id="list"></ul><div class="time">المدة التقريبية: <b id="tmin">—</b></div></div>
+<a class="btn btn-c" id="send" href="#" style="margin-top:14px;width:100%">أرسل الطلب على واتساب</a>
+<p style="color:var(--muted);font-size:12.5px;margin-top:8px">الموعد يتأكد من الصالون على واتساب، والمدة تقريبية.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">خدماتنا</h2><div class="svc"><div><h3>قص شعر</h3><p>قص وتحديد حسب الستايل المطلوب.</p></div><div><h3>تحديد وتشذيب لحية</h3><p>تحديد الخطوط وتشذيب الكثافة.</p></div><div><h3>حلاقة بالموس</h3><p>حلاقة نظيفة بالموس.</p></div><div><h3>غسيل وتصفيف</h3><p>غسيل وتصفيف بعد القص.</p></div><div><h3>عناية بالبشرة</h3><p>تنظيف وعناية بسيطة بالبشرة.</p></div></div>
+<div class="gal"><img src="https://images.pexels.com/photos/7447136/pexels-photo-7447136.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" loading="lazy"></div>
+<div class="info"><div><span>المكان</span><b>شارع مكة — الكويت</b></div><div><span>واتساب واتصال</span><b dir="ltr">+965 6598 3273</b></div><div><span>الحجز</span><b>بموعد على واتساب</b></div></div></div></section>
+<footer><div class="wrap">ALKOt SALon — شارع مكة.<div style="margin-top:8px;font-size:12.5px">هذه الصفحة نموذج تصميم ومحتواها تجريبي — ليست الصفحة الرسمية للعمل. الصور من Pexels.</div></div></footer>
+<script>
+(function(){
+var K='barber',WA='96565983273',MSG0="مرحباً صالون الكوت، أريد حجز موعد";
+var sizes=[],servs=[["قص شعر", 30], ["تحديد وتشذيب لحية", 20], ["حلاقة بالموس", 25], ["غسيل وتصفيف", 15], ["عناية بالبشرة", 30]],times=["10:00 ص", "12:00 م", "2:00 م", "5:00 م", "7:00 م", "9:00 م", "11:00 م"];
+var size=sizes.length?sizes[1]:null,sel=[servs[0][0]],tm=times[2],di=0,nmEl=document.getElementById('nm');
+var days=[];var wd=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+for(var i=0;i<7;i++){var d=new Date();d.setDate(d.getDate()+i);days.push({n:i==0?'اليوم':(i==1?'غدًا':wd[d.getDay()]),d:d.getDate(),m:d.getMonth()+1});}
+function chips(el,arr,isOn,cb){el.innerHTML=arr.map(function(x){return '<button class="chip'+(isOn(x)?' on':'')+'" data-v="'+x+'">'+x+'</button>'}).join('');
+[].forEach.call(el.querySelectorAll('.chip'),function(b){b.onclick=function(){cb(b.dataset.v);render()}})}
+function render(){
+if(sizes.length)chips(document.getElementById('size'),sizes.map(function(s){return s[0]}),function(x){return x===size[0]},function(v){size=sizes.filter(function(s){return s[0]===v})[0]});
+chips(document.getElementById('serv'),servs.map(function(s){return s[0]}),function(x){return sel.indexOf(x)>-1},function(v){var i=sel.indexOf(v);i>-1?sel.splice(i,1):sel.push(v)});
+chips(document.getElementById('tm'),times,function(x){return x===tm},function(v){tm=v});
+document.getElementById('days').innerHTML=days.map(function(x,i){return '<button class="day'+(i==di?' on':'')+'" data-i="'+i+'">'+x.n+'<b>'+x.d+'/'+x.m+'</b></button>'}).join('');
+[].forEach.call(document.querySelectorAll('.day'),function(b){b.onclick=function(){di=+b.dataset.i;render()}});
+var mins=size?size[1]:0;sel.forEach(function(s){servs.forEach(function(x){if(x[0]===s)mins+=x[1]})});
+var day=days[di],dl=day.n+' '+day.d+'/'+day.m,nm=nmEl.value.trim();
+var rows=[];if(size)rows.push(['حجم السيارة',size[0]]);
+rows.push(['الخدمات',sel.length?sel.join(' + '):'لم تُحدَّد'],['الموعد المطلوب',dl+' — '+tm]);if(nm)rows.push(['الاسم',nm]);
+document.getElementById('list').innerHTML=rows.map(function(r){return '<li><span>'+r[0]+'</span><b>'+r[1]+'</b></li>'}).join('');
+var h=Math.floor(mins/60),m=mins%60,t='';if(h)t+=h+' ساعة';if(m)t+=(t?' و':'')+m+' دقيقة';document.getElementById('tmin').textContent=t||'—';
+var msg=MSG0+(size?' — '+size[0]:'')+' — '+sel.join(' + ')+' — الموعد: '+dl+' الساعة '+tm+(nm?' — الاسم: '+nm:'');
+document.getElementById('send').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);}
+nmEl.addEventListener('input',render);render();
+})();
+</script></body></html>
