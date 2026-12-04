@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bosque Baking Company — Albuquerque, NM</title><meta name="description" content="Bosque Baking Company, artisan bread in Albuquerque. Reserve your loaves before they sell out. Design sample.">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--flour:#f7f1e6;--card:#fffdf8;--crust:#3b2416;--mut:#7b6a5c;--line:#e6d9c4;--wheat:#c58a3a;--green:#6c7a3a;--chile:#b8452a}
+body{background:var(--flour);color:var(--crust);font-family:'Work Sans',system-ui,sans-serif;line-height:1.65}
+h1,h2,h3,.brand{font-family:'Young Serif',Georgia,serif;font-weight:400}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.demo{position:fixed;left:12px;bottom:12px;z-index:99;background:var(--crust);color:#fff;font-size:11.5px;font-weight:600;padding:7px 12px;border-radius:99px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{background:var(--flour);position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:70px}
+.brand{font-size:23px}.brand small{display:block;font-family:'Work Sans';font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--wheat);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:99px;font-weight:600;font-size:15px;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-c{background:var(--crust);color:#fff}.btn-w{background:var(--wheat);color:#fff}.btn-o{border-color:var(--crust);background:none;color:var(--crust)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:52px 0 44px}
+.tag{display:inline-block;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:var(--green);margin-bottom:14px}
+h1{font-size:clamp(40px,5.6vw,68px);line-height:1.04}h1 em{font-style:normal;color:var(--chile)}
+.lead{color:var(--mut);font-size:18px;margin-top:16px;max-width:44ch}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero img{width:100%;height:470px;object-fit:cover;border-radius:220px 220px 20px 20px;box-shadow:0 24px 60px #3b241626}
+section{padding:50px 0}h2{font-size:clamp(30px,3.8vw,44px);line-height:1.1}.sub{color:var(--mut);margin-top:8px;max-width:60ch}
+.tool{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;margin-top:26px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.lab{font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:var(--green);font-weight:600;margin:22px 0 10px}.lab:first-child{margin-top:0}
+.item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.item b{font-weight:600}.item small{display:block;color:var(--mut);font-size:12.5px}
+.qty{display:flex;align-items:center;gap:10px}.qty button{width:36px;height:36px;border-radius:50%;border:2px solid var(--crust);background:#fff;font-size:19px;font-weight:600;cursor:pointer;line-height:1}.qty span{min-width:20px;text-align:center;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:#fff;border:2px solid var(--line);padding:10px 16px;border-radius:99px;cursor:pointer;font-family:inherit;font-size:14px;font-weight:500}.chip.on{background:var(--green);border-color:var(--green);color:#fff;font-weight:600}
+input[type=text],textarea{width:100%;background:#fff;border:2px solid var(--line);border-radius:12px;padding:12px;font-family:inherit;font-size:14.5px}textarea{height:68px;resize:vertical}input:focus,textarea:focus{outline:2px solid var(--wheat);border-color:transparent}
+.ticket{position:sticky;top:90px;background:#fff;border:2px dashed var(--wheat);border-radius:22px;padding:24px}
+.ticket h3{font-size:24px;display:flex;justify-content:space-between;align-items:center}.ticket h3 small{font-family:'Work Sans';font-size:11px;font-weight:600;color:var(--chile);border:1px solid var(--chile);padding:2px 9px;border-radius:99px}
+.tl{list-style:none;margin:12px 0}.tl li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px}.tl li span{color:var(--mut)}.tl li b{text-align:right;font-weight:600}
+.alert{background:#fbeed2;border:1px solid #ecd197;border-radius:12px;padding:11px 14px;font-size:13.5px;margin-top:10px;display:none}.alert.show{display:block}
+.act{display:grid;gap:10px;margin-top:14px}.note{font-size:12.5px;color:var(--mut);margin-top:10px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}.how div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}.how b{font-family:'Young Serif';font-size:34px;color:var(--wheat);display:block;line-height:1}.how h3{font-size:20px;margin-top:6px}.how p{color:var(--mut);font-size:14px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}.gal img{height:300px;width:100%;object-fit:cover;border-radius:20px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.info div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.info span{display:block;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--mut)}.info b{font-size:16px;font-weight:600}
+footer{padding:30px 0 80px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:900px){.hero,.tool,.how,.gal,.info{grid-template-columns:1fr}.hero img{height:320px;border-radius:140px 140px 18px 18px}.ticket{position:static}}
+</style></head><body>
+<div class="demo">Design sample · not the official site of Bosque Baking Company</div>
+<header><div class="wrap nav"><a class="brand" href="#top">Bosque Baking Company<small>Artisan bread · Albuquerque</small></a><a class="btn btn-c" href="tel:+15052346061">Call (505) 234-6061</a></div></header>
+<div class="wrap" id="top"><div class="hero"><div><span class="tag">Bread from scratch · Albuquerque</span>
+<h1>Your loaves, <em>set aside</em> before they sell out.</h1>
+<p class="lead">Pick your loaves and a pickup day. You get an order ready to email to the bakery, so your bread is waiting when you arrive.</p>
+<div class="cta"><a class="btn btn-w" href="#order">Reserve loaves</a><a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&query=922+Coal+Ave+SW+Albuquerque+NM+87102" target="_blank" rel="noopener">Get directions</a></div></div>
+<img src="https://images.pexels.com/photos/30826792/pexels-photo-30826792.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Sourdough loaves in paper wraps"></div></div>
+
+<section id="order" style="padding-top:8px"><div class="wrap"><h2>Reserve your bread</h2>
+<p class="sub">Sample loaf list. The bakery's selection changes week to week, so they confirm what is available. No prices here.</p>
+<div class="tool"><div class="card">
+<p class="lab">1 · Loaves</p><div id="items"></div>
+<p class="lab">2 · Pickup day</p><div class="chips" id="day"></div>
+<p class="lab">3 · Pickup window</p><div class="chips" id="win"></div>
+<p class="lab">4 · Your name</p><input id="nm" type="text" placeholder="Name for the order">
+<p class="lab">5 · Anything else? (optional)</p><textarea id="nt" placeholder="Sliced or whole, a gift, a big order for an event..."></textarea>
+</div>
+<div class="ticket"><h3><span>Bread reservation</span><small>SAMPLE</small></h3><ul class="tl" id="tl"></ul>
+<div class="alert" id="al">Orders for tomorrow or sooner may not be possible. Call the bakery first.</div>
+<div class="act"><a class="btn btn-w" id="mail" href="#">Email this order</a><button class="btn btn-o" id="copy">Copy order</button><a class="btn btn-c" href="tel:+15052346061">Or call (505) 234-6061</a></div>
+<p class="note">Email goes to bosquebaking@gmail.com, the address listed publicly for the bakery. The bakery confirms your loaves and the pickup time.</p></div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><h2>How it works</h2><div class="how"><div><b>1</b><h3>Choose</h3><p>Loaves and a pickup day, in under a minute.</p></div><div><b>2</b><h3>Send</h3><p>One tap opens an email with your order filled in.</p></div><div><b>3</b><h3>Pick up</h3><p>The bakery confirms, and sets your bread aside.</p></div></div>
+<div class="gal"><img src="https://images.pexels.com/photos/6810737/pexels-photo-6810737.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Baguettes on a cooling rack"><img src="https://images.pexels.com/photos/30632210/pexels-photo-30632210.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Whole grain loaf in baker's hands"></div>
+<div class="info"><div><span>Address</span><b>922 Coal Ave SW, Albuquerque, NM 87102</b></div><div><span>Phone</span><b>(505) 234-6061</b></div><div><span>Hours</span><b>Call to confirm hours</b></div></div></div></section>
+<footer><div class="wrap">Design sample with placeholder content. Not the official website of Bosque Baking Company. Photos from Pexels.</div></footer>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+var loaves=[['Green chile sourdough','whole loaf'],['Old world rye','whole loaf'],['Sunflower seed multigrain','whole loaf'],['Walnut sourdough','whole loaf'],['Rustic baguette','each']];
+var cart={},di=0,wi=1,wins=['Morning','Midday','Afternoon'];
+var days=[];for(var i=1;i<=14&&days.length<6;i++){var d=new Date();d.setDate(d.getDate()+i);var w=d.getDay();if(w>=3&&w<=6)days.push({l:d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}),n:i})}
+function draw(){$('items').innerHTML=loaves.map(function(l){var q=cart[l[0]]||0;return '<div class="item"><div><b>'+l[0]+'</b><small>'+l[1]+'</small></div><div class="qty"><button data-m="'+l[0]+'">−</button><span>'+q+'</span><button data-p="'+l[0]+'">+</button></div></div>'}).join('');
+[].forEach.call($('items').querySelectorAll('[data-m]'),function(b){b.onclick=function(){cart[b.dataset.m]=Math.max(0,(cart[b.dataset.m]||0)-1);draw()}});
+[].forEach.call($('items').querySelectorAll('[data-p]'),function(b){b.onclick=function(){cart[b.dataset.p]=(cart[b.dataset.p]||0)+1;draw()}});
+$('day').innerHTML=days.map(function(d,i){return '<button class="chip'+(i==di?' on':'')+'" data-i="'+i+'">'+d.l+'</button>'}).join('');
+[].forEach.call($('day').children,function(b){b.onclick=function(){di=+b.dataset.i;draw()}});
+$('win').innerHTML=wins.map(function(w,i){return '<button class="chip'+(i==wi?' on':'')+'" data-i="'+i+'">'+w+'</button>'}).join('');
+[].forEach.call($('win').children,function(b){b.onclick=function(){wi=+b.dataset.i;draw()}});sum()}
+function sum(){var its=Object.keys(cart).filter(function(k){return cart[k]>0}),nm=$('nm').value.trim(),nt=$('nt').value.trim();
+var rows=[['Loaves',its.length?its.map(function(k){return cart[k]+' × '+k}).join(', '):'Nothing added yet'],['Pickup',days[di].l+', '+wins[wi]]];if(nm)rows.push(['Name',nm]);if(nt)rows.push(['Notes',nt]);
+$('tl').innerHTML=rows.map(function(r){return '<li><span>'+r[0]+'</span><b>'+r[1]+'</b></li>'}).join('');
+$('al').className='alert'+(days[di].n<=1?' show':'');
+var body='Hi Bosque Baking Company,\n\nI would like to reserve bread for pickup.\n\n'+rows.map(function(r){return r[0]+': '+r[1]}).join('\n')+'\n\nPlease confirm availability and the pickup time. Thank you.';
+window._msg=body;$('mail').href='mailto:bosquebaking@gmail.com?subject='+encodeURIComponent('Bread reservation'+(nm?' for '+nm:''))+'&body='+encodeURIComponent(body)}
+$('nm').oninput=sum;$('nt').oninput=sum;
+$('copy').onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(window._msg):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy order'},1500)},function(){})};
+draw();
+})();
+</script></body></html>
