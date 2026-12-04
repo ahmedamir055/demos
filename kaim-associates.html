@@ -93,7 +93,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <div class="s"><b>05</b><div><h3>Handover</h3><p>As-built drawings and the maintenance file, in one folder.</p></div></div></div></div>
 <div data-rv style="transition-delay:.08s"><h2>This page is a demo</h2><p style="color:#4a4a47;margin-top:10px;max-width:44ch">The card below is the firm's current site. The filterable index is the rebuild.</p></div></div></div></section>
 <section id="book"><div class="wrap"><h2>Start a project</h2>
-<form onsubmit="return false"><input type="text" placeholder="Name" aria-label="Name"><input type="text" placeholder="Building type" aria-label="Building type"><textarea rows="3" placeholder="The brief, in one or two sentences" aria-label="Brief"></textarea><button type="button">Send the brief</button></form>
+<form onsubmit="return false"><p style="font:600 11px/1.6 system-ui,Tahoma,sans-serif;color:#b8863b;border:1px dashed currentColor;padding:7px 10px;border-radius:3px;margin:8px 0;display:inline-block">Simulated form &mdash; nothing you type is sent or stored.</p><input type="text" placeholder="Name" aria-label="Name"><input type="text" placeholder="Building type" aria-label="Building type"><textarea rows="3" placeholder="The brief, in one or two sentences" aria-label="Brief"></textarea><button type="button">Send the brief</button></form>
 <p class="small">Demo form. It does not send anything.</p></div></section>
 <footer><div class="wrap"><span>Kaim Associates, Inc. &middot; Houston</span><span>Design demo prepared for review. Project details shown are illustrative.</span></div></div></footer>
 <div class="demo-badge">Design demo</div><noscript><style>[data-rv]{opacity:1!important;transform:none!important}</style></noscript><script>(function(){var e=document.querySelectorAll('[data-rv]');if(location.search.indexOf('static')>=0){e.forEach(function(x){x.classList.add('in')});return}if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){e.forEach(function(x){x.classList.add('in')});return}var io=new IntersectionObserver(function(a){a.forEach(function(b){if(b.isIntersecting){b.target.classList.add('in');io.unobserve(b.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});e.forEach(function(x){io.observe(x)});setTimeout(function(){e.forEach(function(x){x.classList.add('in')})},1800)})();</script>
@@ -108,4 +108,5 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  rows.forEach(function(r){r.addEventListener('click',function(){r.classList.toggle('open')})});
  count();
 })();
-</script></body></html>
+</script><div style="position:fixed;bottom:12px;right:12px;z-index:9999;background:rgba(20,20,18,.92);color:#f3eee2;font:600 11px/1.5 system-ui,Tahoma,sans-serif;letter-spacing:.06em;padding:8px 12px;border-radius:3px;border:1px solid rgba(255,255,255,.18);max-width:min(320px,72vw);text-align:center">Design concept &middot; sample content &mdash; not the company's official site</div>
+</body></html>
