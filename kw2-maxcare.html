@@ -82,6 +82,9 @@ footer{border-top:1px solid var(--line);padding:34px 0 60px;color:var(--muted);f
    <p class="hint">الأسعار تُحدَّد مع الفريق — لا تُعرض هنا.</p>
    <div class="row"><label>حجم السيارة</label><div class="chips" id="size"></div></div>
    <div class="row"><label>الخدمات</label><div class="chips" id="serv"></div></div>
+   <div class="row"><label>اليوم</label><div class="chips" id="mday"></div></div>
+   <div class="row"><label>الوقت المناسب</label><div class="chips" id="mtm"></div></div>
+   <div class="row"><label>الاسم</label><input id="mnm" type="text" placeholder="اسمك" style="background:#111a26;border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:11px 13px;color:#e8eef7;font-family:inherit;font-size:14px;width:100%"></div>
   </div>
   <div>
    <div class="out"><div class="t">ملخص الباقة</div><ul id="list"></ul>
@@ -118,6 +121,8 @@ footer{border-top:1px solid var(--line);padding:34px 0 60px;color:var(--muted);f
  var sizes=[['صغيرة',15],['متوسطة',20],['كبيرة',25],['دفع رباعي',30]];
  var servs=[['غسيل خارجي',25],['تنظيف داخلي',20],['تلميع',30],['غسيل محرك',15],['تلميع إطارات',10]];
  var size=sizes[1], sel=['غسيل خارجي','تنظيف داخلي'];
+ var mdays=['اليوم','غدًا','بعد غد'], mtms=['9:00 ص','11:30 ص','2:00 م','5:00 م','8:00 م'];
+ var mday=mdays[0], mtm=mtms[2];
  function chips(el,arr,multi,isOn,cb){
   el.innerHTML=arr.map(function(x){var on=isOn(x);return '<button class="chip'+(on?' on':'')+'" data-v="'+x+'">'+x+'</button>'}).join('');
   [].slice.call(el.querySelectorAll('.chip')).forEach(function(b){b.addEventListener('click',function(){cb(b.dataset.v);render()})});
@@ -128,12 +133,16 @@ footer{border-top:1px solid var(--line);padding:34px 0 60px;color:var(--muted);f
   var mins=size[1];
   sel.forEach(function(s){servs.forEach(function(x){if(x[0]===s) mins+=x[1]})});
   var total=mins;
-  document.getElementById('list').innerHTML=[['حجم السيارة',size[0]],['عدد الخدمات',sel.length],['الخدمات',sel.length?sel.join(' + '):'بدون']].map(function(r){return '<li><span>'+r[0]+'</span><b>'+r[1]+'</b></li>'}).join('');
+  chips(document.getElementById('mday'),mdays,false,function(x){return x===mday},function(v){mday=v});
+  chips(document.getElementById('mtm'),mtms,false,function(x){return x===mtm},function(v){mtm=v});
+  var mnm=document.getElementById('mnm').value.trim();
+  document.getElementById('list').innerHTML=[['حجم السيارة',size[0]],['عدد الخدمات',sel.length],['الخدمات',sel.length?sel.join(' + '):'بدون'],['الموعد المطلوب',mday+' — '+mtm]].map(function(r){return '<li><span>'+r[0]+'</span><b>'+r[1]+'</b></li>'}).join('');
   var h=Math.floor(total/60), m=total%60;
   var txt=''; if(h) txt+=h+' ساعة'; if(m) txt+=(txt?' و':'')+m+' دقيقة'; document.getElementById('tmin').textContent=txt||'—';
-  var msg='مرحباً max care، أريد غسيل: '+size[0]+' — '+sel.join(' + ');
+  var msg='مرحباً max care، أريد غسيل: '+size[0]+' — '+sel.join(' + ')+' — الموعد المطلوب: '+mday+' الساعة '+mtm+(mnm?' — الاسم: '+mnm:'');
   document.getElementById('send').href='https://wa.me/96599329197?text='+encodeURIComponent(msg);
  }
+ document.getElementById('mnm').addEventListener('input',render);
  render();
 })();
 </script></body></html>
