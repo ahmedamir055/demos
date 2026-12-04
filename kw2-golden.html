@@ -83,6 +83,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--muted);f
    <div class="row"><label>الخدمة</label><div class="chips" id="svc"></div></div>
    <div class="row"><label>اليوم</label><div class="chips" id="day"></div></div>
    <div class="row"><label>الساعة</label><div class="slots" id="slot"></div></div>
+   <div class="row"><label>الاسم</label><input id="gnm2" type="text" placeholder="اسمك" style="background:#111a26;border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:11px 13px;color:#e8eef7;font-family:inherit;font-size:14px;width:100%"></div>
   </div>
   <div>
    <div class="ticket"><div class="m">تذكرتك</div><div class="d" id="t1">—</div><div class="s" id="t2"></div><div class="m" id="t3"></div></div>
@@ -120,9 +121,11 @@ footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--muted);f
   [].slice.call(s.querySelectorAll('button')).forEach(function(b){b.addEventListener('click',function(){slot=b.dataset.v;render()})});
   document.getElementById('t1').textContent=slot;
   document.getElementById('t2').textContent=svc;
-  document.getElementById('t3').textContent=day+' — صالون جولدن هير، حولي';
-  document.getElementById('send').href='https://wa.me/96555707252?text='+encodeURIComponent('مرحباً جولدن هير، أريد موعد: '+svc+' — '+day+' الساعة '+slot);
+  var gn=document.getElementById('gnm2').value.trim();
+  document.getElementById('t3').textContent=day+' — صالون جولدن هير، حولي'+(gn?' — '+gn:'');
+  document.getElementById('send').href='https://wa.me/96555707252?text='+encodeURIComponent('مرحباً جولدن هير، أريد موعد: '+svc+' — '+day+' الساعة '+slot+(gn?' — الاسم: '+gn:''));
  }
+ document.getElementById('gnm2').addEventListener('input',render);
  render();
 })();
 </script></body></html>
