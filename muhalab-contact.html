@@ -146,8 +146,12 @@ footer .bot{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);di
 .reveal{opacity:1}
 .reveal.in{opacity:1;transform:none}
 .reveal.in{opacity:1;transform:none}
-.demo-tag{position:fixed;bottom:14px;left:14px;z-index:70;background:rgba(176,141,87,.95);color:#15170f;font-size:.72rem;font-weight:800;letter-spacing:.1em;padding:7px 13px;border-radius:2px}
-</style></head><body><header class="nav" id="nav"><div class="wrap navin">
+.sample-note{font-size:.78rem;color:#8a6a35;border:1px dashed #b08d57;padding:8px 12px;border-radius:2px;display:inline-block;margin-bottom:18px;background:rgba(176,141,87,.08)}
+section.light .sample-note{background:#fdf6e7}
+.demo-tag{position:fixed;bottom:14px;left:14px;z-index:70;background:rgba(176,141,87,.97);color:#15170f;font-size:.72rem;font-weight:800;letter-spacing:.08em;padding:8px 14px;border-radius:2px;max-width:min(320px,70vw);line-height:1.5;text-align:center}
+</style></head><body>
+<div class="demo-tag">نموذج تصميم · محتوى تجريبي للعرض — ليست الصفحة الرسمية للشركة</div>
+<header class="nav" id="nav"><div class="wrap navin">
 <a class="brand" href="muhalab-home.html"><span class="mark">م</span><span>شركة المهلب<br><small style="font-weight:400;font-size:.68rem;color:#8d8a80;letter-spacing:.18em">للمقاولات والتجارة</small></span></a>
 <nav class="menu"><a href="muhalab-home.html" class="">الرئيسية</a><a href="muhalab-projects.html" class="">مشاريعنا</a><a href="muhalab-services.html" class="">خدماتنا</a><a href="muhalab-about.html" class="">عن الشركة</a><a href="muhalab-contact.html" class="on">تواصل معنا</a></nav>
 <a class="cta" href="muhalab-contact.html">اطلب زيارة</a>
@@ -157,7 +161,8 @@ footer .bot{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);di
 <section class="blk" style="padding-top:150px"><div class="wrap">
 <span class="eyebrow">تواصل</span>
 <h1 style="font-size:clamp(1.9rem,4vw,3.1rem)">اطلب زيارة<br>للموقع.</h1>
-<p class="lead" style="margin-top:16px;max-width:600px">اكتب لنا نوع المساحة والمنطقة وما تريد تنفيذه، ونرجع لك بموعد زيارة وقياس. الزيارة مجانية داخل الكويت.</p>
+<p class="lead" style="margin-top:16px;max-width:600px">هيكل صفحة التواصل. النموذج أدناه تجريبي ولا يجمع أي بيانات ولا يرسل شيئًا.</p>
+<p class="sample-note">نموذج تجريبي: لا يُرسل ولا يُخزَّن أي شيء تكتبه هنا. في الموقع الحقيقي يصل الطلب إلى بريد الشركة.</p>
 <div class="grid2" style="margin-top:52px;align-items:start">
 <form class="form reveal" onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
 <input type="text" placeholder="الاسم" required>
@@ -166,14 +171,14 @@ footer .bot{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);di
 <select><option>نوع العمل: تشطيب كامل</option><option>بلاط</option><option>دهان</option><option>جبس وأسقف</option><option>تجديد جزئي</option><option>توريد مواد</option></select>
 <textarea placeholder="تفاصيل إضافية: المساحة، موعد البدء المتوقع، أي ملاحظات"></textarea>
 <button class="btn solid" type="submit" style="justify-content:center">أرسل الطلب</button>
-<p class="ok" style="display:none;color:#d9b87e;font-size:.9rem;margin-top:6px">نموذج عرض — في الموقع الحقيقي يصل الطلب إلى بريد الشركة مباشرة.</p>
+<p class="ok" style="display:block;color:#d9b87e;font-size:.85rem;margin-top:6px">هذا نموذج تجريبي: لا يرسل أي بيانات. في الموقع الحقيقي يصل الطلب إلى بريد الشركة.</p>
 </form>
 <div class="info reveal">
-<div><span>الهاتف / واتساب</span><p style="color:#e8e3d6">+965 0000 0000 <em style="color:#8d8a80;font-style:normal;font-size:.82rem">(يُستكمل الرقم الحقيقي)</em></p></div>
-<div><span>البريد</span><p style="color:#e8e3d6">info@al-muhalab.com</p></div>
+<div><span>الهاتف / واتساب</span><p style="color:#e8e3d6">يُضاف رقم الشركة هنا عند التنفيذ</p></div>
+<div><span>البريد</span><p style="color:#e8e3d6">بريد الشركة يُضاف عند التنفيذ</p></div>
 <div><span>الموقع</span><p style="color:#e8e3d6">دولة الكويت — نخدم جميع المناطق</p></div>
-<div><span>أوقات العمل</span><p style="color:#e8e3d6">السبت – الخميس · 8:00 ص – 6:00 م</p></div>
-<div><span>الزيارة</span><p style="color:#e8e3d6">مجانية داخل الكويت، بموعد مسبق</p></div>
+<div><span>أوقات العمل</span><p style="color:#e8e3d6">تُضاف من الشركة</p></div>
+<div><span>الزيارة</span><p style="color:#e8e3d6">شروط الزيارة تُضاف من الشركة</p></div>
 </div></div></div></section>
 <section class="blk alt"><div class="wrap" style="text-align:center"><h2 style="max-width:680px;margin:0 auto">قبل أن تطلب الزيارة، جرّب حاسبة المواد.</h2>
 <p class="lead" style="margin:16px auto 0;max-width:520px">تعرف كمياتك التقديرية في دقيقة، وتصل للزيارة وأنت تعرف ما تحتاجه.</p>
@@ -184,8 +189,8 @@ footer .bot{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);di
 <div><h4>الموقع</h4><a href="muhalab-home.html">الرئيسية</a><a href="muhalab-projects.html">مشاريعنا</a><a href="muhalab-services.html">خدماتنا</a><a href="muhalab-about.html">عن الشركة</a></div>
 <div><h4>خدماتنا</h4><a href="muhalab-services.html">أعمال البلاط</a><a href="muhalab-services.html">الدهان والتشطيبات</a><a href="muhalab-services.html">الجبس والأسقف</a><a href="muhalab-services.html">توريد المواد</a></div>
 <div><h4>تواصل</h4><a href="muhalab-contact.html">اطلب زيارة</a><a href="muhalab-contact.html">اتصل بنا</a><p style="color:#7d7a70;font-size:.85rem">دولة الكويت</p></div>
-</div><div class="bot"><span>© 2026 شركة المهلب للمقاولات والتجارة. جميع الحقوق محفوظة.</span><span>نموذج تصميم مقترح — صفحة عرض أعمال، وليست الموقع الرسمي.</span></div></div></footer>
-<div class="demo-tag">DESIGN DEMO</div><script>
+</div><div class="bot"><span>© 2026 شركة المهلب للمقاولات والتجارة. جميع الحقوق محفوظة.</span><span>نموذج تصميم مقترح للعرض فقط. الأرقام والأسماء والمشاريع في هذه الصفحة تجريبية وليست بيانات الشركة.</span></div></div></footer>
+<script>
 const nav=document.getElementById('nav');
 addEventListener('scroll',()=>{nav.classList.toggle('solid',scrollY>40)});
 const sheet=document.getElementById('sheet');
