@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نجار مبارك الكبير — مطابخ وخزائن على المقاس | الكويت</title>
+<meta name="description" content="نجارة في مبارك الكبير: مطابخ، خزائن، أبواب. خطّط شكل المطبخ (خط واحد، زاوية، حرف U) وشوف أمتار الكاونتر وعدد الوحدات.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Tajawal:wght@300;400;500;700&display=swap');
+:root{--ivory:#f7f4ee;--ink:#1c1b19;--char:#26241f;--brass:#b98b4e;--brass2:#d8ae74;--muted:#8a847a;--line:rgba(28,27,25,.14)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1150px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Almarai',sans-serif;font-weight:800;line-height:1.45}
+h1{font-size:clamp(2rem,5vw,3.4rem)}
+h2{font-size:clamp(1.5rem,3vw,2.2rem)}
+.lead{color:#5a554d;font-weight:300}
+.eyebrow{display:inline-block;font-size:.76rem;letter-spacing:.22em;color:#96703c;font-weight:700;margin-bottom:12px}
+header{position:fixed;top:0;right:0;left:0;z-index:50;background:rgba(247,244,238,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:13px 0;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Almarai';font-weight:800;font-size:.97rem}
+.mark{width:34px;height:34px;border:1px solid var(--brass);display:grid;place-items:center;color:#96703c;border-radius:50%}
+.links{display:flex;gap:20px;font-size:.92rem;color:#4f4a43}
+@media(max-width:780px){.links{display:none}}
+.wa{background:#1f9d55;color:#fff;padding:10px 18px;border-radius:2px;font-weight:700;font-size:.9rem}
+.hero{padding:130px 0 64px}
+.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+@media(max-width:920px){.hg{grid-template-columns:1fr}}
+.hero h1 em{font-style:normal;color:#96703c}
+.acts{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{padding:13px 24px;border-radius:2px;font-weight:700;display:inline-flex;align-items:center;gap:8px;transition:.25s;border:1px solid transparent;cursor:pointer;font-family:inherit;font-size:.95rem}
+.btn.solid{background:var(--char);color:var(--ivory)}
+.btn.solid:hover{background:#3a362e}
+.btn.ghost{border-color:rgba(28,27,25,.26)}
+.btn.ghost:hover{border-color:var(--brass)}
+.facts{display:flex;gap:24px;margin-top:30px;flex-wrap:wrap;font-size:.88rem;color:#635d54}
+.facts b{display:block;font-family:'Almarai';font-size:1.1rem}
+.shapes{display:grid;gap:10px}
+.sh{border:1px solid var(--line);border-radius:3px;padding:12px;display:flex;align-items:center;gap:14px;background:#fff}
+.sh svg{width:64px;height:44px;flex:none;stroke:var(--brass);fill:none;stroke-width:1.4}
+.sh b{font-family:'Almarai';font-size:.9rem;display:block}
+.sh span{font-size:.78rem;color:var(--muted)}
+section{padding:80px 0}
+.alt{background:#f1ece2}
+.dark{background:var(--char);color:var(--ivory)}
+.dark .lead{color:#cfc7ba}
+.dark .eyebrow{color:var(--brass2)}
+.head{margin-bottom:34px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.card{border:1px solid var(--line);border-radius:3px;overflow:hidden;background:#fff}
+.card .pho{height:225px;overflow:hidden}
+.card .pho img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.card:hover .pho img{transform:scale(1.05)}
+.card .cap{padding:14px 16px}
+.card .cap b{display:block;font-family:'Almarai'}
+.card .cap span{font-size:.85rem;color:var(--muted)}
+/* planner */
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#fff}
+@media(max-width:920px){.kp{grid-template-columns:1fr}}
+.kp-in{padding:26px}
+.kp-in label{display:block;font-size:.85rem;font-weight:700;margin:14px 0 6px}
+.kp-in input[type=range]{width:100%;accent-color:var(--brass)}
+.v{color:#96703c;font-weight:800}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{padding:8px 14px;border:1px solid rgba(28,27,25,.2);background:#fdfbf6;border-radius:2px;cursor:pointer;font-family:inherit;font-size:.87rem}
+.opt.on{background:var(--char);color:var(--ivory);border-color:var(--char)}
+.kp-out{background:var(--char);color:var(--ivory);padding:22px}
+#plansvg{width:100%;height:auto;background:#191712;border-radius:3px}
+.rows .row{display:flex;justify-content:space-between;border-bottom:1px solid rgba(247,244,238,.12);padding:9px 0;font-size:.9rem}
+.rows .row b{color:var(--brass2)}
+.small{font-size:.77rem;color:#a9a196;margin-top:12px;line-height:1.8}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;border-top:1px solid rgba(247,244,238,.16);padding-top:30px}
+@media(max-width:900px){.steps{grid-template-columns:1fr}}
+.step .n{font-family:'Almarai';font-size:.78rem;letter-spacing:.2em;color:var(--brass2)}
+.step h3{font-size:1.05rem;margin:6px 0 4px}
+.step p{font-size:.86rem;color:#bdb5a8}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+@media(max-width:900px){.cg{grid-template-columns:1fr}}
+.info div{padding:13px 0;border-bottom:1px solid var(--line)}
+.info span{display:block;font-size:.74rem;letter-spacing:.1em;color:var(--muted);margin-bottom:3px}
+.form{display:grid;gap:11px}
+.form input,.form textarea{background:#fff;border:1px solid rgba(28,27,25,.2);color:var(--ink);padding:12px 14px;border-radius:2px;font-family:inherit;font-size:.94rem;width:100%}
+.form textarea{min-height:100px}
+.sim{font-size:.77rem;color:#96703c;border:1px dashed currentColor;padding:6px 10px;border-radius:3px;display:inline-block;margin-bottom:4px}
+footer{background:#14130f;padding:46px 0 26px;font-size:.85rem;color:#9a9285}
+.qa{position:fixed;bottom:12px;right:12px;z-index:99;background:rgba(20,19,15,.95);color:#f7f4ee;font-size:11px;font-weight:600;padding:8px 12px;border-radius:3px;border:1px solid rgba(255,255,255,.18);max-width:min(320px,72vw);text-align:center;line-height:1.6}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="#top"><span class="mark">م</span><span>نجار مبارك الكبير<br><small style="font-weight:400;font-size:.64rem;color:#8a847a;letter-spacing:.12em">مطابخ · خزائن · أبواب</small></span></a>
+<nav class="links"><a href="#plan">خطّط مطبخك</a><a href="#work">الأعمال</a><a href="#how">طريقة العمل</a><a href="#contact">تواصل</a></nav>
+<a class="wa" href="https://wa.me/96597242552">واتساب</a></div></header>
+
+<section class="hero" id="top"><div class="wrap hg">
+<div>
+<span class="eyebrow">مبارك الكبير · الكويت</span>
+<h1>مطبخك على<br>شكل <em>مساحتك</em> بالضبط.</h1>
+<p class="lead" style="margin-top:16px;max-width:520px">مطابخ وخزائن وأبواب خشب. خطّط شكل المطبخ — خط واحد، زاوية، أو حرف U — وشوف أمتار الكاونتر وعدد الوحدات قبل ما تكلّم النجار.</p>
+<div class="acts"><a class="btn solid" href="#plan">خطّط مطبخك</a><a class="btn ghost" href="https://wa.me/96597242552">كلّمنا واتساب</a></div>
+<div class="facts"><div><b>الكويت</b>تنفيذ وتركيب</div><div><b>3</b>أشكال مطابخ</div><div><b>على المقاس</b>بدون قوالب جاهزة</div></div>
+</div>
+<div class="shapes">
+<div class="sh"><svg viewBox="0 0 64 44"><path d="M6 36h52"/><rect x="6" y="26" width="52" height="8"/></svg><div><b>خط واحد</b><span>مناسب للمساحات الضيقة</span></div></div>
+<div class="sh"><svg viewBox="0 0 64 44"><path d="M6 36h30v-24"/><rect x="6" y="26" width="30" height="8"/><rect x="28" y="4" width="8" height="26"/></svg><div><b>زاوية L</b><span>أكثر استخدامًا في الشقق</span></div></div>
+<div class="sh"><svg viewBox="0 0 64 44"><path d="M6 36h52M6 36V10h52"/><rect x="6" y="26" width="52" height="8"/><rect x="6" y="4" width="8" height="26"/><rect x="50" y="4" width="8" height="26"/></svg><div><b>حرف U</b><span>أكبر مساحة عمل وتخزين</span></div></div>
+</div>
+</div></section>
+
+<section class="alt" id="work"><div class="wrap">
+<div class="head"><span class="eyebrow">الأعمال</span><h2>ثلاثة أنواع شغل.</h2></div>
+<div class="grid3">
+<div class="card"><div class="pho"><img src="https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="مطبخ خشب" loading="lazy"></div><div class="cap"><b>مطابخ</b><span>وحدات سفلية وعلوية، أدراج، وتركيب على المقاس.</span></div></div>
+<div class="card"><div class="pho"><img src="https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="خزانة غرفة نوم" loading="lazy"></div><div class="cap"><b>خزائن</b><span>خزائن جدارية وأبواب سحاب أو مفصلية.</span></div></div>
+<div class="card"><div class="pho"><img src="https://images.pexels.com/photos/13005858/pexels-photo-13005858.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="نجارة خشب" loading="lazy"></div><div class="cap"><b>أبواب ونجارة</b><span>أبواب خشب وضبط تركيب وتشطيب سطحي.</span></div></div>
+</div></div></section>
+
+<section id="plan"><div class="wrap">
+<div class="head"><span class="eyebrow">مخطط المطبخ</span><h2>كم متر كاونتر تحتاج؟</h2>
+<p class="lead" style="margin-top:8px">اختار شكل المطبخ وأدخل طول الجدار، وشوف أمتار الكاونتر وعدد الوحدات التقديري.</p></div>
+<div class="kp">
+<div class="kp-in">
+<label>طول الجدار الرئيسي: <span class="v" id="lv">3.0 م</span></label>
+<input type="range" id="len" min="1.5" max="8" step="0.1" value="3">
+<label>الجدار الثاني (للزاوية وU): <span class="v" id="lv2">2.0 م</span></label>
+<input type="range" id="len2" min="1" max="6" step="0.1" value="2">
+<label>شكل المطبخ</label>
+<div class="opts" id="shape"><button class="opt on" data-s="1">خط واحد</button><button class="opt" data-s="2">زاوية L</button><button class="opt" data-s="3">حرف U</button></div>
+<label>ارتفاع الوحدة</label>
+<div class="opts" id="hgt"><button class="opt" data-h="85">85 سم</button><button class="opt on" data-h="90">90 سم</button></div>
+</div>
+<div class="kp-out">
+<svg id="plansvg" viewBox="0 0 320 220" fill="none"></svg>
+<div class="rows" id="rows"></div>
+<p class="small">الحساب تقديري لأمتار الكاونتر وعدد الوحدات، بدون أسعار. المقاس النهائي بعد القياس على الموقع.</p>
+</div>
+</div></div></section>
+
+<section class="dark" id="how"><div class="wrap">
+<div class="head"><span class="eyebrow">طريقة العمل</span><h2>من القياس للتركيب.</h2></div>
+<div class="steps">
+<div class="step"><span class="n">01</span><h3>قياس المطبخ</h3><p>نقيس الجدران والزوايا ونحدد مكان المواسير والكهرباء.</p></div>
+<div class="step"><span class="n">02</span><h3>رسم وموافقة</h3><p>تشوف توزيع الوحدات والأدراج وتوافق قبل التنفيذ.</p></div>
+<div class="step"><span class="n">03</span><h3>تنفيذ وتركيب</h3><p>تجميع في الورشة وتركيب في الموقع وضبط الأبواب والأدراج.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="head"><span class="eyebrow">تواصل</span><h2>أرسل مقاساتك، نرد عليك.</h2></div>
+<div class="cg">
+<div class="info">
+<div><span>واتساب</span><p><a class="wa" href="https://wa.me/96597242552">افتح واتساب</a></p></div>
+<div><span>الهاتف</span><p style="font-size:1.05rem">+965 9724 2552</p></div>
+<div><span>المنطقة</span><p>مبارك الكبير وما حولها</p></div>
+<div><span>أوقات الرد</span><p>تُضاف من صاحب العمل</p></div>
+</div>
+<div>
+<span class="sim">نموذج تجريبي — لا يُرسل ولا يُخزَّن أي شيء تكتبه هنا.</span>
+<form class="form" onsubmit="return false">
+<input type="text" placeholder="الاسم">
+<input type="tel" placeholder="رقم الهاتف">
+<input type="text" placeholder="المنطقة وطول الجدار التقريبي">
+<textarea placeholder="شكل المطبخ والوحدات اللي تحتاجها"></textarea>
+<button class="btn solid" type="submit" style="justify-content:center">أرسل الطلب</button>
+</form>
+</div>
+</div></div></section>
+
+<footer><div class="wrap">نجار مبارك الكبير — مطابخ وخزائن وأبواب · الكويت<br><span style="font-size:.8rem;color:#7f786c">نموذج تصميم مقترح للعرض فقط — ليس الموقع الرسمي للعمل.</span></div></footer>
+<div class="qa">نموذج تصميم · محتوى تجريبي — ليست الصفحة الرسمية للعمل</div>
+<script>
+let L=3,L2=2,shape=1,H=90;
+const $=id=>document.getElementById(id);
+function render(){
+  const run = shape===1? L : shape===2? L+L2-0.6 : L+2*L2-1.2;
+  const units=Math.max(2,Math.round(run/0.6));
+  const upper=Math.max(1,Math.round(run/0.8));
+  const drawers=Math.max(2,Math.round(units/3));
+  const plan=$('plansvg');
+  const s=Math.min(255/L,135/Math.max(L2,L));
+  const w=L*s, h=(shape===1?0.6:L2)*s;
+  const x0=(320-w)/2, y0=150;
+  let g='';
+  const bh=Math.max(16,0.6*s);
+  g+=`<rect x="${x0}" y="${y0}" width="${w}" height="${bh}" fill="#4b463a" stroke="#d8ae74"/>`;
+  const div=Math.max(1,Math.round(L/0.6));
+  for(let i=1;i<div;i++){g+=`<path d="M${x0+i*w/div} ${y0}v${bh}" stroke="#d8ae74" stroke-width=".7" opacity=".55"/>`}
+  if(shape>=2){ g+=`<rect x="${x0+w-Math.max(14,0.6*s)}" y="${y0-h}" width="${Math.max(14,0.6*s)}" height="${h}" fill="#4b463a" stroke="#d8ae74"/>`; }
+  if(shape===3){ g+=`<rect x="${x0}" y="${y0-h}" width="${Math.max(14,0.6*s)}" height="${h}" fill="#4b463a" stroke="#d8ae74"/>`; }
+  g+=`<text x="${x0+w/2}" y="${y0-10}" fill="#d8ae74" font-size="11" text-anchor="middle" font-family="Tajawal">طول ${L.toFixed(1)} م</text>`;
+  if(shape>=2){ g+=`<text x="${x0+w+10}" y="${y0-h/2}" fill="#d8ae74" font-size="11" font-family="Tajawal">عرض ${L2.toFixed(1)} م</text>`; }
+  plan.innerHTML=g;
+  const rows=[['أمتار الكاونتر',run.toFixed(1)+' م'],['وحدات سفلية تقديرية',units],['وحدات علوية تقديرية',upper],['أدراج تقديرية',drawers],['ارتفاع الوحدة',H+' سم']];
+  $('rows').innerHTML=rows.map(r=>`<div class="row"><span>${r[0]}</span><b>${r[1]}</b></div>`).join('');
+}
+$('len').oninput=e=>{L=+e.target.value;$('lv').textContent=L.toFixed(1)+' م';render()};
+$('len2').oninput=e=>{L2=+e.target.value;$('lv2').textContent=L2.toFixed(1)+' م';render()};
+document.querySelectorAll('#shape .opt').forEach(b=>b.onclick=()=>{document.querySelectorAll('#shape .opt').forEach(x=>x.classList.remove('on'));b.classList.add('on');shape=+b.dataset.s;render()});
+document.querySelectorAll('#hgt .opt').forEach(b=>b.onclick=()=>{document.querySelectorAll('#hgt .opt').forEach(x=>x.classList.remove('on'));b.classList.add('on');H=+b.dataset.h;render()});
+render();
+</script></body></html>
