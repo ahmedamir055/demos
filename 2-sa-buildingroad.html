@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>شركة طريق البناء للمقاولات — الرياض</title><meta name="description" content="مقاولات عامة للمباني. اطلب تفاصيل المشروع. نموذج تصميم.">
+<title>شركة طريق البناء للمقاولات — الرياض</title><meta name="description" content="مقاولات عامة للمباني. اطلب عرض سعر. نموذج تصميم.">
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet"><style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#f5f6f8;--card:#fff;--line:#dfe3e9;--ink:#101722;--muted:#66707d;--c1:#1d4ed8;--c2:#38bdf8;--dark:#111a26}
@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 70px;color:var(--muted);f
 <span class="kicker">مقاولات عامة · العليا، الرياض</span>
 <h1>مشروعك يبدأ <em>بمقايسة واضحة</em> وجدول زمني معروف</h1>
 <p class="lead">حدّد نوع العمل والمساحة والمنطقة، وتظهر لك رسالة طلب مكتملة توصل للشركة. بدون مكالمات كتير ولا تفاصيل تضيع.</p>
-<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px"><a class="btn btn-c" href="#quote">اطلب تفاصيل المشروع</a><a class="btn btn-line" href="tel:+966580072677" dir="ltr">+966 58 007 2677</a></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px"><a class="btn btn-c" href="#quote">اطلب عرض سعر</a><a class="btn btn-line" href="tel:+966580072677" dir="ltr">+966 58 007 2677</a></div>
 </div><img src="https://images.pexels.com/photos/32716845/pexels-photo-32716845.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="موقع عمل إنشائي"></div></div>
 <section style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">اللي بنعمله</h2><p class="sub">نطاق العمل يُتفق عليه كتابةً قبل البدء، والبنود تُحدَّد بالمقايسة.</p>
 <div class="svc">
@@ -68,7 +68,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 70px;color:var(--muted);f
 <div><i>⟳</i><h3>ترميم وتعديل</h3><p>تعديل تقسيمات، تدعيم، وإصلاحات إنشائية حسب الحاجة.</p></div>
 <div><i>⚙</i><h3>أعمال كهروميكانيكال</h3><p>كهرباء وصحي وتكييف بالتنسيق مع باقي بنود الشغل.</p></div>
 </div></div></section>
-<section id="quote" style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">اطلب تفاصيل المشروع</h2><p class="sub">اختار التفاصيل، وتطلع لك رسالة جاهزة فيها كل اللي الشركة محتاجاه للرد.</p>
+<section id="quote" style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">اطلب عرض سعر</h2><p class="sub">اختار التفاصيل، وتطلع لك رسالة جاهزة فيها كل اللي الشركة محتاجاه للرد.</p>
 <div class="builder"><div class="panel"><h3>تفاصيل الطلب</h3><p class="hint">بنود العمل والمساحات في الطلب تجريبية — تُعدَّل حسب طبيعة كل مشروع.</p>
 <div class="row"><label>نوع الشغل</label><div class="chips" id="kind"></div></div>
 <div class="row"><label>المساحة التقريبية</label><div class="chips" id="area"></div></div>
@@ -112,6 +112,6 @@ function draw(){const v=val();document.getElementById("sum").innerHTML=
  "<li><span>ملاحظات</span><b>"+v.note+"</b></li>";}
 [zone,who,note].forEach(e=>e.addEventListener("input",draw));draw();
 document.getElementById("send").onclick=()=>{const v=val();
- const t="طلب مشروع — طريق البناء\n"+"نوع الشغل: "+v.kind+"\n"+"المساحة: "+v.area+"\n"+"المنطقة: "+v.zone+"\n"+"الاسم والرقم: "+v.who+"\n"+"ملاحظات: "+v.note;
+ const t="طلب عرض سعر — طريق البناء\n"+"نوع الشغل: "+v.kind+"\n"+"المساحة: "+v.area+"\n"+"المنطقة: "+v.zone+"\n"+"الاسم والرقم: "+v.who+"\n"+"ملاحظات: "+v.note;
  window.open("https://wa.me/966580072677?text="+encodeURIComponent(t),"_blank");};
 </script></body></html>
