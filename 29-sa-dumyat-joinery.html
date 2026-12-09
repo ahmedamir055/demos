@@ -83,6 +83,11 @@ textarea{min-height:92px;resize:vertical}
 .sheet .go{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:22px;background:var(--wood);color:#fff;font-family:'Almarai';font-weight:800;font-size:15px;padding:15px;border-radius:4px;border:0;cursor:pointer;transition:.2s}
 .sheet .go:hover{background:#a9672f}
 .sheet .note{color:var(--muted);font-size:11.8px;margin-top:12px;text-align:center;line-height:1.7}
+.demo-banner{margin-top:30px;border:1px solid #5b4a33;background:rgba(232,180,124,.12);color:#f3dfc2;font-size:13.5px;font-weight:700;letter-spacing:.3px;padding:13px 18px;border-radius:4px;text-align:center}
+input[readonly],textarea[readonly]{background:#171410;color:#b9ab97;cursor:default}
+.preview{margin-top:16px;border:1px dashed #c9b79b;background:#fffdf9;border-radius:4px;padding:14px 14px 10px}
+.pvtag{display:inline-block;background:#8a2f2f;color:#fff;font-size:10.5px;font-weight:800;padding:3px 9px;border-radius:99px;margin-bottom:10px}
+.preview pre{white-space:pre-wrap;font-family:'Tajawal',system-ui,Arial,sans-serif;font-size:12.5px;line-height:1.9;color:#2b241c;margin:0}
 .contact{padding:86px 0 70px}
 .contact .grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
 .contact h2{font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.01em}
@@ -121,11 +126,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 74px;color:var(--muted);f
   <div class="wrap nav">
     <a class="brand" href="#top">نجار دمياط لديكورات<small>نجارة وتشطيبات — جدة</small></a>
     <div class="hact">
-      <a class="tel" href="tel:+966540240337" dir="ltr">+966 54 024 0337</a>
-      <a class="wbtn" href="https://wa.me/966540240337" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.5-5.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 01-1.9-1.2 7.2 7.2 0 01-1.3-1.7c-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 00-.7.3c-.2.3-.8.8-.8 2s.8 2.3.9 2.4c.1.2 1.6 2.5 4 3.5 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>
-        <span class="wtxt">واتساب</span>
-      </a>
+      <span class="tel" dir="ltr">+966 54 024 0337</span>
     </div>
   </div>
 </header>
@@ -200,7 +201,9 @@ footer{border-top:1px solid var(--line);padding:26px 0 74px;color:var(--muted);f
   <div class="wrap">
     <span class="kick"><i></i>ورقة الطلب</span>
     <h2>اختار التفاصيل، واطلع على ورقة طلبك</h2>
-    <p class="sub">الورقة بتتجمع قدامك وأنت بتختار، وتطلع جاهزة فيها كل اللي الورشة تحتاجه للرد عليك بعرض وموعد.</p>
+    <p class="sub">الورقة بتتجمع قدامك وأنت بتختار — دي معاينة لشكل الطلب بس، ومفيش أي إرسال ولا وصول لأي جهة.</p>
+
+    <div class="demo-banner">غير رسمي — بيانات تجريبية فقط</div>
 
     <div class="grid">
       <div>
@@ -217,28 +220,32 @@ footer{border-top:1px solid var(--line);padding:26px 0 74px;color:var(--muted);f
           <div class="chips" id="mode"></div>
         </div>
         <div class="field">
-          <label>المقاس أو العدد</label>
-          <input type="text" id="size" placeholder="مثال: مطبخ 4 متر × 3 متر، أو دولاب 3 أبواب">
+          <label>المقاس أو العدد — مثال</label>
+          <input type="text" id="size" value="مطبخ 4 متر × 3 متر" readonly>
         </div>
         <div class="field">
-          <label>الحي في جدة</label>
-          <input type="text" id="area" placeholder="مثال: حي الصفا">
+          <label>الحي — مثال</label>
+          <input type="text" id="area" value="حي الصفا" readonly>
         </div>
         <div class="field">
-          <label>اسمك وجوالك</label>
-          <input type="text" id="who" placeholder="الاسم + رقم التواصل">
+          <label>الاسم والجوال — بيانات تجريبية</label>
+          <input type="text" id="who" value="اسم تجريبي — 05xxxxxxxx" readonly>
         </div>
         <div class="field">
-          <label>تفاصيل إضافية (اختياري)</label>
-          <textarea id="note" placeholder="مثال: الدولاب في غرفة 3×4، وعايز أدراج داخلية"></textarea>
+          <label>تفاصيل إضافية — مثال</label>
+          <textarea id="note" readonly>الدولاب في غرفة 3×4، وعايز أدراج داخلية.</textarea>
         </div>
       </div>
 
       <div class="sheet">
         <div class="top"><b>ورقة الطلب</b><span>نموذج</span></div>
         <div id="sum"></div>
-        <button class="go" id="go" type="button">ابعت الورقة على واتساب</button>
-        <p class="note">الورقة دي فيها كل اللي الورشة تحتاجه للرد عليك بعرض وموعد.</p>
+        <button class="go" id="go" type="button">اعرض المعاينة</button>
+        <p class="note">معاينة شكلية فقط — مفيش إرسال ولا وصول لأي جهة.</p>
+        <div class="preview" id="preview" hidden>
+          <div class="pvtag">لا تُرسل ولا تصل لأي جهة</div>
+          <pre id="pvtext"></pre>
+        </div>
       </div>
     </div>
   </div>
@@ -248,17 +255,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 74px;color:var(--muted);f
   <div class="wrap grid2">
     <div>
       <h2>تحب تشوف الشغل على الطبيعة؟</h2>
-      <p class="lead2">ابعت المقاس أو صورة المكان، والورشة ترد عليك بالمعاينة والموعد.</p>
-      <div class="btns">
-        <a class="b1" href="https://wa.me/966540240337" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.5-5.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 01-1.9-1.2 7.2 7.2 0 01-1.3-1.7c-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 00-.7.3c-.2.3-.8.8-.8 2s.8 2.3.9 2.4c.1.2 1.6 2.5 4 3.5 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>
-          واتساب
-        </a>
-        <a class="b2" href="tel:+966540240337" dir="ltr">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#12100d" stroke-width="1.8"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 006.5 6.5L17 13l4 1.5v3A2.5 2.5 0 0118.5 20C10.5 20 4 13.5 4 5.5A2.5 2.5 0 016.5 3z"/></svg>
-          +966 54 024 0337
-        </a>
-      </div>
+      <p class="lead2">الرقم والعنوان بيظهروا هنا كبيانات تواصل في النسخة النهائية، والورقة فوق بتوضّح شكل الطلب اللي توصلك.</p>
     </div>
     <div class="lines">
       <div class="l"><span>المدينة</span><b>جدة، السعودية</b></div>
@@ -311,15 +308,17 @@ function draw(){
 draw();
 document.getElementById("go").onclick=function(){
   const v=val();
-  const t="طلب عرض — نجار دمياط لديكورات\n"+
+  const t="ورقة طلب (معاينة) — نجار دمياط لديكورات\n"+
     "نوع العمل: "+v.kind+"\n"+
     "الخامة: "+v.mat+"\n"+
     "نوع الطلب: "+v.mode+"\n"+
     "المقاس / العدد: "+v.size+"\n"+
     "الحي: "+v.area+"\n"+
     "الاسم والجوال: "+v.who+"\n"+
-    "ملاحظات: "+v.note;
-  window.open("https://wa.me/966540240337?text="+encodeURIComponent(t),"_blank");
+    "ملاحظات: "+v.note+"\n\n"+
+    "معاينة شكلية — لا تُرسل ولا تصل لأي جهة.";
+  document.getElementById("pvtext").textContent=t;
+  document.getElementById("preview").hidden=false;
 };
 </script>
 </body>
