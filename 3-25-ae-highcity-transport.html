@@ -77,15 +77,15 @@ footer{border-top:1px solid var(--line);padding:28px 0 70px;color:var(--muted);f
 <section style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">اللي بنعمله</h2><p class="sub">نطاق العمل يُتفق عليه قبل البدء، والزيارة تُحدد المطلوب على الطبيعة.</p>
 <div class="svc"><div><i>▤</i><h3>تأجير حافلة</h3><p>حافلة بحجم يناسب عددكم.</p></div><div><i>▥</i><h3>نقل موظفين</h3><p>مسار ثابت ومواعيد يومية.</p></div><div><i>▦</i><h3>رحلات جماعية</h3><p>رحلات داخل الدولة وبين المدن.</p></div><div><i>▧</i><h3>خدمة بسائق</h3><p>سائق مع الحافلة طوال الرحلة.</p></div></div></div></section>
 <section style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">الموعد أول شيء</h2><p class="sub">الحافلة تتحرك في الوقت المتفق عليه، والمسار يُراجع قبل الرحلة.</p><div class="gal"><img src="https://images.pexels.com/photos/37785257/pexels-photo-37785257.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="داخل الحافلة"><img src="https://images.pexels.com/photos/30405834/pexels-photo-30405834.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="ركاب في الحافلة"><img src="https://images.pexels.com/photos/40919466/pexels-photo-40919466.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="حافلة عند المحطة"></div><p class="sub" style="margin-top:12px">الصور توضيحية — تُستبدل بصور أسطول الشركة.</p></div></section><section id="quote" style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">اطلب عرض سعر</h2><p class="sub">اختار التفاصيل، وتطلع لك رسالة جاهزة فيها كل اللي الشركة محتاجه للرد.</p>
-<div class="builder"><div class="panel"><h3>تفاصيل الطلب</h3><p class="hint">أنواع الخدمة في الطلب تجريبية — تُعدَّل حسب ما تقدمه الشركة.</p>
+<div style="margin:0 0 14px;padding:10px 14px;border:1px dashed #b9b9b9;border-radius:10px;background:#fffdf3;font-size:13px;font-weight:700;color:#6b5a2a">غير رسمي — بيانات تجريبية فقط</div><div class="builder"><div class="panel"><h3>تفاصيل الطلب</h3><p class="hint">أنواع الخدمة في الطلب تجريبية — تُعدَّل حسب ما تقدمه الشركة.</p>
 <div class="row"><label>نوع الخدمة</label><div class="chips" id="kind"></div></div>
 <div class="row"><label>نوع الرحلة</label><div class="chips" id="area"></div></div>
 <div class="row"><label>المنطقة</label><input type="text" id="zone" placeholder="مثال: 30 راكب، رحلة يوم الجمعة الصبح"></div>
 <div class="row"><label>اسمك ورقمك</label><input type="text" id="who" placeholder="الاسم + رقم التواصل"></div>
 <div class="row"><label>تفاصيل إضافية (اختياري)</label><textarea id="note" placeholder="مثال: نقل موظفين 6 أيام بالأسبوع، مسار ثابت"></textarea></div>
-<a class="btn btn-c" id="send" style="width:100%;margin-top:6px" href="#">ابعت الطلب</a></div>
+<a class="btn btn-c" id="send" style="width:100%;margin-top:6px" href="#">اعرض المعاينة</a></div>
 <div class="quote"><div class="t">ملخص الطلب <span>نموذج</span></div><ul id="sum"></ul>
-<p style="margin-top:14px;font-size:13px;color:#a9b6c6">الطلب يوصل للشركة جاهز، والرد والتنسيق مع الشركة.</p></div></div>
+<p style="margin-top:14px;font-size:13px;color:#8a8a8a">معاينة فقط — النموذج لا يرسل أي بيانات ولا يصل لأي جهة.</p></div></div>
 </div></section>
 <section style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">خطوات الشغل</h2>
 <div class="steps"><div><b>1</b><h4>الطلب</h4><p>تبعت النوع والمسار والعدد.</p></div><div><b>2</b><h4>تأكيد</h4><p>الاتفاق على المواعيد.</p></div><div><b>3</b><h4>عرض سعر</h4><p>بيان الرحلة والتكلفة.</p></div><div><b>4</b><h4>تنفيذ</h4><p>حافلة وسائق في الموعد.</p></div></div></div></section>
@@ -116,5 +116,6 @@ function draw(){const v=val();document.getElementById("sum").innerHTML=
 [zone,who,note].forEach(e=>e.addEventListener("input",draw));draw();
 document.getElementById("send").onclick=()=>{const v=val();
  const t="طلب عرض سعر — High City Transport\n"+"نوع الخدمة: "+v.kind+"\n"+"نوع الرحلة: "+v.area+"\n"+"عدد الركاب والموعد: "+v.zone+"\n"+"الاسم والرقم: "+v.who+"\n"+"ملاحظات: "+v.note;
- window.open("https://wa.me/971509443799?text="+encodeURIComponent(t),"_blank");};
+ var pv=document.getElementById("preview");if(!pv){pv=document.createElement("div");pv.id="preview";pv.style.cssText="margin-top:12px;padding:12px;border:1px solid #ddd;border-radius:12px;background:#fff;font-size:13px;white-space:pre-wrap;color:#666";document.querySelector(".panel").appendChild(pv);}pv.textContent="معاينة تجريبية — لا تُرسل ولا تصل لأي جهة:
+"+t;};
 </script></body></html>

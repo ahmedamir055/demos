@@ -77,15 +77,15 @@ footer{border-top:1px solid var(--line);padding:28px 0 70px;color:var(--muted);f
 <section style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">اللي بنعمله</h2><p class="sub">نطاق العمل يُتفق عليه قبل البدء، والزيارة تُحدد المطلوب على الطبيعة.</p>
 <div class="svc"><div><i>▣</i><h3>أكياس</h3><p>أكياس بمقاسات وطباعة حسب الطلب.</p></div><div><i>▥</i><h3>عبوات</h3><p>عبوات بلاستيكية للتعبئة والتغليف.</p></div><div><i>▦</i><h3>رولات</h3><p>رولات بلاستيك للتغليف والاستخدام الصناعي.</p></div><div><i>▧</i><h3>منتجات مخصصة</h3><p>تصنيع على مقاس معيّن للعميل.</p></div><div><i>▩</i><h3>توريد جملة</h3><p>كميات للمحلات والموزعين.</p></div></div></div></section>
 <section style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">من الحبيبات للمنتج</h2><p class="sub">الإنتاج يمشي على دفعات، وكل دفعة تُراجع قبل التسليم.</p><div class="gal"><img src="https://images.pexels.com/photos/15866139/pexels-photo-15866139.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="منشأة صناعية"><img src="https://images.pexels.com/photos/18569750/pexels-photo-18569750.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="معدات"><img src="https://images.pexels.com/photos/12951627/pexels-photo-12951627.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="خط إنتاج"></div><p class="sub" style="margin-top:12px">الصور توضيحية — تُستبدل بصور المصنع.</p></div></section><section id="quote" style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">اطلب عرض سعر</h2><p class="sub">اختار التفاصيل، وتطلع لك رسالة جاهزة فيها كل اللي المصنع محتاجه للرد.</p>
-<div class="builder"><div class="panel"><h3>تفاصيل الطلب</h3><p class="hint">أنواع المنتجات في الطلب تجريبية — تُعدَّل حسب ما ينتجه المصنع.</p>
+<div style="margin:0 0 14px;padding:10px 14px;border:1px dashed #b9b9b9;border-radius:10px;background:#fffdf3;font-size:13px;font-weight:700;color:#6b5a2a">غير رسمي — بيانات تجريبية فقط</div><div class="builder"><div class="panel"><h3>تفاصيل الطلب</h3><p class="hint">أنواع المنتجات في الطلب تجريبية — تُعدَّل حسب ما ينتجه المصنع.</p>
 <div class="row"><label>نوع المنتج</label><div class="chips" id="kind"></div></div>
 <div class="row"><label>حجم الطلب</label><div class="chips" id="area"></div></div>
 <div class="row"><label>المنطقة</label><input type="text" id="zone" placeholder="مثال: أكياس 30×40، 50 كرتون شهريًا"></div>
 <div class="row"><label>اسمك ورقمك</label><input type="text" id="who" placeholder="الاسم + رقم التواصل"></div>
 <div class="row"><label>تفاصيل إضافية (اختياري)</label><textarea id="note" placeholder="مثال: محتاج عبوة باسم المحل، ومقاس معيّن"></textarea></div>
-<a class="btn btn-c" id="send" style="width:100%;margin-top:6px" href="#">ابعت الطلب</a></div>
+<a class="btn btn-c" id="send" style="width:100%;margin-top:6px" href="#">اعرض المعاينة</a></div>
 <div class="quote"><div class="t">ملخص الطلب <span>نموذج</span></div><ul id="sum"></ul>
-<p style="margin-top:14px;font-size:13px;color:#a9b6c6">الطلب يوصل للمصنع جاهز، والرد والتنسيق مع المصنع.</p></div></div>
+<p style="margin-top:14px;font-size:13px;color:#8a8a8a">معاينة فقط — النموذج لا يرسل أي بيانات ولا يصل لأي جهة.</p></div></div>
 </div></section>
 <section style="padding-top:0"><div class="wrap"><div class="kline"></div><h2 class="big">خطوات الشغل</h2>
 <div class="steps"><div><b>1</b><h4>الطلب</h4><p>تبعت النوع والمقاس والكمية.</p></div><div><b>2</b><h4>مراجعة</h4><p>تأكيد المقاس والمواد.</p></div><div><b>3</b><h4>عرض سعر</h4><p>بيان الكمية والمواعيد.</p></div><div><b>4</b><h4>تسليم</h4><p>إنتاج وتسليم الطلب.</p></div></div></div></section>
@@ -116,5 +116,6 @@ function draw(){const v=val();document.getElementById("sum").innerHTML=
 [zone,who,note].forEach(e=>e.addEventListener("input",draw));draw();
 document.getElementById("send").onclick=()=>{const v=val();
  const t="طلب عرض سعر — مصنع جهاد إبراهيم\n"+"نوع المنتج: "+v.kind+"\n"+"حجم الطلب: "+v.area+"\n"+"المقاس والكمية: "+v.zone+"\n"+"الاسم والرقم: "+v.who+"\n"+"ملاحظات: "+v.note;
- window.open("https://wa.me/966509212210?text="+encodeURIComponent(t),"_blank");};
+ var pv=document.getElementById("preview");if(!pv){pv=document.createElement("div");pv.id="preview";pv.style.cssText="margin-top:12px;padding:12px;border:1px solid #ddd;border-radius:12px;background:#fff;font-size:13px;white-space:pre-wrap;color:#666";document.querySelector(".panel").appendChild(pv);}pv.textContent="معاينة تجريبية — لا تُرسل ولا تصل لأي جهة:
+"+t;};
 </script></body></html>
