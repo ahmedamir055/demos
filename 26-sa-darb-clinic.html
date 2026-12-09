@@ -115,6 +115,5 @@ function draw(){const v=val();document.getElementById("sum").innerHTML=
 [zone,who,note].forEach(e=>e.addEventListener("input",draw));draw();
 document.getElementById("send").onclick=()=>{const v=val();
  const t="طلب عرض سعر — عيادات درب الطب\n"+"نوع العلاج: "+v.kind+"\n"+"الوقت المناسب: "+v.area+"\n"+"تفاصيل الحالة: "+v.zone+"\n"+"الاسم والرقم: "+v.who+"\n"+"ملاحظات: "+v.note;
- var pv=document.getElementById("preview");if(!pv){pv=document.createElement("div");pv.id="preview";pv.style.cssText="margin-top:12px;padding:12px;border:1px solid #ddd;border-radius:12px;background:#fff;font-size:13px;white-space:pre-wrap;color:#666";document.querySelector(".panel").appendChild(pv);}pv.textContent="معاينة تجريبية — لا تُرسل ولا تصل لأي جهة:
-"+t;};
+ var pv=document.getElementById("preview");if(!pv){pv=document.createElement("div");pv.id="preview";pv.style.cssText="margin-top:12px;padding:12px;border:1px solid #ddd;border-radius:12px;background:#fff;font-size:13px;white-space:pre-wrap;color:#666";document.querySelector(".panel").appendChild(pv);}pv.textContent="معاينة تجريبية — لا تُرسل ولا تصل لأي جهة:\n"+t;};
 </script></body></html>
