@@ -116,5 +116,5 @@ function draw(){const v=val();document.getElementById("sum").innerHTML=
 [zone,who,note].forEach(e=>e.addEventListener("input",draw));draw();
 document.getElementById("send").onclick=()=>{const v=val();
  const t="طلب عرض سعر — مصنع جهاد إبراهيم\n"+"نوع المنتج: "+v.kind+"\n"+"حجم الطلب: "+v.area+"\n"+"المقاس والكمية: "+v.zone+"\n"+"الاسم والرقم: "+v.who+"\n"+"ملاحظات: "+v.note;
- var pv=document.getElementById("preview");if(!pv){pv=document.createElement("div");pv.id="preview";pv.style.cssText="margin-top:12px;padding:12px;border:1px solid #ddd;border-radius:12px;background:#fff;font-size:13px;white-space:pre-wrap;color:#666";document.querySelector(".panel").appendChild(pv);}pv.textContent="معاينة تجريبية — لا تُرسل ولا تصل لأي جهة:\n"+t;};
+ var pv=document.getElementById("preview");if(!pv){pv=document.createElement("div");pv.id="preview";pv.style.cssText="margin-top:12px;padding:12px;border:1px solid #ddd;border-radius:12px;background:#fff;font-size:13px;white-space:pre-wrap;color:#666";document.querySelector(".panel").appendChild(pv);}pv.textContent="معاينة تجريبية — لا تُرسل ولا تصل لأي جهة:\n"+t;return false;};
 </script></body></html>
