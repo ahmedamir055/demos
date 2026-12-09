@@ -38,9 +38,8 @@ img{display:block;max-width:100%}
 .narrow{max-width:760px;margin:0 auto;padding:0 28px}
 
 /* demo tag: rectangular, not a pill */
-.demo-tag{position:fixed;inset-inline-start:14px;bottom:14px;z-index:90;
-  background:rgba(18,16,14,.92);border:1px solid rgba(239,231,220,.22);
-  color:#e8dfd2;font-size:11px;font-weight:400;letter-spacing:0;padding:7px 11px;border-radius:2px}
+.demo-tag{display:inline-block;border:1px solid rgba(239,231,220,.24);
+  color:#d8cdbd;font-size:11px;font-weight:400;letter-spacing:0;padding:6px 11px;border-radius:2px}
 
 /* header */
 header{position:absolute;top:0;inset-inline:0;z-index:20;padding:26px 0}
@@ -50,7 +49,7 @@ header{position:absolute;top:0;inset-inline:0;z-index:20;padding:26px 0}
 .tel{font-size:13px;font-weight:400;letter-spacing:0;color:rgba(255,255,255,.92);white-space:nowrap;padding-top:5px}
 
 /* hero */
-.hero{position:relative;min-height:94vh;display:flex;align-items:flex-end;overflow:hidden;background:#0b0908}
+.hero{position:relative;min-height:max(94vh,620px);display:flex;align-items:flex-end;overflow:hidden;background:#0b0908}
 .hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;
   filter:saturate(.78) contrast(1.04) brightness(.82)}
 .hero .ov{position:absolute;inset:0;
@@ -164,18 +163,15 @@ footer .frow{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   .svc-grid,.builder,.contact .grid{grid-template-columns:1fr}
   .svc-shot{order:-1}
   .svc-shot img{height:clamp(300px,62vw,420px)}
-  .hero{min-height:88vh}
+  .hero{min-height:max(88vh,520px)}
   .marks span{min-width:50%;flex:1 1 50%;font-size:11.5px;letter-spacing:0;padding:15px 8px}
   .marks span:nth-child(3){border-inline-start:0;border-top:1px solid var(--line);flex:1 1 100%}
   .panel,.sheet{padding:20px}
-  .demo-tag{font-size:10px;padding:6px 9px}
   .contact .num{text-align:start}
 }
 </style>
 </head>
 <body>
-
-<div class="demo-tag">نموذج تصميم تجريبي</div>
 
 <header>
   <div class="wrap nav">
@@ -247,7 +243,7 @@ footer .frow{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <p>اختار التفاصيل، والورقة تتجمع قدامك وتشوف شكلها قبل ما تتبعت لأي حد.</p>
     </div>
 
-    <div class="demo-banner">غير رسمي — بيانات تجريبية فقط</div>
+    <div class="demo-banner">غير رسمي · بيانات تجريبية فقط</div>
 
     <div class="builder">
       <div class="panel">
@@ -340,8 +336,8 @@ footer .frow{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <footer>
   <div class="wrap frow">
-    <span>نموذج تصميم تجريبي، وليس الصفحة الرسمية للورشة</span>
-    <span>الصور توضيحية</span>
+    <span class="demo-tag">نموذج تصميم تجريبي</span>
+    <span>الصفحة ليست الصفحة الرسمية للورشة · الصور توضيحية</span>
   </div>
 </footer>
 
@@ -386,6 +382,7 @@ footer .frow{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     btn.classList.add("pulse");
 
     var t =
+      "غير رسمي · بيانات تجريبية فقط\n" +
       "ورقة طلب (معاينة) · القواسم للنجارة الحديثة\n" +
       "نوع العمل: " + txt("s-kind") + "\n" +
       "الخامة: " + txt("s-mat") + "\n" +
@@ -394,7 +391,7 @@ footer .frow{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       "الحي: " + val("zone") + "\n" +
       "الاسم والجوال: " + val("who") + "\n" +
       "ملاحظات: " + val("note") + "\n\n" +
-      "معاينة شكلية، لا تُرسل ولا تصل لأي جهة.";
+      "معاينة شكلية · لا تُرسل ولا تصل لأي جهة.";
 
     document.getElementById("pvtext").textContent = t;
     var pv = document.getElementById("preview");
