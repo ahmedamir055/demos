@@ -367,6 +367,20 @@ form{display:grid;gap:1rem}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 form .btn-solid{justify-self:start;border:0;cursor:pointer}
 .form-note{font-size:.76rem;color:rgba(245,238,228,.45);margin:0}
+.preview-note{
+  display:grid;gap:.35rem;margin-bottom:clamp(16px,2.4vw,24px);
+  border:1px solid rgba(196,160,92,.45);background:rgba(196,160,92,.08);
+  padding:clamp(14px,2vw,20px) clamp(16px,2.2vw,22px);
+}
+.preview-note strong{
+  font-family:var(--ar-body);font-weight:600;font-size:.92rem;
+  color:var(--gold);display:block;
+}
+.preview-note span{font-size:.84rem;line-height:1.7;color:rgba(245,238,228,.72)}
+.preview-note .lat{
+  font-family:var(--lat);font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;
+  color:rgba(245,238,228,.45);display:block;margin-top:.15rem;
+}
 .toast{
   position:fixed;inset-block-end:24px;inset-inline-start:50%;transform:translate(-50%,140%);
   background:var(--cream);color:#12100c;padding:.85rem 1.4rem;border-radius:999px;font-size:.86rem;
@@ -653,7 +667,7 @@ form .btn-solid{justify-self:start;border:0;cursor:pointer}
       <div>
         <p class="eyebrow reveal"><span class="num">07</span> Book A Fitting</p>
         <h2 class="reveal d1">احجزي بروفة</h2>
-        <p class="lead reveal d2">البروفات خاصة وبموعد مسبق في الأتيليه بالشيخ زايد. اكتبي المناسبة والتاريخ، وهنرجعلك بمواعيد متاحة.</p>
+        <p class="lead reveal d2">البروفات خاصة وبموعد مسبق في الأتيليه بالشيخ زايد. الفورم اللي جنبك بيوريك شكل طلب البروفة في الموقع النهائي.</p>
         <ul class="contact-list reveal d3">
           <li><span>إنستجرام الأتيليه</span><a href="https://www.instagram.com/shahdgoudaatelier/" target="_blank" rel="noopener">@shahdgoudaatelier</a></li>
           <li><span>إنستجرام الووردروب</span><a href="https://www.instagram.com/shahdgoudawardrobe/" target="_blank" rel="noopener">@shahdgoudawardrobe</a></li>
@@ -662,10 +676,19 @@ form .btn-solid{justify-self:start;border:0;cursor:pointer}
         </ul>
       </div>
 
-      <form id="bookingForm" novalidate>
+      <form id="bookingForm" novalidate autocomplete="off">
+        <div class="preview-note reveal">
+          <strong>دي صفحة نموذج، مش الموقع الرسمي للأتيليه.</strong>
+          <span>الفورم ده للعرض بس: مفيش أي بيانات بتوصل لأي حد، ومفيش مواعيد بتتحدد منه.</span>
+          <span class="lat">Unofficial sample — nothing is sent</span>
+        </div>
         <div class="field">
-          <label for="fName">الاسم</label>
-          <input id="fName" name="name" type="text" placeholder="اسمك" autocomplete="name">
+          <label for="fPiece">القطعة</label>
+          <select id="fPiece" name="piece">
+            <option>فستان كوتور</option>
+            <option>قطعة من الووردروب</option>
+            <option>لسه مش متأكدة</option>
+          </select>
         </div>
         <div class="form-row">
           <div class="field">
@@ -678,16 +701,16 @@ form .btn-solid{justify-self:start;border:0;cursor:pointer}
             </select>
           </div>
           <div class="field">
-            <label for="fDate">التاريخ</label>
-            <input id="fDate" name="date" type="date">
+            <label for="fDate">التاريخ التقريبي</label>
+            <input id="fDate" name="date" type="date" autocomplete="off">
           </div>
         </div>
         <div class="field">
-          <label for="fMsg">قوليلي باختصار</label>
-          <textarea id="fMsg" name="msg" placeholder="المناسبة، اللون اللي في بالك، والمقاس..."></textarea>
+          <label for="fMsg">حاجة تحبي تشوفيها في الموقع</label>
+          <textarea id="fMsg" name="msg" placeholder="مثلاً: قسم للمجموعة الجديدة، أو طريقة حجز البروفة..." autocomplete="off"></textarea>
         </div>
-        <button class="btn btn-solid" type="submit">ابعتلي الطلب</button>
-        <p class="form-note">البروفة بموعد مسبق، والمواعيد بتتأكد في المحادثة.</p>
+        <button class="btn btn-solid" type="submit">معاينة الفورم — مش هيتبعت</button>
+        <p class="form-note">دي معاينة للشكل بس. في الموقع الحقيقي الطلب بيتبعت للأتيليه، وهنا مفيش أي بيانات بتتسجل ولا بتتبعت.</p>
       </form>
     </div>
   </section>
@@ -722,7 +745,7 @@ form .btn-solid{justify-self:start;border:0;cursor:pointer}
   </figure>
 </div>
 
-<div class="toast" id="toast">ده نموذج تجريبي — الطلب مش هيتبعت فعلاً.</div>
+<div class="toast" id="toast">دي معاينة بس — مفيش أي بيانات اتبعتت.</div>
 
 <script>
 (function(){
