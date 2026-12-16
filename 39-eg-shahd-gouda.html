@@ -410,7 +410,14 @@ form .btn-solid{justify-self:start;border:0;cursor:pointer}
   background:var(--cream);color:#12100c;border-radius:999px;padding:.85rem 1.2rem;font-size:.9rem;font-weight:500;
   box-shadow:0 14px 34px rgba(0,0,0,.45);
 }
-@media (max-width:860px){ .float-cta{display:flex} body{padding-bottom:0} }
+@media (max-width:860px){
+  .float-cta{
+    display:flex;opacity:0;transform:translateY(140%);pointer-events:none;
+    transition:opacity .45s var(--ease),transform .45s var(--ease);
+  }
+  .float-cta.is-on{opacity:1;transform:translateY(0);pointer-events:auto}
+  body{padding-bottom:0}
+}
 </style>
 </head>
 <body>
@@ -736,10 +743,16 @@ form .btn-solid{justify-self:start;border:0;cursor:pointer}
   }
 
   /* header */
-  var header = document.getElementById("siteHeader"), lastY = window.scrollY;
+  var header = document.getElementById("siteHeader"), lastY = window.scrollY,
+      floatCta = document.querySelector(".float-cta"),
+      heroEl = document.querySelector(".hero");
   function onScroll(){
     var y = window.scrollY;
     header.classList.toggle("is-scrolled", y > 40);
+    if (floatCta) {
+      var trigger = (heroEl ? heroEl.offsetHeight : window.innerHeight) - 140;
+      floatCta.classList.toggle("is-on", y > trigger);
+    }
     if (y > 320 && y > lastY + 6) header.classList.add("is-hidden");
     else if (y < lastY - 6 || y < 120) header.classList.remove("is-hidden");
     lastY = y;
