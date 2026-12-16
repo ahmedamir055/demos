@@ -430,6 +430,7 @@ form .btn-solid{justify-self:start;border:0;cursor:pointer}
     transition:opacity .45s var(--ease),transform .45s var(--ease);
   }
   .float-cta.is-on{opacity:1;transform:translateY(0);pointer-events:auto}
+  .float-cta.is-off{opacity:0;transform:translateY(140%);pointer-events:none}
   body{padding-bottom:0}
 }
 </style>
@@ -768,13 +769,22 @@ form .btn-solid{justify-self:start;border:0;cursor:pointer}
   /* header */
   var header = document.getElementById("siteHeader"), lastY = window.scrollY,
       floatCta = document.querySelector(".float-cta"),
-      heroEl = document.querySelector(".hero");
+      heroEl = document.querySelector(".hero"),
+      bookingEl = document.getElementById("booking"),
+      bookingVisible = false;
+
+  if (floatCta && bookingEl && "IntersectionObserver" in window) {
+    new IntersectionObserver(function(entries){
+      bookingVisible = entries[0].isIntersecting;
+      floatCta.classList.toggle("is-off", bookingVisible);
+    }, { rootMargin: "-10% 0px -10% 0px", threshold: 0 }).observe(bookingEl);
+  }
   function onScroll(){
     var y = window.scrollY;
     header.classList.toggle("is-scrolled", y > 40);
     if (floatCta) {
       var trigger = (heroEl ? heroEl.offsetHeight : window.innerHeight) - 140;
-      floatCta.classList.toggle("is-on", y > trigger);
+      floatCta.classList.toggle("is-on", y > trigger && !bookingVisible);
     }
     if (y > 320 && y > lastY + 6) header.classList.add("is-hidden");
     else if (y < lastY - 6 || y < 120) header.classList.remove("is-hidden");
