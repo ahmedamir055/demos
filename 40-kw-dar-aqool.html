@@ -708,7 +708,7 @@ p{margin:0}
     <div class="crumbs"><a href="#/">الرئيسية</a><span>/</span><span>تواصل معنا</span></div>
     <span class="mono rv">Contact</span>
     <h1 class="h1 rv" style="margin-top:16px">كلّمنا، ونوصلك إلى العقار المناسب.</h1>
-    <p class="lead rv d1">اتصال أو واتساب على 99888746 — أو أرسل لنا التفاصيل هنا ونعود إليك في اليوم نفسه.</p>
+    <p class="lead rv d1">اتصال أو واتساب على 99888746 — أو اكتب التفاصيل في النموذج لتظهر لك صيغة الرسالة قبل إرسالها بنفسك.</p>
   </div>
 
   <section class="section" style="padding-top:0">
@@ -725,18 +725,14 @@ p{margin:0}
             <div><span>العنوان</span><b>السالمية، قطعة 2، شارع سالم المبارك، جادة 7، قسيمة 7027، الدور الأول، وحدة F17 — الرقم الآلي 22314115</b></div>
           </div>
           <div class="cinfo__row">
-            <div><span>مواعيد العمل</span><b>السبت – الخميس · 9:00 ص – 9:00 م<br>الجمعة بموعد مسبق</b></div>
-          </div>
-          <div class="cinfo__row">
             <div><span>الموقع على الخريطة</span><b><a href="https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%A7%D8%B1%20%D8%B9%D8%A7%D9%82%D9%88%D9%84%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA" target="_blank" rel="noopener">افتح على خرائط جوجل</a></b></div>
           </div>
         </div>
-        <p class="note rv d1" style="margin-top:18px">هذه نسخة تجريبية تعرض النموذج فقط — لا يتم إرسال أي رسالة من الموقع.</p>
+        <p class="note rv d1" style="margin-top:18px"><b>نسخة تجريبية غير رسمية.</b> هذا الموقع للعرض فقط: الصور والأسعار استرشادية، والنموذج المجاور لا يرسل شيئاً ولا يُخزَّن أي بيانات.</p>
       </div>
 
       <form class="form rv d1" id="contactForm" novalidate>
-        <div class="fld"><label for="cf-name">الاسم</label><input id="cf-name" type="text" placeholder="اسمك" required></div>
-        <div class="fld"><label for="cf-phone">الجوال</label><input id="cf-phone" type="tel" placeholder="+965 …" dir="ltr" required></div>
+        <div class="full note" style="margin:0;background:#fbf4e6;border:1px solid var(--line-2);padding:12px 14px">نسخة تجريبية غير رسمية — هذا النموذج لا يرسل شيئاً. اكتب رسالتك لتظهر لك صيغتها، ثم أرسلها بنفسك على واتساب.</div>
         <div class="fld full"><label for="cf-subject">الموضوع</label>
           <select id="cf-subject">
             <option>أبحث عن عقار للإيجار</option>
@@ -750,7 +746,7 @@ p{margin:0}
         <div class="fld full"><label for="cf-msg">تفاصيل إضافية</label><textarea id="cf-msg" placeholder="المنطقة، الميزانية، أو أي تفاصيل تهمك"></textarea></div>
         <div class="full" style="display:flex;gap:12px;flex-wrap:wrap">
           <button type="submit" class="btn btn--solid">معاينة الرسالة</button>
-          <a href="https://wa.me/96599888746" target="_blank" rel="noopener" class="btn btn--line">واتساب مباشر</a>
+          <a href="https://wa.me/96599888746" id="cfSend" target="_blank" rel="noopener" class="btn btn--line">أرسلها بنفسك على واتساب</a>
         </div>
         <div class="preview" id="cfPreview"></div>
       </form>
@@ -1008,7 +1004,7 @@ function renderProperty(id){
         <div class="spec"><span>المساحة</span><b>${p.size||"—"}</b></div>
         <div class="spec"><span>الغرف</span><b>${p.rooms||"—"}</b></div>
       </div>
-      <a class="btn btn--solid btn--block" href="${wa}" target="_blank" rel="noopener" style="margin-bottom:10px">احجز معاينة على واتساب</a>
+      <a class="btn btn--solid btn--block" href="${wa}" target="_blank" rel="noopener" style="margin-bottom:10px">استفسر عن العقار على واتساب</a>
       <a class="btn btn--line btn--block" href="tel:+96599888746">اتصل بالمكتب</a>
       <p class="note" style="margin-top:16px">كود العقار: DA-${(1000+DATA.findIndex(x=>x.id===p.id))} · معروض من دار عاقول العقارية.<br>البيانات والأسعار للعرض في النسخة التجريبية.</p>
     </aside>
@@ -1050,13 +1046,13 @@ calc();
 /* ---------- contact form (preview only) ---------- */
 $("#contactForm").addEventListener("submit",e=>{
   e.preventDefault();
-  const name = $("#cf-name").value.trim() || "—";
-  const phone = $("#cf-phone").value.trim() || "—";
   const subject = $("#cf-subject").value;
-  const msg = $("#cf-msg").value.trim() || "—";
+  const msg = $("#cf-msg").value.trim();
+  const body = `السلام عليكم،\nالموضوع: ${subject}${msg?"\n"+msg:""}`;
   const pv = $("#cfPreview");
-  pv.textContent = `السلام عليكم،\nأنا ${name}.\nالجوال: ${phone}\nالموضوع: ${subject}\n${msg}\n(هذه معاينة للرسالة في النسخة التجريبية — لم يتم إرسال شيء.)`;
+  pv.textContent = body + "\n\n(معاينة فقط — لم يُرسل شيء. اضغط «أرسلها بنفسك على واتساب» لتفتح المحادثة.)";
   pv.classList.add("show");
+  $("#cfSend").href = waLink(body);
 });
 
 /* ---------- router ---------- */
