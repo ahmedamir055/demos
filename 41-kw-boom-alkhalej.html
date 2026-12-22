@@ -94,9 +94,9 @@ nav.links a:hover::after,nav.links a.on::after{transform:scaleX(1)}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;background-size:cover;background-position:center;transform:scale(1.06);animation:heroIn 2.4s var(--ease) forwards}
 @keyframes heroIn{to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,34,.72) 0%,rgba(8,26,34,.15) 34%,rgba(8,26,34,.55) 72%,rgba(8,26,34,.96) 100%)}
-.hero-inner{position:relative;z-index:2;width:100%;padding-bottom:clamp(2.5rem,7vh,5rem);color:var(--paper)}
+.hero-inner{position:relative;z-index:2;width:100%;padding-top:clamp(5.5rem,12vh,7rem);padding-bottom:clamp(2.5rem,7vh,5rem);color:var(--paper)}
 .hero-coords{position:absolute;top:50%;inset-inline-start:0;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font-family:"IBM Plex Mono",monospace;font-size:.65rem;letter-spacing:.28em;opacity:.5;display:none}
-.hero h1{font-size:clamp(3rem,8.5vw,7.2rem);line-height:.98;margin-bottom:1.4rem;text-wrap:balance}
+.hero h1{font-size:clamp(3rem,8.5vw,7.2rem);line-height:1.04;margin:.6rem 0 1.4rem;text-wrap:balance}
 .hero h1 em{font-style:italic;color:var(--brass-soft)}
 .hero p.lede{max-width:46ch;font-size:clamp(1rem,1.4vw,1.18rem);color:rgba(245,239,228,.82);font-weight:300}
 .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2.1rem}
@@ -189,7 +189,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border:0;border-radiu
 .isle .ph{position:relative;overflow:hidden;border-radius:var(--r)}
 .isle .ph .bg{width:100%;height:clamp(260px,44vh,420px);background-size:cover;background-position:center;transition:transform 1.4s var(--ease)}
 .isle:hover .ph .bg{transform:scale(1.04)}
-.isle .coord{position:absolute;bottom:.8rem;inset-inline-start:.8rem;background:rgba(8,26,34,.8);color:var(--sand);font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.12em;padding:.4rem .6rem;border-radius:2px}
+.isle .coord{direction:ltr;text-align:left;position:absolute;bottom:.8rem;inset-inline-start:.8rem;background:rgba(8,26,34,.8);color:var(--sand);font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.12em;padding:.4rem .6rem;border-radius:2px}
 .isle h3{font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:.5rem}
 .isle .meta{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.1rem}
 .isle .meta div{font-size:.8rem;color:var(--txt-dim)}
@@ -537,7 +537,7 @@ footer.site .demo-note b{color:rgba(245,239,228,.66);font-weight:500}
 
       <div style="margin-top:2.6rem">
         <article class="isle reveal">
-          <div class="ph"><div class="bg" style="background-image:var(--img-island)" role="img" aria-label="جزيرة كبر من الجو"></div><span class="coord">29.0717° N · 48.4933° E</span></div>
+          <div class="ph"><div class="bg" style="background-image:var(--img-island)" role="img" aria-label="جزيرة كبر من الجو"></div><span class="coord" dir="ltr">29.0717° N · 48.4933° E</span></div>
           <div>
             <h3>كبر</h3>
             <p>أشهر جزر الكويت للطلعات البحرية: جزيرة رملية صغيرة بمياه ضحلة تصلح للسباحة، وفيها فنار. الرملة البيضاء والماء الفيروزي هو السبب اللي يخليها الخيار الأول ليوم كامل على البحر.</p>
@@ -550,7 +550,7 @@ footer.site .demo-note b{color:rgba(245,239,228,.66);font-weight:500}
         </article>
 
         <article class="isle reveal">
-          <div class="ph"><div class="bg" style="background-image:var(--img-qaruh)" role="img" aria-label="جزيرة قاروه والفنار"></div><span class="coord">28.8175° N · 48.7767° E</span></div>
+          <div class="ph"><div class="bg" style="background-image:var(--img-qaruh)" role="img" aria-label="جزيرة قاروه والفنار"></div><span class="coord" dir="ltr">28.8175° N · 48.7767° E</span></div>
           <div>
             <h3>قاروه</h3>
             <p>أقصى جزر الكويت جنوباً، وأصغرها: مساحة صخرية رملية بفنار صغير. وجهة للحداق أكثر من السباحة، وتحتاج يوم أطول وطقس مستقر.</p>
@@ -563,7 +563,7 @@ footer.site .demo-note b{color:rgba(245,239,228,.66);font-weight:500}
         </article>
 
         <article class="isle reveal">
-          <div class="ph"><div class="bg" style="background-image:var(--img-failaka)" role="img" aria-label="آثار جزيرة فيلكا على الساحل"></div><span class="coord">29.4389° N · 48.3333° E</span></div>
+          <div class="ph"><div class="bg" style="background-image:var(--img-failaka)" role="img" aria-label="آثار جزيرة فيلكا على الساحل"></div><span class="coord" dir="ltr">29.4389° N · 48.3333° E</span></div>
           <div>
             <h3>فيلكا</h3>
             <p>أقرب الجزر وأكثرها تاريخاً: طولها حوالي ١٤ كم وعرضها ٦٫٥ كم، وفيها مواقع أثرية من العصور القديمة. مناسبة لمن يبي رحلة أقصر فيها مشي وتصوير، مو بس سباحة.</p>
@@ -658,7 +658,7 @@ footer.site .demo-note b{color:rgba(245,239,228,.66);font-weight:500}
               <div class="f-in"><label for="fDate">تاريخ الرحلة</label><input id="fDate" name="date" type="date" required></div>
               <div class="f-in"><label for="fGuests">عدد الأشخاص</label>
                 <select id="fGuests" name="guests">
-                  <option>٢ — ٤</option><option selected>٥ — ٨</option><option>٩ — ١٢</option><option>أكثر من ١٢</option>
+                  <option>من ٢ إلى ٤</option><option selected>من ٥ إلى ٨</option><option>من ٩ إلى ١٢</option><option>أكثر من ١٢</option>
                 </select>
               </div>
             </div>
@@ -825,7 +825,7 @@ header.nav.open .burger span::after{transform:rotate(-45deg);top:0}
     var dateTxt = isNaN(d) ? $('fDate').value : (ar(d.getDate()) + ' / ' + ar(d.getMonth()+1) + ' / ' + ar(d.getFullYear()));
     var msg = 'طلب حجز — بوم الخليج\n'
       + 'الاسم: ' + ($('fName').value || '—') + '\n'
-      + 'الجوال: ' + ($('fPhone').value || '—') + '\n'
+      + 'الجوال: \u2066' + ($('fPhone').value || '—') + '\u2069\n'
       + 'التاريخ: ' + dateTxt + '\n'
       + 'عدد الأشخاص: ' + $('fGuests').value + '\n'
       + 'الرحلة: ' + $('fTrip').value + '\n'
