@@ -284,6 +284,13 @@ body.ready .badge-rot{opacity:1}
 .res-card h3{margin:10px 0 8px;font-size:clamp(20px,3vw,30px)}
 .res-card ul{margin:14px 0 0;padding-inline-start:18px;color:var(--muted);font-size:14px;display:grid;gap:6px}
 .res-card li::marker{color:var(--brass)}
+.ex{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border:1px solid rgba(199,154,78,.4);border-radius:3px;padding:16px 18px;background:rgba(199,154,78,.07)}
+.ex .k{font-family:var(--ff-l);font-size:10px;letter-spacing:.18em;color:var(--brass);text-transform:uppercase}
+.ex .v{font-size:15px}
+.ex-note{font-size:12.5px;color:var(--muted-2);margin-top:12px;line-height:1.9;max-width:62ch}
+.ex-row{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+.sample-note{border:1px dashed var(--line);border-radius:3px;padding:14px 16px;background:rgba(255,255,255,.02);color:var(--muted);font-size:13.5px;line-height:1.9}
+.sample-note .k{display:block;font-family:var(--ff-l);font-size:9.5px;letter-spacing:.18em;color:var(--brass);margin-bottom:6px;text-transform:uppercase}
 .disclaim{font-size:12.5px;color:var(--muted-2);display:flex;gap:10px;align-items:flex-start;line-height:1.7}
 .disclaim b{color:var(--brass-2);font-weight:500}
 
@@ -423,7 +430,7 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
       <a href="#about" data-go="about">عن الدكتور</a>
       <a href="#booking" data-go="booking">الحجز</a>
     </nav>
-    <a href="#booking" data-go="booking" class="btn btn-brass sm hdr-cta">احجز موعد</a>
+    <a href="#booking" data-go="booking" class="btn btn-brass sm hdr-cta">معاينة الحجز</a>
     <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><i></i><i></i><i></i></button>
   </div>
 </header>
@@ -696,7 +703,7 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
         <div>لو عندك ألم حالي أو تورم، متستناش موعد — كلّم العيادة على طول.</div>
       </div>
       <div class="mt-l" data-reveal>
-        <a href="#booking" data-go="booking" class="btn btn-brass" data-hover>اطلب موعد كشف</a>
+        <a href="#booking" data-go="booking" class="btn btn-brass" data-hover>شوف نموذج الحجز</a>
       </div>
     </div>
   </section>
@@ -708,9 +715,9 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
     <div class="wrap">
       <div class="sec-head">
         <div class="t">
-          <div class="eyebrow" data-reveal>مستشار الابتسامة</div>
-          <h2 data-reveal>إيه اللي مضايقك؟ جاوب ٣ أسئلة، وشوف أقرب خطوة.</h2>
-          <p class="lead" data-reveal>الأداة دي بتوصلك بالخدمة اللي غالبًا ليها علاقة باللي اخترته، وبالسؤال اللي تسأله في العيادة. مش تشخيص.</p>
+          <div class="eyebrow" data-reveal>مستشار الابتسامة — مثال توضيحي</div>
+          <h2 data-reveal>الأداة دي شغّالة إزاي؟ مثال جاهز، من غير ما تكتب حالتك.</h2>
+          <p class="lead" data-reveal>المثال اللي تحت ثابت ومكتوب مقدمًا (ضرس مكسور من سنة). الصفحة مش بتسألك عن حالتك، ومفيش أي حاجة بتتخزّن أو بتتبعت. الهدف إنك تشوف إزاي الخدمة بتترشّح والسؤال اللي تسأله في العيادة — مش تشخيص.</p>
         </div>
       </div>
 
@@ -721,55 +728,47 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
         </div>
 
         <div class="q on" data-q="1">
-          <h3>إيه اللي مضايقك في ابتسامتك؟</h3>
-          <div class="opts">
-            <button class="opt" data-hover data-v="gap"><span class="k">أ</span><span>فراغ مكان سن أو ضرس</span></button>
-            <button class="opt" data-hover data-v="color"><span class="k">ب</span><span>لون غامق أو اصفرار</span></button>
-            <button class="opt" data-hover data-v="shape"><span class="k">ج</span><span>شكل غير منتظم أو كسر بسيط</span></button>
-            <button class="opt" data-hover data-v="broken"><span class="k">د</span><span>ضرس مكسور أو متآكل</span></button>
-            <button class="opt" data-hover data-v="crowd"><span class="k">هـ</span><span>زحمة أو ترتيب مش مظبوط</span></button>
-          </div>
+          <h3>السؤال الأول: إيه اللي مضايقك؟</h3>
+          <div class="ex"><span class="k">جواب المثال</span><span class="v">ضرس مكسور أو متآكل</span></div>
+          <p class="ex-note">ده جواب المثال الجاهز. الصفحة مش بتسألك عن حالتك، والخانة اللي تحت مش للكتابة.</p>
+          <div class="ex-row"><button class="btn btn-brass sm" data-next data-hover>الخطوة اللي بعدها</button></div>
         </div>
 
         <div class="q" data-q="2">
-          <h3>الموضوع ده بقاله قد إيه؟</h3>
-          <div class="opts">
-            <button class="opt" data-hover data-v="new"><span class="k">أ</span><span>جديد — آخر كام شهر</span></button>
-            <button class="opt" data-hover data-v="mid"><span class="k">ب</span><span>من فترة — سنة أو أكتر</span></button>
-            <button class="opt" data-hover data-v="old"><span class="k">ج</span><span>من زمان — سنين</span></button>
-          </div>
+          <h3>السؤال التاني: الموضوع بقاله قد إيه؟</h3>
+          <div class="ex"><span class="k">جواب المثال</span><span class="v">من فترة — سنة أو أكتر</span></div>
+          <p class="ex-note">برضه جواب المثال، مش إجابتك.</p>
+          <div class="ex-row"><button class="btn btn-brass sm" data-next data-hover>الخطوة اللي بعدها</button></div>
         </div>
 
         <div class="q" data-q="3">
-          <h3>تحب تبدأ إزاي؟</h3>
-          <div class="opts">
-            <button class="opt" data-hover data-v="visit"><span class="k">أ</span><span>كشف في العيادة</span></button>
-            <button class="opt" data-hover data-v="talk"><span class="k">ب</span><span>كلام مع الاستقبال الأول</span></button>
-            <button class="opt" data-hover data-v="know"><span class="k">ج</span><span>مش متأكد — عايز أعرف أكتر</span></button>
-          </div>
+          <h3>السؤال التالت: تحب تبدأ إزاي؟</h3>
+          <div class="ex"><span class="k">جواب المثال</span><span class="v">كشف في العيادة</span></div>
+          <p class="ex-note">آخر خطوة في المثال — بعدها بتطلع النتيجة اللي الأداة بتوصلها.</p>
+          <div class="ex-row"><button class="btn btn-brass sm" data-next data-hover>شوف نتيجة المثال</button></div>
         </div>
 
         <div class="q" data-q="4">
           <div class="result">
             <div class="res-card">
-              <div class="k">الأقرب لاختياراتك</div>
+              <div class="k">المثال ده بيوصل لـ</div>
               <h3 id="resTitle">—</h3>
               <p id="resText" style="color:var(--muted);font-size:14.5px"></p>
               <ul id="resAsks"></ul>
             </div>
             <div class="disclaim">
-              <b>ملاحظة:</b> ده اقتراح مبدئي مبني على اختياراتك، مش تشخيص. التشخيص بيحصل في العيادة بعد الكشف.
+              <b>ملاحظة:</b> ده مثال توضيحي لطريقة الأداة، مش تشخيص ومش تقييم لحالة أي حد. التشخيص بيحصل في العيادة بعد الكشف.
             </div>
             <div class="action-row">
-              <a href="#booking" data-go="booking" class="btn btn-brass sm" data-hover>جهّز طلب موعد</a>
-              <button class="btn btn-ghost sm" id="advAgain" data-hover>ابدأ من الأول</button>
+              <a href="#booking" data-go="booking" class="btn btn-brass sm" data-hover>شوف نموذج الحجز</a>
+              <button class="btn btn-ghost sm" id="advAgain" data-hover>ابدأ المثال من الأول</button>
             </div>
           </div>
         </div>
 
         <div class="adv-nav" id="advNav">
           <button class="link-b" id="advBack" data-hover>رجوع</button>
-          <span class="mono" style="color:var(--muted-2)">اختار إجابة عشان تكمّل</span>
+          <span class="mono" style="color:var(--muted-2)">مثال جاهز — مفيش إجابات من عندك</span>
         </div>
       </div>
     </div>
@@ -835,14 +834,14 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
       <div class="sec-head">
         <div class="t">
           <div class="eyebrow" data-reveal>الحجز والتواصل</div>
-          <h2 data-reveal>اطلب موعد — أو كلّم العيادة على طول.</h2>
+          <h2 data-reveal>معاينة طلب موعد — أو كلّم العيادة على طول.</h2>
         </div>
       </div>
 
       <div class="book-grid">
         <div class="panel" data-reveal>
-          <h3>جهّز طلب الموعد</h3>
-          <span class="hint">اختار الخدمة والوقت اللي يناسبك، وهيتجمّع لك نص جاهز. النموذج ده مش بيبعت حاجة لأي حد.</span>
+          <h3>نموذج طلب موعد (معاينة فقط)</h3>
+          <span class="hint">اختار الخدمة والوقت، وشوف شكل الطلب. النموذج ده للعرض بس — مش بيبعت حاجة لأي حد، ومفيش بيانات حقيقية بتتكتب فيه.</span>
 
           <div class="field">
             <label for="svcSel">الخدمة</label>
@@ -880,8 +879,9 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
           </div>
 
           <div class="field">
-            <label for="note">حاجة تحب تقولها؟ (اختياري)</label>
-            <textarea id="note" placeholder="مثال: عندي ضرس مكسور من فترة، وعايز أعرف إيه الخيارات."></textarea>
+            <label>حاجة تحب تقولها؟ (مثال فقط)</label>
+            <div class="sample-note"><span class="k">نص المثال</span>عندي ضرس مكسور من فترة، وعايز أعرف إيه الخيارات.</div>
+            <span class="hint" style="margin:0">الخانة دي للعرض بس، مش للكتابة. متكتبش تفاصيل حالتك في الصفحة دي — الكلام عن الحالة بيبقى في العيادة.</span>
           </div>
 
           <div class="action-row">
@@ -892,24 +892,25 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
 
         <div class="panel" data-reveal style="transition-delay:.08s">
           <h3 style="font-size:16px">معاينة الرسالة</h3>
-          <span class="hint">ده النص اللي بيتجمّع من اختياراتك. تقدر تنسخه وتبعته بنفسك على واتساب العيادة.</span>
+          <span class="hint">ده مثال لنص طلب موعد، بيتجمّع من الاختيارات اللي فوق. الصفحة مش بتبعت حاجة، والمواعيد بتتأكد من العيادة بالتليفون أو واتساب.</span>
           <div class="prev" id="prev" aria-live="polite"><span class="k">لسه مفيش معاينة — اختار الخدمة والوقت، وبعدين اضغط «معاينة الطلب».</span></div>
-          <div class="action-row" style="margin-top:16px">
-            <button class="btn btn-ghost sm" id="copyBtn" data-hover>انسخ الرسالة</button>
-            <a href="https://wa.me/201001320655" target="_blank" rel="noopener" class="btn btn-ghost sm" data-hover>واتساب العيادة</a>
-          </div>
+
 
           <div class="contact-cards">
             <a class="cc" href="tel:+201001320655" data-hover>
               <svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 1a12 12 0 006 6l1-2 5 2v2c0 1-1 2-2 2A16 16 0 014 5z"/></svg>
               <span><span class="k">تليفون</span><span class="v" dir="ltr">010 0132 0655</span></span>
             </a>
+            <a class="cc" href="https://wa.me/201001320655" target="_blank" rel="noopener" data-hover>
+              <svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 10-7.7-4.3L3 21l4.4-1.2A9 9 0 0012 21z"/><path d="M8.6 9.2c0 3 2.4 5.4 5.4 5.4l.9-1.4-1.9-1-.8.8a4.4 4.4 0 01-2-2l.8-.8-1-1.9z"/></svg>
+              <span><span class="k">واتساب العيادة</span><span class="v">دردشة مباشرة — من غير أي بيانات من الصفحة</span></span>
+            </a>
             <a class="cc" href="https://www.google.com/maps/search/?api=1&query=30.0585524,31.4917319" target="_blank" rel="noopener" data-hover>
               <svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
               <span><span class="k">العنوان</span><span class="v" style="font-family:var(--ff-b)">الرحاب — مركز طبي ٣، عيادة ١٠١</span></span>
             </a>
           </div>
-          <p style="font-size:12px;color:var(--muted-2);margin-top:16px;line-height:1.8">المواعيد بتتأكد من العيادة بالتليفون أو واتساب. مفيش موعد محجوز من الموقع ده.</p>
+          <p style="font-size:12px;color:var(--muted-2);margin-top:16px;line-height:1.8">للتواصل الحقيقي: التليفون أو واتساب العيادة تحت — من غير أي بيانات من الصفحة دي. المواعيد بتتأكد من العيادة، ومفيش موعد محجوز من الموقع ده.</p>
         </div>
       </div>
     </div>
@@ -1221,77 +1222,56 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
     });
   }
 
-  /* ---------- advisor ---------- */
-  var answers = {}, qi = 1, TOTAL = 3;
+  /* ---------- advisor: fixed example scenario ---------- */
+  var qi = 1, TOTAL = 3;
   var qs = document.querySelectorAll('.q');
   var dots = document.querySelectorAll('#dots i');
   var advLabel = document.getElementById('advLabel');
   var advNav = document.getElementById('advNav');
   var advBack = document.getElementById('advBack');
   var resTitle = document.getElementById('resTitle'), resText = document.getElementById('resText'), resAsks = document.getElementById('resAsks');
-  var resCTA = document.querySelector('.res-card') ? document.querySelector('.q[data-q="4"] .btn-brass') : null;
 
-  var MAP = {
-    gap:{t:'زراعة الأسنان', x:'الفراغ مكان سن غالبًا بيتم بالزراعة، ولو الزراعة مش مناسبة لحالتك بيبقى فيه بديل زي الجسر. القرار بيعتمد على الفحص والأشعة.', a:['الفحوصات والأشعة قبل الزراعة','نوع الزرعة، والبديل لو مش مناسبة','مدة العلاج من الزرع لحد التاج']},
-    color:{t:'تبييض بالليزر أو فينير', x:'لو الاصفرار على السطح، التبييض بيحل جزء كبير منه. لو اللون جوه السن نفسه أو فيه تشققات، الفينير بيبقى أنسب.', a:['النتيجة المتوقعة لحالتك تحديدًا','الحساسية بعد التبييض','هل الفينير أنسب من التبييض في حالتك']},
-    shape:{t:'فينير ولومينير', x:'الشكل غير المنتظم أو الكسر البسيط في الأسنان الأمامية غالبًا بيتم بقشور على وش السن. الفرق بين الفينير واللومينير بيتحدد بعد الكشف.', a:['الفينير ولا اللومينير في حالتك','سمك القشرة وهل فيه برد للأسنان','مرحلة التصميم التجريبي قبل التنفيذ']},
-    broken:{t:'تركيبات ثابتة — تاج', x:'الضرس المكسور أو المتآكل غالبًا محتاج تاج بيغطيه ويرجّع وظيفته. لو الضرس مش قابل للترميم، الزراعة بتدخل كخيار.', a:['هل الضرس قابل للترميم ولا محتاج خلع','نوع المادة المستخدمة في التاج','عدد الجلسات ومدة التنفيذ']},
-    crowd:{t:'تقويم الأسنان', x:'الزحمة وعدم الترتيب بيتم بالتقويم. الاختيار بين الثابت والشفاف بيعتمد على الحالة، مش على التفضيل.', a:['هل التقويم الشفاف ينفع لحالتك','مدة العلاج المتوقعة','البديل لو التقويم الشفاف مش مناسب']}
-  };
-  var WHEN = {
-    new:'ولو الموضوع جديد، ده وقت مناسب إنك تشوفه قبل ما يزيد.',
-    mid:'سنة أو أكتر وقت كافي إن الحالة تستقر، والكشف بيحدد إيه اللي اتغيّر.',
-    old:'الحالات القديمة بتحتاج كشف أدق، لأن اللي حوالين المكان بيكون اتغيّر مع الوقت.'
+  var EX_LABELS = ['خطوة ١ من ٣','خطوة ٢ من ٣','خطوة ٣ من ٣'];
+  var EX_RESULT = {
+    t:'تركيبات ثابتة — تاج',
+    x:'الضرس المكسور أو المتآكل غالبًا محتاج تاج بيغطيه ويرجّع وظيفته، ولو الضرس مش قابل للترميم الزراعة بتدخل كخيار. سنة أو أكتر وقت كافي إن الحالة تستقر، والكشف بيحدد إيه اللي اتغيّر.',
+    a:['هل الضرس قابل للترميم ولا محتاج خلع','نوع المادة المستخدمة في التاج','عدد الجلسات ومدة التنفيذ']
   };
 
   function showQ(n){
     qi = n;
     qs.forEach(function(q){ q.classList.toggle('on', parseInt(q.getAttribute('data-q'),10) === n); });
     dots.forEach(function(d,i){ d.classList.toggle('on', i < Math.min(n,3)); });
-    advLabel.textContent = (n<=TOTAL) ? ('سؤال '+n+' من '+TOTAL) : 'النتيجة';
+    advLabel.textContent = (n<=TOTAL) ? ('مثال — '+EX_LABELS[n-1]) : 'نتيجة المثال';
     advNav.style.display = (n>1 && n<=TOTAL) ? 'flex' : 'none';
   }
-  document.querySelectorAll('.q .opt').forEach(function(btn){
+  document.querySelectorAll('[data-next]').forEach(function(btn){
     btn.addEventListener('click', function(){
       var q = parseInt(btn.closest('.q').getAttribute('data-q'),10);
-      answers[q] = btn.getAttribute('data-v');
-      btn.parentElement.querySelectorAll('.opt').forEach(function(b){ b.classList.remove('sel'); });
-      btn.classList.add('sel');
-      setTimeout(function(){
-        if(q < TOTAL){ showQ(q+1); }
-        else { buildResult(); showQ(4); }
-      }, 230);
+      if(q < TOTAL){ showQ(q+1); }
+      else { buildResult(); showQ(4); }
     });
   });
   if(advBack){
     advBack.addEventListener('click', function(){ if(qi>1) showQ(qi-1); });
   }
   function buildResult(){
-    var m = MAP[answers[1]] || MAP.gap;
-    resTitle.textContent = m.t;
-    resText.textContent = m.x + ' ' + (WHEN[answers[2]]||'');
+    if(!resTitle) return;
+    resTitle.textContent = EX_RESULT.t;
+    resText.textContent = EX_RESULT.x;
     resAsks.innerHTML = '';
-    m.a.forEach(function(t){ var li=document.createElement('li'); li.textContent=t; resAsks.appendChild(li); });
-    if(resCTA){
-      if(answers[3]==='talk') resCTA.textContent = 'كلّم الاستقبال';
-      else if(answers[3]==='know') resCTA.textContent = 'اسأل قبل ما تحجز';
-      else resCTA.textContent = 'اطلب موعد كشف';
-    }
+    EX_RESULT.a.forEach(function(t){ var li=document.createElement('li'); li.textContent=t; resAsks.appendChild(li); });
   }
   var advAgain = document.getElementById('advAgain');
   if(advAgain){
-    advAgain.addEventListener('click', function(){
-      answers = {};
-      document.querySelectorAll('.q .opt').forEach(function(b){ b.classList.remove('sel'); });
-      showQ(1);
-    });
+    advAgain.addEventListener('click', function(){ showQ(1); });
   }
 
   /* ---------- booking preview ---------- */
-  var svcSel = document.getElementById('svcSel'), noteEl = document.getElementById('note');
-  var prev = document.getElementById('prev'), buildBtn = document.getElementById('buildBtn'), copyBtn = document.getElementById('copyBtn');
+  var svcSel = document.getElementById('svcSel');
+  var NOTE_SAMPLE = 'عندي ضرس مكسور من فترة، وعايز أعرف إيه الخيارات.';
+  var prev = document.getElementById('prev'), buildBtn = document.getElementById('buildBtn');
   var day = 'الأحد', time = 'من ١٢ لـ ٤ العصر';
-  var lastText = '';
 
   function chipGroup(id, setter){
     var g = document.getElementById(id);
@@ -1307,7 +1287,7 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
 
   function buildPreview(){
     var svc = svcSel ? svcSel.value : '';
-    var note = noteEl ? noteEl.value.trim() : '';
+    var note = NOTE_SAMPLE;
     prev.innerHTML = '';
     function line(k, v, plain){
       var d = document.createElement('div');
@@ -1322,20 +1302,12 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
     line('الخدمة', svc);
     line('اليوم المفضل', day);
     line('الوقت المفضل', time);
-    if(note) line('ملاحظات', note);
+    line('ملاحظات (مثال)', note);
     var w = document.createElement('span');
     w.className='warn';
     w.textContent = 'نموذج تجريبي — الرسالة دي مش بتتبعت من الموقع.';
     prev.appendChild(w);
 
-    lastText = 'السلام عليكم، عايز أستفسر عن موعد.\n'
-      + 'الاسم: (بيانات تجريبية)\n'
-      + 'الجوال: (بيانات تجريبية)\n'
-      + 'الخدمة: ' + svc + '\n'
-      + 'اليوم المفضل: ' + day + '\n'
-      + 'الوقت المفضل: ' + time + '\n'
-      + (note ? 'ملاحظات: ' + note + '\n' : '')
-      + '\n(نموذج تجريبي — الرسالة دي مش بتتبعت من الموقع.)';
   }
   if(buildBtn){
     buildBtn.addEventListener('click', function(){
@@ -1343,27 +1315,6 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
       buildBtn.textContent = 'حدّث المعاينة';
     });
   }
-  if(copyBtn){
-    copyBtn.addEventListener('click', function(){
-      if(!lastText) buildPreview();
-      var done = function(){
-        copyBtn.textContent = 'تم النسخ';
-        copyBtn.classList.add('copied');
-        setTimeout(function(){ copyBtn.textContent='انسخ الرسالة'; copyBtn.classList.remove('copied'); }, 2200);
-      };
-      if(navigator.clipboard && navigator.clipboard.writeText){
-        navigator.clipboard.writeText(lastText).then(done).catch(fallback);
-      } else { fallback(); }
-      function fallback(){
-        var ta = document.createElement('textarea');
-        ta.value = lastText; ta.style.position='fixed'; ta.style.opacity='0';
-        document.body.appendChild(ta); ta.select();
-        try{ document.execCommand('copy'); done(); }catch(err){}
-        document.body.removeChild(ta);
-      }
-    });
-  }
-
   /* ---------- keyboard ---------- */
   document.addEventListener('keydown', function(e){
     if(e.key === 'Escape' && body.classList.contains('menu-open')){
