@@ -372,6 +372,24 @@ footer{padding:clamp(36px,6vw,64px) 0 30px;background:var(--ink);border-top:1px 
   .hero h1 .ln > span{transform:none!important}
   .mani-txt w{color:var(--enamel)!important}
 }
+
+/* ---------- small screens ---------- */
+@media(max-width:560px){
+  .hero h1{font-size:clamp(25px,7.4vw,32px)}
+  .hero h1 .ln{padding-bottom:.06em}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div{padding:18px 10px}
+  .stats div:last-child{grid-column:1/-1;border-inline-start:0;border-top:1px solid var(--line)}
+  .stats b{font-size:30px}
+  .stats .star{font-size:.4em}
+  .mani-txt{font-size:20px}
+  .svc{padding:22px 0}
+  .panel{padding:18px}
+  .hero-foot{gap:18px}
+  .adv-box{padding:18px}
+  .opt{padding:13px 14px}
+  .facts div{grid-template-columns:1fr;gap:4px}
+}
 </style>
 </head>
 <body>
