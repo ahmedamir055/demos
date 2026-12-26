@@ -855,7 +855,7 @@ footer li a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px
           <p class="hint">A coordinator confirms the appointment on this number.</p>
           <div class="fields">
             <div class="field"><label for="fName">Full name</label><input id="fName" type="text" autocomplete="name" placeholder="Your name"><span class="err">Please write your name.</span></div>
-            <div class="field"><label for="fPhone">Mobile</label><input id="fPhone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="1X XXX XXX XXXX"><span class="err">Please write an Egyptian mobile number.</span></div>
+            <div class="field"><label for="fPhone">Mobile</label><input id="fPhone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010 1234 5678"><span class="err">Please write an Egyptian mobile number.</span></div>
             <div class="field full"><label for="fNote">Anything we should know? (optional)</label><textarea id="fNote" rows="3" placeholder="Previous laser, medication, a preferred doctor…"></textarea></div>
           </div>
           <p style="font-size:12px;color:var(--muted);margin-top:14px;line-height:1.6">By continuing you agree to be contacted about this appointment. This is a design preview: nothing is sent to the clinic.</p>
@@ -1388,7 +1388,10 @@ footer li a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px
 
   function validPhone(v) {
     var d = v.replace(/[^\d]/g, "");
-    return d.length >= 10 && d.length <= 12 && d.charAt(0) === "1";
+    if (d.slice(0, 4) === "0020") { d = d.slice(4); }
+    if (d.slice(0, 2) === "20" && d.length > 10) { d = d.slice(2); }
+    if (d.charAt(0) === "0") { d = d.slice(1); }
+    return /^1[0125]\d{8}$/.test(d);
   }
 
   function finish() {
