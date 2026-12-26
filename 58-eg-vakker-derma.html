@@ -77,7 +77,7 @@ header.scrolled{background:rgba(13,12,11,.86);backdrop-filter:blur(14px);border-
 .marquee span:before{content:"◆";color:var(--clay);font-size:.6rem;margin-inline-end:.9rem;vertical-align:middle}
 @keyframes slide{to{transform:translateX(50%)}}
 /* sections */
-section{padding:clamp(4.5rem,9vw,8rem) 0}
+section{padding:clamp(4.5rem,9vw,8rem) 0;scroll-margin-top:88px}
 .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
 .sec-head p{max-width:44ch}
 /* treatments */
@@ -164,6 +164,10 @@ footer{border-top:1px solid var(--line);padding:3.5rem 0 2rem;background:var(--i
 .foot a:hover{color:var(--bone)}
 .legal{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1.4rem;font-size:.76rem;color:#8b8279}
 @media(max-width:760px){.foot{grid-template-columns:1fr}}
+
+.hero-grid>*,.doc>*,.book-grid>*,.treat-body-in>*{min-width:0}
+.days,.slots,.opts{min-width:0}
+.book-grid{min-width:0}
 /* reveal */
 .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -404,7 +408,7 @@ footer{border-top:1px solid var(--line);padding:3.5rem 0 2rem;background:var(--i
             </div>
             <div class="field">
               <label>الوقت المتاح</label>
-              <div class="slots" id="slots"></div>
+              <div class="slots" id="slots"><span style="font-size:.85rem;color:#7a726a">اختاري اليوم الأول</span></div>
             </div>
             <div class="field"><label for="nm">الاسم</label><input id="nm" placeholder="اسمك الكامل"></div>
             <div class="field"><label for="ph">رقم الموبايل</label><input id="ph" inputmode="tel" placeholder="01xxxxxxxxx"></div>
@@ -467,8 +471,8 @@ burger.addEventListener('click',()=>menu.classList.toggle('open'));
 menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
 
 // reveal
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
-document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});setTimeout(function(){document.querySelectorAll('.rv:not(.in)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('in')})},1200);
 
 // counters
 const cio=new IntersectionObserver(es=>es.forEach(e=>{

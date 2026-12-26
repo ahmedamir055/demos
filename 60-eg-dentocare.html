@@ -59,7 +59,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(10,10,10,.92);backdrop-f
 .ticker span b{color:var(--lime);font-weight:700}
 @keyframes mv{to{transform:translateX(50%)}}
 /* sections */
-section{padding:clamp(3.4rem,7vw,5.5rem) 0;border-bottom:1px solid var(--line)}
+section{padding:clamp(3.4rem,7vw,5.5rem) 0;border-bottom:1px solid var(--line);scroll-margin-top:82px}
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
 .head p{max-width:46ch}
 /* services list */
@@ -283,7 +283,7 @@ footer{padding:2.6rem 0 1.6rem}
             </select>
           </div>
           <div class="field"><label>اليوم</label><div class="days" id="days"></div></div>
-          <div class="field"><label>الوقت</label><div class="slots" id="slots"></div></div>
+          <div class="field"><label>الوقت</label><div class="slots" id="slots"><span style="font-size:.82rem;color:#8f8f86">اختار اليوم الأول</span></div></div>
           <div class="field"><label for="nm">الاسم</label><input id="nm" placeholder="اسمك"></div>
           <div class="field"><label for="ph">الموبايل</label><input id="ph" inputmode="tel" placeholder="01xxxxxxxxx"></div>
         </div>
@@ -330,8 +330,8 @@ footer{padding:2.6rem 0 1.6rem}
 <a class="fab" href="https://wa.me/201114448686" target="_blank" rel="noopener">واتساب</a>
 
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)});setTimeout(function(){document.querySelectorAll('.rv:not(.in)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('in')})},1200);
 
 /* ---- smile designer ---- */
 const shades=[
