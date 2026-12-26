@@ -1295,7 +1295,7 @@ footer li a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px
     // treatments
     $("#bookTreatments").innerHTML = TREATMENTS.map(function (t) {
       return '<button class="opt' + (state.treatment && state.treatment.id === t.id ? " sel" : "") + '" data-bt="' + t.id + '">' +
-        '<span><span class="t">' + esc(t.name) + '</span><span class="d">' + esc(t.catLabel) + '</span></span><span class="k">' + esc(t.session.split(",")[0]) + '</span></button>';
+        '<span><span class="t">' + esc(t.name) + '</span><span class="d">' + esc(t.catLabel) + '</span></span><span class="k">' + esc(t.dur) + '</span></button>';
     }).join("") +
       '<button class="opt' + (state.treatment && state.treatment.id === "unsure" ? " sel" : "") + '" data-bt="unsure">' +
       '<span><span class="t">Not sure yet</span><span class="d">Let the doctor guide the consultation</span></span><span class="k">20 min</span></button>';
