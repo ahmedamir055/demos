@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DentoCare — عيادة أسنان، ٦ أكتوبر</title>
+<meta name="description" content="DentoCare — عيادة أسنان في ٦ أكتوبر: فينير، زراعة، تقويم، وطوارئ. احجز موعدك أونلاين.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0a0a0a; --ink:#141414; --lime:#d8ff3e; --bone:#f2efe7; --orange:#ff5a2b;
+  --dim:#9a9a92; --line:rgba(242,239,231,.16);
+  --ar:'Cairo',system-ui,sans-serif; --en:'Space Grotesk',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--bone);font-family:var(--ar);font-weight:400;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1280px,93vw);margin-inline:auto}
+h1,h2,h3{font-weight:900;line-height:1.22;letter-spacing:-.02em}
+h1{font-size:clamp(2.6rem,7vw,6rem)}
+h2{font-size:clamp(1.8rem,4vw,3.4rem)}
+.en{font-family:var(--en);letter-spacing:.14em;text-transform:uppercase;font-size:.7rem;color:var(--lime);font-weight:500}
+p{color:#c9c7bf}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--ar);font-weight:800;font-size:.95rem;padding:1rem 1.7rem;border-radius:0;border:2px solid var(--lime);background:var(--lime);color:#0a0a0a;cursor:pointer;transition:.2s}
+.btn:hover{background:transparent;color:var(--lime);transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--lime)}
+.btn.ghost{background:transparent;color:var(--bone);border-color:var(--bone)}
+.btn.ghost:hover{color:#0a0a0a;background:var(--bone);box-shadow:4px 4px 0 var(--bone)}
+/* header */
+header{position:sticky;top:0;z-index:60;background:rgba(10,10,10,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{font-family:var(--en);font-weight:700;font-size:1.25rem;letter-spacing:-.02em}
+.brand span{color:var(--lime)}
+.nav ul{display:flex;gap:1.8rem;list-style:none;font-size:.9rem;font-weight:600}
+.nav ul a:hover{color:var(--lime)}
+@media(max-width:900px){.nav ul{display:none}}
+/* hero */
+.hero{padding:clamp(2.5rem,6vw,5rem) 0 0;position:relative;border-bottom:1px solid var(--line)}
+.hero-top{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+@media(max-width:920px){.hero-top{grid-template-columns:1fr}}
+.poster{border:1px solid var(--line);background:linear-gradient(160deg,#141414,#0a0a0a);padding:1.1rem;position:relative;overflow:hidden}
+.poster:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(216,255,62,.22),transparent 62%);inset-inline-end:-90px;top:-90px}
+.poster svg{width:100%;height:auto;display:block}
+.poster-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-family:var(--en);font-size:.66rem;letter-spacing:.18em;color:#8f8f86}
+.poster-meta b{color:var(--lime)}
+.hero h1 .out{color:transparent;-webkit-text-stroke:1.5px var(--lime)}
+.hero h1 .lime{color:var(--lime)}
+.hero p.lead{max-width:38ch;margin-top:1.4rem;font-size:1.05rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-facts{display:flex;gap:2.5rem;flex-wrap:wrap;margin-top:2.6rem}
+.hero-facts b{display:block;font-family:var(--en);font-size:2rem;font-weight:700;color:var(--lime)}
+.hero-facts span{font-size:.78rem;color:var(--dim)}
+.ticker{margin-top:2.4rem;border-top:1px solid var(--line);overflow:hidden;padding:.9rem 0}
+.ticker div{display:flex;gap:2.5rem;width:max-content;animation:mv 26s linear infinite}
+.ticker span{font-family:var(--en);font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:#8f8f86;white-space:nowrap}
+.ticker span b{color:var(--lime);font-weight:700}
+@keyframes mv{to{transform:translateX(50%)}}
+/* sections */
+section{padding:clamp(3.4rem,7vw,5.5rem) 0;border-bottom:1px solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.head p{max-width:46ch}
+/* services list */
+.svc{border-top:1px solid var(--line)}
+.svc-row{display:grid;grid-template-columns:60px 1fr auto;gap:1.4rem;align-items:center;padding:1.6rem 0;border-bottom:1px solid var(--line);transition:.3s}
+.svc-row:hover{padding-inline-start:.8rem;background:linear-gradient(90deg,transparent,rgba(216,255,62,.05))}
+.svc-row .n{font-family:var(--en);color:var(--lime);font-size:.85rem}
+.svc-row h3{font-size:clamp(1.2rem,2.4vw,1.9rem);font-weight:800}
+.svc-row small{display:block;font-size:.78rem;color:var(--dim);font-weight:400;margin-top:.3rem;letter-spacing:0}
+.svc-row .tag{font-family:var(--en);font-size:.65rem;letter-spacing:.14em;border:1px solid var(--line);padding:.35rem .7rem;color:#b6b6ad}
+@media(max-width:760px){.svc-row{grid-template-columns:40px 1fr}.svc-row .tag{display:none}}
+/* smile designer */
+.studio{background:var(--ink);border:1px solid var(--line);padding:clamp(1.4rem,3vw,2.6rem)}
+.studio-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+@media(max-width:880px){.studio-grid{grid-template-columns:1fr}}
+.stage{background:#000;border:1px solid var(--line);padding:1.2rem;position:relative;overflow:hidden}
+.stage:after{content:"PREVIEW";position:absolute;top:10px;inset-inline-start:12px;font-family:var(--en);font-size:.6rem;letter-spacing:.24em;color:#5d5d55}
+.stage svg{width:100%;height:auto;display:block}
+.ctrl{margin-bottom:1.3rem}
+.ctrl label{display:flex;justify-content:space-between;font-size:.85rem;color:#b6b6ad;margin-bottom:.6rem}
+.ctrl label b{color:var(--lime);font-weight:700}
+.swatches{display:flex;gap:.5rem;flex-wrap:wrap}
+.sw{width:46px;height:46px;border:2px solid transparent;cursor:pointer;transition:.2s;border-radius:4px}
+.sw:hover{transform:translateY(-2px)}
+.sw.sel{border-color:var(--lime);box-shadow:0 0 0 3px rgba(216,255,62,.2)}
+.pills{display:flex;gap:.5rem;flex-wrap:wrap}
+.pill{border:1px solid var(--line);background:transparent;color:var(--bone);font-family:var(--ar);font-size:.85rem;padding:.5rem .9rem;cursor:pointer;transition:.2s}
+.pill:hover{border-color:var(--lime)}
+.pill.sel{background:var(--lime);color:#0a0a0a;border-color:var(--lime);font-weight:800}
+.result-box{margin-top:1.2rem;border:1px solid var(--lime);padding:1rem 1.1rem;display:none}
+.result-box.on{display:block;animation:pop .4s both}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.result-box b{color:var(--lime);font-size:1.05rem}
+.result-box p{font-size:.88rem;margin-top:.3rem}
+/* booking */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media(max-width:880px){.book{grid-template-columns:1fr}}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.8rem;color:#b6b6ad;margin-bottom:.4rem}
+.field input,.field select{width:100%;background:#141414;border:1px solid var(--line);color:var(--bone);padding:.85rem 1rem;font-family:var(--ar);font-size:.95rem;outline:none}
+.field input:focus,.field select:focus{border-color:var(--lime)}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(66px,1fr));gap:.45rem}
+.days button{background:#141414;border:1px solid var(--line);color:var(--bone);padding:.6rem .2rem;cursor:pointer;font-family:var(--ar);transition:.2s}
+.days button b{display:block;font-family:var(--en);font-size:1rem}
+.days button span{font-size:.65rem;color:var(--dim)}
+.days button.sel{background:var(--lime);color:#0a0a0a;border-color:var(--lime)}
+.days button.sel span{color:#3a3a10}
+.days button.off{opacity:.3;pointer-events:none}
+.slots{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+.slots button{background:#141414;border:1px solid var(--line);color:var(--bone);padding:.45rem .75rem;font-size:.82rem;cursor:pointer;font-family:var(--en)}
+.slots button.sel{background:var(--lime);color:#0a0a0a;border-color:var(--lime);font-weight:700}
+.slots button.taken{opacity:.3;text-decoration:line-through;pointer-events:none}
+.summary{border:1px solid var(--line);padding:1.3rem;background:#101010;height:fit-content}
+.summary h4{font-size:1rem;margin-bottom:1rem;font-weight:800}
+.summary dl{display:grid;grid-template-columns:auto 1fr;gap:.55rem 1rem;font-size:.88rem}
+.summary dt{color:var(--dim)}
+.summary dd{text-align:end;font-weight:600}
+.ok{display:none;margin-top:1rem;border:1px solid var(--lime);padding:.9rem;font-size:.85rem;background:rgba(216,255,62,.07)}
+.ok.on{display:block}
+.ok b{color:var(--lime);font-family:var(--en);letter-spacing:.08em}
+/* info */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.info div{border:1px solid var(--line);padding:1.3rem}
+.info h5{font-family:var(--en);font-size:.68rem;letter-spacing:.18em;color:var(--lime);margin-bottom:.7rem;text-transform:uppercase}
+.info p,.info a{font-size:.92rem;color:#c9c7bf}
+/* footer */
+footer{padding:2.6rem 0 1.6rem}
+.foot{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:center}
+.foot small{color:#7d7d75;font-size:.75rem;display:block;margin-top:.3rem}
+.fab{position:fixed;inset-inline-start:18px;bottom:18px;background:var(--lime);color:#0a0a0a;font-weight:800;padding:.8rem 1.2rem;z-index:70;box-shadow:4px 4px 0 rgba(255,255,255,.2)}
+.rv{opacity:0;transform:translateY(18px);transition:.8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Dento<span>Care</span></a>
+    <ul>
+      <li><a href="#services">الخدمات</a></li>
+      <li><a href="#studio">صمّم ابتسامتك</a></li>
+      <li><a href="#book">الحجز</a></li>
+      <li><a href="#info">العيادة</a></li>
+    </ul>
+    <a class="btn" href="#book" style="padding:.7rem 1.2rem;font-size:.85rem">احجز</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <div>
+          <span class="en">Dental clinic · 6 October</span>
+          <h1 style="margin-top:1rem">ابتسامة<br><span class="out">تشتغل</span> معاك<br><span class="lime">كل يوم</span></h1>
+          <p class="lead">عيادة أسنان كاملة في ٦ أكتوبر: من الكشف البسيط إلى الفينير والزراعة. مواعيد محترمة، وأسعار تُقال قبل العلاج لا بعده.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#book">احجز موعد</a>
+            <a class="btn ghost" href="#studio">جرّب تصميم ابتسامتك</a>
+          </div>
+          <div class="hero-facts">
+            <div><b>5.0</b><span>تقييم جوجل</span></div>
+            <div><b>259</b><span>مراجعة</span></div>
+            <div><b>6 Oct</b><span>المحور المركزي</span></div>
+          </div>
+        </div>
+        <div class="poster rv">
+          <svg viewBox="0 0 460 340" aria-hidden="true" direction="ltr" style="direction:ltr">
+            <path d="M40 120 Q230 300 420 120" fill="none" stroke="#d8ff3e" stroke-width="3"/>
+            <path d="M40 120 Q230 300 420 120 Q230 240 40 120 Z" fill="rgba(216,255,62,.10)"/>
+            <g fill="#f2efe7" opacity=".92">
+              <rect x="96" y="132" width="34" height="52" rx="6"/><rect x="134" y="140" width="36" height="58" rx="6"/>
+              <rect x="174" y="146" width="38" height="62" rx="6"/><rect x="216" y="148" width="38" height="62" rx="6"/>
+              <rect x="258" y="146" width="38" height="62" rx="6"/><rect x="300" y="140" width="36" height="58" rx="6"/>
+              <rect x="340" y="132" width="34" height="52" rx="6"/>
+            </g>
+            <text x="40" y="66" fill="#d8ff3e" font-family="Space Grotesk, sans-serif" font-size="30" font-weight="700" letter-spacing="5" text-anchor="start">DENTOCARE</text>
+            <text x="40" y="318" fill="#8f8f86" font-family="Space Grotesk, sans-serif" font-size="12" letter-spacing="3" text-anchor="start">SMILE STUDIO - 6 OCTOBER</text>
+          </svg>
+          <div class="poster-meta"><span>SAT-THU 1PM-11PM</span><b>011 144 48686</b></div>
+        </div>
+      </div>
+      <div class="ticker" aria-hidden="true">
+        <div>
+          <span>فينير <b>·</b> زراعة <b>·</b> تقويم <b>·</b> تبييض <b>·</b> حشو تجميلي <b>·</b> طوارئ</span>
+          <span>فينير <b>·</b> زراعة <b>·</b> تقويم <b>·</b> تبييض <b>·</b> حشو تجميلي <b>·</b> طوارئ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head rv">
+        <div><span class="en">Services</span><h2 style="margin-top:.7rem">كل اللي تحتاجه تحت سقف واحد</h2></div>
+        <p>ست خدمات تغطي أغلب الحالات. لو حالتك محتاجة تخصصاً دقيقاً، نقولك بصراحة ونحوّلك.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-row rv"><span class="n">01</span><div><h3>الفينير وابتسامة هوليوود</h3><small>تصميم رقمي للابتسامة قبل أي برد للأسنان</small></div><span class="tag">VENEERS</span></div>
+        <div class="svc-row rv"><span class="n">02</span><div><h3>زراعة الأسنان</h3><small>تعويض سن أو أكثر، مع تقييم أشعة قبل القرار</small></div><span class="tag">IMPLANTS</span></div>
+        <div class="svc-row rv"><span class="n">03</span><div><h3>تقويم الأسنان</h3><small>ثابت أو شفاف، بمراجعة كل أربعة أسابيع</small></div><span class="tag">ORTHO</span></div>
+        <div class="svc-row rv"><span class="n">04</span><div><h3>تبييض الأسنان</h3><small>جلسة واحدة داخل العيادة، بدرجة واقعية</small></div><span class="tag">WHITENING</span></div>
+        <div class="svc-row rv"><span class="n">05</span><div><h3>حشو تجميلي وعلاج جذور</h3><small>حشو بلون السن، وعلاج عصب بجلسة أو جلستين</small></div><span class="tag">RESTORATIVE</span></div>
+        <div class="svc-row rv"><span class="n">06</span><div><h3>طوارئ الأسنان</h3><small>ألم حاد أو كسر؟ اتصل، ونحاول نلاقيلك مكان في نفس اليوم</small></div><span class="tag">EMERGENCY</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio">
+    <div class="wrap">
+      <div class="head rv">
+        <div><span class="en">Interactive</span><h2 style="margin-top:.7rem">صمّم ابتسامتك في ٣٠ ثانية</h2></div>
+        <p>حرّك اللون والشكل وشوف الفرق. دي محاكاة توضيحية للفكرة — التصميم الحقيقي بيتعمل على صور أسنانك في العيادة.</p>
+      </div>
+      <div class="studio rv">
+        <div class="studio-grid">
+          <div class="stage">
+            <svg viewBox="0 0 520 300" id="smileSvg" role="img" aria-label="محاكاة ابتسامة">
+              <defs>
+                <linearGradient id="gum" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#7d3b3b"/><stop offset="1" stop-color="#4d2222"/>
+                </linearGradient>
+              </defs>
+              <rect width="520" height="300" fill="#000"/>
+              <g id="mouth" transform="translate(0,0)">
+                <path d="M60 150 Q260 300 460 150 Q260 240 60 150 Z" fill="url(#gum)"/>
+                <g id="teethRow"></g>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <div class="ctrl">
+              <label>لون الأسنان <b id="shadeName">طبيعي</b></label>
+              <div class="swatches" id="shades"></div>
+            </div>
+            <div class="ctrl">
+              <label>ترتيب الأسنان <b id="alignName">مرتب</b></label>
+              <div class="pills" id="aligns">
+                <button class="pill sel" data-a="even">مرتب</button>
+                <button class="pill" data-a="crowded">مزدحم قليلاً</button>
+                <button class="pill" data-a="gap">فراغ بسيط</button>
+              </div>
+            </div>
+            <div class="ctrl">
+              <label>عرض الابتسامة <b id="widthName">متوسط</b></label>
+              <div class="pills" id="widths">
+                <button class="pill" data-w="narrow">ضيق</button>
+                <button class="pill sel" data-w="mid">متوسط</button>
+                <button class="pill" data-w="wide">واسع</button>
+              </div>
+            </div>
+            <div class="result-box" id="res">
+              <b id="resTitle">—</b>
+              <p id="resText"></p>
+              <button class="btn" id="resBook" style="margin-top:.9rem;padding:.7rem 1.2rem;font-size:.85rem">احجز كشف للتصميم الحقيقي</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="wrap">
+      <div class="head rv">
+        <div><span class="en">Booking</span><h2 style="margin-top:.7rem">اختار ميعادك</h2></div>
+        <p>المواعيد من ١ ظهراً لـ ١١ مساءً، الجمعة مغلق. الأوقات المعروضة استرشادية.</p>
+      </div>
+      <div class="book rv">
+        <div>
+          <div class="field"><label for="svc">الخدمة</label>
+            <select id="svc">
+              <option>كشف وتشخيص</option>
+              <option>فينير / تصميم ابتسامة</option>
+              <option>زراعة أسنان</option>
+              <option>تقويم أسنان</option>
+              <option>تبييض</option>
+              <option>حشو أو علاج جذور</option>
+              <option>طوارئ — ألم حاد</option>
+            </select>
+          </div>
+          <div class="field"><label>اليوم</label><div class="days" id="days"></div></div>
+          <div class="field"><label>الوقت</label><div class="slots" id="slots"></div></div>
+          <div class="field"><label for="nm">الاسم</label><input id="nm" placeholder="اسمك"></div>
+          <div class="field"><label for="ph">الموبايل</label><input id="ph" inputmode="tel" placeholder="01xxxxxxxxx"></div>
+        </div>
+        <div>
+          <div class="summary">
+            <h4>ملخص الحجز</h4>
+            <dl>
+              <dt>الخدمة</dt><dd id="sSvc">كشف وتشخيص</dd>
+              <dt>اليوم</dt><dd id="sDay">—</dd>
+              <dt>الوقت</dt><dd id="sTime">—</dd>
+              <dt>العيادة</dt><dd>٦ أكتوبر — المحور المركزي</dd>
+            </dl>
+            <button class="btn" id="go" style="width:100%;justify-content:center;margin-top:1.2rem">تأكيد</button>
+            <div class="ok" id="ok"><b id="okCode">—</b><br><span id="okText">تم تسجيل طلبك. النسخة دي تجريبية ومفيش أي حاجة اتبعتت.</span>
+              <a class="btn ghost" id="wa" href="#" style="margin-top:.8rem;padding:.55rem 1rem;font-size:.8rem">ابعت على واتساب</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="info" style="border-bottom:0">
+    <div class="wrap">
+      <div class="info rv">
+        <div><h5>Location</h5><p>المحور المركزي — برج ١، برعي بلازا، أعلى محلات شعبان، الدور الأول، ٦ أكتوبر.</p></div>
+        <div><h5>Hours</h5><p>السبت: ١ م – ١٢ م<br>الأحد – الخميس: ١ م – ١١ م<br>الجمعة: مغلق</p></div>
+        <div><h5>Contact</h5><p><a href="tel:+201114448686">011 144 48686</a><br><a href="https://wa.me/201114448686" target="_blank" rel="noopener">واتساب</a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="brand">Dento<span>Care</span></div>
+      <small>نسخة تجريبية غير رسمية — أُعدّت لعرض فكرة التصميم، والبيانات للعرض فقط.</small>
+    </div>
+    <small>تصميم وتطوير: أحمد أمير</small>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/201114448686" target="_blank" rel="noopener">واتساب</a>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)});
+
+/* ---- smile designer ---- */
+const shades=[
+  {k:'natural',n:'طبيعي',c:'#efe6d2'},
+  {k:'warm',n:'دافئ',c:'#f4e9cf'},
+  {k:'bright',n:'أبيض',c:'#fbfaf6'},
+  {k:'hollywood',n:'هوليوود',c:'#ffffff'},
+  {k:'aged',n:'مصفّر',c:'#ddcfae'}
+];
+let shade=shades[0],align='even',width='mid';
+const shadesEl=document.getElementById('shades');
+shades.forEach((s,i)=>{
+  const b=document.createElement('button');
+  b.className='sw'+(i===0?' sel':'');b.style.background=s.c;b.dataset.k=s.k;b.title=s.n;
+  b.addEventListener('click',()=>{shade=s;document.querySelectorAll('.sw').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');
+    document.getElementById('shadeName').textContent=s.n;draw()});
+  shadesEl.appendChild(b);
+});
+document.querySelectorAll('#aligns .pill').forEach(p=>p.addEventListener('click',()=>{
+  document.querySelectorAll('#aligns .pill').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');
+  align=p.dataset.a;document.getElementById('alignName').textContent=p.textContent;draw()}));
+document.querySelectorAll('#widths .pill').forEach(p=>p.addEventListener('click',()=>{
+  document.querySelectorAll('#widths .pill').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');
+  width=p.dataset.w;document.getElementById('widthName').textContent=p.textContent;draw()}));
+
+function draw(){
+  const row=document.getElementById('teethRow');row.innerHTML='';
+  const count=width==='wide'?10:width==='narrow'?8:9;
+  const totalW=width==='wide'?380:width==='narrow'?290:340;
+  const tw=totalW/count, th=width==='wide'?46:44;
+  const startX=260-totalW/2;
+  for(let i=0;i<count;i++){
+    let x=startX+i*tw, y=150+Math.sin((i/(count-1))*Math.PI)*10;
+    let rot=0, scale=1;
+    if(align==='crowded'){rot=(i%2?1:-1)*(4+(i%3)*2);x+=(i%2?3:-3)}
+    if(align==='gap'){const mid=(count-1)/2;if(Math.abs(i-mid)<1){x+=(i<mid?-7:7)}}
+    if(i===0||i===count-1){scale=.86}
+    const g=document.createElementNS('http://www.w3.org/2000/svg','g');
+    g.setAttribute('transform','translate('+x+','+y+') rotate('+rot+') scale('+scale+')');
+    const r=document.createElementNS('http://www.w3.org/2000/svg','rect');
+    r.setAttribute('x',0);r.setAttribute('y',0);r.setAttribute('width',tw-3);r.setAttribute('height',th);
+    r.setAttribute('rx',6);r.setAttribute('fill',shade.c);
+    r.setAttribute('stroke','rgba(0,0,0,.14)');r.setAttribute('stroke-width','1');
+    g.appendChild(r);
+    const hi=document.createElementNS('http://www.w3.org/2000/svg','rect');
+    hi.setAttribute('x',3);hi.setAttribute('y',4);hi.setAttribute('width',tw-9);hi.setAttribute('height',10);
+    hi.setAttribute('rx',4);hi.setAttribute('fill','rgba(255,255,255,.35)');
+    g.appendChild(hi);
+    row.appendChild(g);
+  }
+  updateResult();
+}
+function updateResult(){
+  const res=document.getElementById('res'),t=document.getElementById('resTitle'),p=document.getElementById('resText');
+  let plan=null;
+  if(shade.k==='hollywood'||shade.k==='bright')plan={t:'فينير — تصميم ابتسامة رقمي',x:'الدرجة دي بتتحقق بعدسات فينير بعد تصميم رقمي على صور أسنانك، مش بتبييض. الكشف بيحدد عدد العدسات واللون المناسب لبشرتك.'};
+  else if(shade.k==='aged')plan={t:'تبييض + تنظيف جير',x:'التصفير بيستجيب للتبييض قبل أي فينير. جلسة تبييض داخل العيادة بتحسّن الدرجة بوضوح في معظم الحالات.'};
+  else if(align==='crowded')plan={t:'تقويم — تقييم أولي',x:'الترتيب بيتظبط بالتقويم (ثابت أو شفاف) قبل أي تجميل، لأن الفينير فوق أسنان مزدحمة بيبان مصطنع.'};
+  else if(align==='gap')plan={t:'فينير أو حشو تجميلي للفراغ',x:'الفراغ البسيط بيتعالج بعدسة فينير أو حشو تجميلي حسب حجمه ومكانه. الكشف بيحدد الأنسب.'};
+  else plan={t:'تنظيف وتبييض بسيط',x:'أسنان مرتبة بلون طبيعي — غالباً كل اللي محتاجه تنظيف جير وتبييض خفيف، ومتابعة كل ٦ شهور.'};
+  t.textContent=plan.t;p.textContent=plan.x;res.classList.add('on');
+}
+document.getElementById('resBook').addEventListener('click',()=>{
+  const sel=document.getElementById('svc');
+  const map={'فينير — تصميم ابتسامة رقمي':'فينير / تصميم ابتسامة','تقويم — تقييم أولي':'تقويم أسنان','تبييض + تنظيف جير':'تبييض'};
+  const v=map[document.getElementById('resTitle').textContent];
+  if(v)[...sel.options].forEach(o=>{if(o.text===v)sel.value=o.text});
+  document.getElementById('sSvc').textContent=sel.value;
+  document.getElementById('book').scrollIntoView({behavior:'smooth'});
+});
+draw();
+
+/* ---- booking ---- */
+const dEl=document.getElementById('days'),sEl=document.getElementById('slots');
+const names=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const now=new Date();let day=null,time=null;
+for(let i=0;i<10;i++){
+  const d=new Date(now);d.setDate(now.getDate()+i);
+  const off=d.getDay()===5;
+  const b=document.createElement('button');b.className=off?'off':'';
+  b.innerHTML='<b>'+d.getDate()+'</b><span>'+names[d.getDay()]+'</span>';
+  if(!off)b.addEventListener('click',()=>{document.querySelectorAll('#days button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');
+    day=d;time=null;document.getElementById('sDay').textContent=names[d.getDay()]+' '+d.getDate()+'/'+(d.getMonth()+1);
+    document.getElementById('sTime').textContent='—';drawSlots(d)});
+  dEl.appendChild(b);
+}
+function drawSlots(d){
+  sEl.innerHTML='';
+  const isToday=d.toDateString()===now.toDateString();
+  for(let m=13*60;m<=22*60;m+=30){
+    if(isToday&&m<=now.getHours()*60+120)continue;
+    const h=Math.floor(m/60),mi=m%60;
+    const lbl=((h%12)||12)+':'+(mi<10?'0':'')+mi+(h<12?' ص':' م');
+    const b=document.createElement('button');b.textContent=lbl;
+    if((d.getDate()*3+m)%10<3){b.classList.add('taken')}
+    else b.addEventListener('click',()=>{document.querySelectorAll('#slots button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');
+      time=lbl;document.getElementById('sTime').textContent=lbl});
+    sEl.appendChild(b);
+  }
+}
+document.getElementById('svc').addEventListener('change',e=>document.getElementById('sSvc').textContent=e.target.value);
+document.getElementById('go').addEventListener('click',()=>{
+  const nm=document.getElementById('nm').value.trim(),ph=document.getElementById('ph').value.replace(/\D/g,'');
+  if(!day||!time){alert('اختار اليوم والوقت');return}
+  if(nm.length<3){alert('اكتب الاسم');return}
+  if(!/^01[0-9]{9}$/.test(ph)){alert('رقم الموبايل مش صحيح');return}
+  const code='DC-'+(1000+Math.floor(Math.random()*9000));
+  document.getElementById('okCode').textContent='طلب رقم '+code;
+  const svc=document.getElementById('svc').value;
+  document.getElementById('okText').textContent=svc+' — '+names[day.getDay()]+' '+day.getDate()+'/'+(day.getMonth()+1)+' الساعة '+time;
+  const txt='طلب حجز DentoCare%0Aالاسم: '+encodeURIComponent(nm)+'%0Aالخدمة: '+encodeURIComponent(svc)+'%0Aالموعد: '+encodeURIComponent(names[day.getDay()]+' '+day.getDate()+'/'+(day.getMonth()+1)+' — '+time)+'%0Aرقم الطلب: '+code;
+  document.getElementById('wa').href='https://wa.me/201114448686?text='+txt;
+  document.getElementById('ok').classList.add('on');
+});
+</script>
+</body>
+</html>
