@@ -284,8 +284,9 @@ footer{padding:2.6rem 0 1.6rem}
           </div>
           <div class="field"><label>اليوم</label><div class="days" id="days"></div></div>
           <div class="field"><label>الوقت</label><div class="slots" id="slots"><span style="font-size:.82rem;color:#8f8f86">اختار اليوم الأول</span></div></div>
-          <div class="field"><label for="nm">الاسم</label><input id="nm" placeholder="اسمك"></div>
-          <div class="field"><label for="ph">الموبايل</label><input id="ph" inputmode="tel" placeholder="01xxxxxxxxx"></div>
+          <div class="field"><label for="nm">الاسم</label><input id="nm" value="اسم تجريبي" placeholder="اسمك"></div>
+          <div class="field"><label for="ph">الموبايل</label><input id="ph" inputmode="tel" value="01000000000" placeholder="01xxxxxxxxx"></div>
+          <p style="font-size:.78rem;line-height:1.7;color:var(--dim);margin:.2rem 0 0">نموذج تجريبي: الحقول مملوءة ببيانات مثال ويمكن تعديلها. لا يُحفظ أو يُرسل أي شيء من هذه الصفحة، والتواصل الفعلي يتم على واتساب العيادة.</p>
         </div>
         <div>
           <div class="summary">
@@ -426,7 +427,7 @@ function drawSlots(d){
     const h=Math.floor(m/60),mi=m%60;
     const lbl=((h%12)||12)+':'+(mi<10?'0':'')+mi+(h<12?' ص':' م');
     const b=document.createElement('button');b.textContent=lbl;
-    if((d.getDate()*3+m)%10<3){b.classList.add('taken')}
+    if((d.getDate()*7+m)%17<4){b.classList.add('taken')}
     else b.addEventListener('click',()=>{document.querySelectorAll('#slots button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');
       time=lbl;document.getElementById('sTime').textContent=lbl});
     sEl.appendChild(b);
